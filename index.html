@@ -333,51 +333,50 @@
       <tr id="lecture-12" data-start="2026-11-22">
         <td class="num">12</td>
         <td class="date">Nov 25</td>
-        <td><strong>Retrieval and retrieval-augmented generation</strong><span class="lens">When should a system retrieve evidence, and when should it abstain?</span></td>
-        <td>TF-IDF/BM25; dense retrieval; reranking; chunking; context construction; retrieval recall, answer support, and unanswerable questions.
-          <div class="practice"><strong>Practice:</strong> Compare retrieval policies on the same questions; use supplied supporting context to diagnose retrieval failures, unsupported generation and appropriate abstention.</div>
-          <div class="materials"><strong>Plan:</strong> <a href="docs/course-revision.html#lecture-12-retrieval-and-rag">Lecture 12 preparation plan</a></div>
-          <div class="materials"><strong>References:</strong> <a href="https://arxiv.org/abs/2004.04906" target="_blank" rel="noopener noreferrer">DPR</a> · <a href="https://arxiv.org/abs/2005.11401" target="_blank" rel="noopener noreferrer">RAG</a></div></td>
+        <td><strong>Learning denoisers: DDPM, D3PM and diffusion language models</strong><span class="lens">How do we learn a denoiser, and why can it generate language?</span></td>
+        <td>Learning the denoiser in DDPM and D3PM; continuous and discrete reverse processes; why denoising supports LLaDA- and Dream-like language models. Taught on November 25.
+          <div class="materials"><strong>Coverage:</strong> <a href="docs/course-revision.html#lecture-12-learning-denoisers-in-ddpm-and-d3pm">Lecture 12 coverage summary</a></div>
+          <div class="materials"><strong>References:</strong> <a href="https://arxiv.org/abs/2006.11239" target="_blank" rel="noopener noreferrer">DDPM</a> · <a href="https://arxiv.org/abs/2107.03006" target="_blank" rel="noopener noreferrer">D3PM</a> · <a href="https://arxiv.org/abs/2502.09992" target="_blank" rel="noopener noreferrer">LLaDA</a> · <a href="https://arxiv.org/abs/2508.15487" target="_blank" rel="noopener noreferrer">Dream</a></div></td>
         <td>Project progress update due</td>
       </tr>
       <tr id="lecture-13" data-start="2026-11-29">
         <td class="num">13</td>
         <td class="date">Dec 2</td>
-        <td><strong>Efficient inference and computation at test time</strong><span class="lens">How should we spend a fixed inference budget?</span></td>
-        <td>Prefill and decoding; KV caching; batching; latency, throughput and memory; quantization and FlashAttention; best-of-N, verification and quality versus inference budget.
-          <div class="practice"><strong>Practice:</strong> Check a cache or batching change, then compare candidate-selection strategies at declared attempt, token and time budgets.</div>
-          <div class="materials"><strong>Plan:</strong> <a href="docs/course-revision.html#lecture-13-inference-and-computation-at-test-time">Lecture 13 preparation plan</a></div>
-          <div class="materials"><strong>References:</strong> <a href="https://arxiv.org/abs/2205.14135" target="_blank" rel="noopener noreferrer">FlashAttention</a> · <a href="https://arxiv.org/abs/2309.06180" target="_blank" rel="noopener noreferrer">vLLM</a> · <a href="https://arxiv.org/abs/2408.03314" target="_blank" rel="noopener noreferrer">Test-time compute</a></div></td>
+        <td><strong>LLM agents I: foundations and tool use</strong><span class="lens">What turns a language model into an agent that can act and use tools?</span></td>
+        <td>Agents, environments and trajectories; fixed workflows and agent loops; tool schemas, observations and stopping rules; ReAct-style interaction, error recovery and action budgets.
+          <div class="practice"><strong>Practice:</strong> Trace a bounded agent, repair a failed tool call and compare task success and cost with direct generation.</div>
+          <div class="materials"><strong>Plan:</strong> <a href="docs/course-revision.html#lecture-13-llm-agents-i-foundations-and-tool-use">Lecture 13 preparation plan</a></div>
+          <div class="materials"><strong>References:</strong> <a href="https://arxiv.org/abs/2210.03629" target="_blank" rel="noopener noreferrer">ReAct</a></div></td>
         <td>A3 due Friday, December 4</td>
       </tr>
       <tr id="lecture-14" data-start="2026-12-06">
         <td class="num">14</td>
         <td class="date">Dec 9</td>
-        <td><strong>Agents and tool use</strong><span class="lens">When does a tool-use loop improve an outcome enough to justify its cost?</span></td>
-        <td>Bounded tool use; stopping conditions; trace inspection; prompt injection and tool permissions; recovery from tool errors; compare with direct generation and a fixed retrieval pipeline.
-          <div class="practice"><strong>Practice:</strong> Replay a bounded agent, repair a failed tool call, and compare success, tokens, latency and budget exhaustion with simpler baselines.</div>
-          <div class="materials"><strong>Plan:</strong> <a href="docs/course-revision.html#lecture-14-agents-and-tool-use">Lecture 14 preparation plan</a></div>
-          <div class="materials"><strong>References:</strong> <a href="https://arxiv.org/abs/2210.03629" target="_blank" rel="noopener noreferrer">ReAct</a> · <a href="https://arxiv.org/abs/2310.06770" target="_blank" rel="noopener noreferrer">SWE-bench</a></div></td>
+        <td><strong>LLM agents II: retrieval, memory and planning</strong><span class="lens">How should an agent find evidence, remember useful information and plan its next action?</span></td>
+        <td>Retrieval as a tool; evidence support and abstention; working context and persistent memory; task decomposition, replanning and recovery under a fixed budget.
+          <div class="practice"><strong>Practice:</strong> Diagnose a retrieval or planning failure, then compare agent behavior with and without memory on the same held-out tasks.</div>
+          <div class="materials"><strong>Plan:</strong> <a href="docs/course-revision.html#lecture-14-llm-agents-ii-retrieval-memory-and-planning">Lecture 14 preparation plan</a></div>
+          <div class="materials"><strong>References:</strong> <a href="https://arxiv.org/abs/2005.11401" target="_blank" rel="noopener noreferrer">RAG</a> · <a href="https://arxiv.org/abs/2303.11366" target="_blank" rel="noopener noreferrer">Reflexion</a></div></td>
         <td>Quiz 5</td>
       </tr>
       <tr id="lecture-15" data-start="2026-12-13">
         <td class="num">15</td>
         <td class="date">Dec 16</td>
-        <td><strong>Masked diffusion language models</strong><span class="lens">What changes when generation can update multiple token positions?</span></td>
-        <td>BERT as a masked-prediction contrast; a discrete masking process and denoising objective; iterative unmasking, conditioning and sampling schedules; quality and compute comparisons with autoregression.
-          <div class="practice"><strong>Practice:</strong> Compare two unmasking schedules in a CPU toy sampler, then audit a quality/cost comparison with autoregression.</div>
-          <div class="materials"><strong>Plan:</strong> <a href="docs/course-revision.html#lecture-15-masked-diffusion-language-models">Lecture 15 preparation plan</a></div>
-          <div class="materials"><strong>References:</strong> <a href="https://arxiv.org/abs/2406.07524" target="_blank" rel="noopener noreferrer">MDLM</a> · <a href="https://arxiv.org/abs/2502.09992" target="_blank" rel="noopener noreferrer">LLaDA</a></div></td>
+        <td><strong>LLM agents III: learning from feedback</strong><span class="lens">How can feedback improve an agent, with or without changing its parameters?</span></td>
+        <td>Demonstrations and tool-use trajectories; supervised learning and reinforcement learning; task and step rewards, credit assignment and verifiers; reflection in memory versus parameter updates.
+          <div class="practice"><strong>Practice:</strong> Identify trajectory learning targets, check a toy return and audit a feedback comparison for reward quality, leakage and cost.</div>
+          <div class="materials"><strong>Plan:</strong> <a href="docs/course-revision.html#lecture-15-llm-agents-iii-learning-from-feedback">Lecture 15 preparation plan</a></div>
+          <div class="materials"><strong>References:</strong> <a href="https://arxiv.org/abs/2302.04761" target="_blank" rel="noopener noreferrer">Toolformer</a> · <a href="docs/rl-posttraining-and-agents.md">Reading guide</a></div></td>
         <td>—</td>
       </tr>
       <tr id="lecture-16" data-start="2026-12-20">
         <td class="num">16</td>
         <td class="date">Dec 23</td>
-        <td><strong>Research synthesis and project revision</strong><span class="lens">Which claims are supported by our experiments, and what still needs to be checked?</span></td>
-        <td>Choose among data changes, adaptation, retrieval, inference compute and tools using project evidence; inspect controls, uncertainty and failure cases. Revise the six-page main report, code and experiment record using written feedback.
-          <div class="practice"><strong>Practice:</strong> Trace one project claim to its evidence, narrow an unsupported conclusion and prepare the final revision checklist.</div>
-          <div class="materials"><strong>Plan:</strong> <a href="docs/course-revision.html#lecture-16-research-synthesis-and-project-revision">Lecture 16 preparation plan</a></div>
-          <div class="materials"><strong>References:</strong> <a href="docs/project-candidates.html">Project guidance</a> · <a href="docs/lecture-10-data-evaluation.html#11-a-minimum-useful-experiment-report">Experiment-report template</a></div></td>
+        <td><strong>LLM agents IV: evaluation and applications</strong><span class="lens">When does an agent help on a real task, and how do we establish that with evidence?</span></td>
+        <td>Coding, information-seeking and scientific-tool applications; task suites and outcome checks; simpler baselines, failure analysis and total cost; reproducible agent evaluation and project evidence.
+          <div class="practice"><strong>Practice:</strong> Audit an agent comparison, classify failed traces and connect one claim to its code, configuration, results and limitations.</div>
+          <div class="materials"><strong>Plan:</strong> <a href="docs/course-revision.html#lecture-16-llm-agents-iv-evaluation-and-applications">Lecture 16 preparation plan</a></div>
+          <div class="materials"><strong>References:</strong> <a href="https://arxiv.org/abs/2310.06770" target="_blank" rel="noopener noreferrer">SWE-bench</a> · <a href="docs/project-candidates.html">Project guidance</a> · <a href="docs/lecture-10-data-evaluation.html#11-a-minimum-useful-experiment-report">Experiment-report template</a></div></td>
         <td>—</td>
       </tr>
       <tr data-start="2026-12-27">
@@ -388,9 +387,9 @@
         <td>Final report, code, and experiment record due</td>
       </tr>
     </tbody></table></div>
-    <p>November 11 coverage update: SFT, reward models, PPO, GRPO and DPO have been covered across Lectures 8–10. The remaining six lectures build on these foundations.</p>
-    <p>Lecture 11 introduces diffusion models for images, then extends denoising to language generation. Its slides cover the foundations, training and sampling processes, and diffusion language models. Lectures 12–16 link to preparation plans with readings, classroom activities and estimated compute budgets.</p>
-    <p>There are 16 teaching sessions, including the Saturday make-up class on October 10. References will remain available on this course page. December 23 is reserved for research synthesis and project revision. Individual project feedback is provided through written comments and office hours.</p>
+    <p>November 29 coverage update: Lectures 11–12 covered diffusion models. Lecture 12 focused on learning denoisers in DDPM and D3PM and the connection to LLaDA- and Dream-like language models.</p>
+    <p>The final four lectures, 13–16, focus on LLM agents: foundations and tool use; retrieval, memory and planning; learning from feedback; and evaluation and applications. Their links lead to preparation plans; slide and notebook packages will be added after verification.</p>
+    <p>There are 16 teaching sessions, including the Saturday make-up class on October 10. References will remain available on this course page. December 23 covers LLM agent evaluation and applications, including an audit of project evidence. Individual project feedback is provided through written comments and office hours.</p>
 </section>
 <section id="assessment">
   <h2>Assessment</h2>

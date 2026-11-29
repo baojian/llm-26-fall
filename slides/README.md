@@ -137,6 +137,13 @@ the cover matches the course format, and original page numbers are removed.
 Body content remains unchanged and no notebook is added. See the [conversion guide](lecture-11/README.md) and
 [source provenance](lecture-11/assets/README.md).
 
+Lecture 12 continued the diffusion sequence, focusing on learning denoisers
+in DDPM and D3PM and the connection to LLaDA- and Dream-like models. Its
+[coverage record](../docs/course-revision.html#lecture-12-learning-denoisers-in-ddpm-and-d3pm)
+links the existing slides and review papers; no separate Lecture 12 deck or
+notebook is published. Lectures 13–16 are planned as four meetings on LLM
+agents. See the [current preparation routes](../docs/course-revision.html).
+
 ## Teaching from a classroom browser
 
 Once the slide files reach the branch published by GitHub Pages, open the deck

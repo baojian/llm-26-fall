@@ -37,7 +37,7 @@ for (const { slug, number } of pages) {
   const slidesLink = number ? `<a href="../slides/lecture-${number}/" data-en="Slides" data-zh="课件">Slides</a>` : '';
   const availability = number
     ? 'These lecture notes are in English. Navigation is available in English and Chinese.'
-    : 'This preparation plan is in English. Navigation is available in English and Chinese.';
+    : 'This course progress record and preparation plan are in English. Navigation is available in English and Chinese.';
   await writeFile(path.join(root, 'docs', `${slug}.html`), `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${escape(title)} · Fudan LLMs</title>
@@ -45,7 +45,7 @@ for (const { slug, number } of pages) {
 <link rel="stylesheet" href="../assets/course-language.css">
 <link rel="stylesheet" href="../assets/lecture-notes.css"></head>
 <body><header><a href="../index.html" data-en="Course" data-zh="课程主页">Course</a>${slidesLink}<a href="${slug}.md" data-en="Markdown source" data-zh="Markdown 源文件">Markdown source</a><button onclick="window.print()" data-en="Print" data-zh="打印">Print</button><div class="lang-toggle" role="group" aria-label="Language / 语言"><button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button><button type="button" data-lang="zh" lang="zh-CN" aria-pressed="false">中文</button></div></header>
-<main><p class="language-availability" data-en="${availability}" data-zh="${number ? '讲义' : '备课计划'}正文目前为英文；导航支持中英文切换。">${availability}</p><details class="contents"><summary data-en="Contents" data-zh="目录">Contents</summary><ol>${headings.join('')}</ol></details><article lang="en">${html}</article></main>
+<main><p class="language-availability" data-en="${availability}" data-zh="${number ? '讲义' : '课程进度与备课计划'}正文目前为英文；导航支持中英文切换。">${availability}</p><details class="contents"><summary data-en="Contents" data-zh="目录">Contents</summary><ol>${headings.join('')}</ol></details><article lang="en">${html}</article></main>
 <footer>CS40008.01 · Fudan University · Fall 2026</footer><script src="../assets/course-language.js"></script></body></html>\n`);
   console.log(`${slug}.html: ${headings.length} sections, ${math.length} equations`);
 }

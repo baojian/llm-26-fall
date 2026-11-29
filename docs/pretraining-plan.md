@@ -6,11 +6,12 @@ must be verified first. Numbers marked *measured* come from tests run on the
 course cluster on September 11; numbers marked *assumed* or *estimated* are
 stated assumptions to be replaced by measurements.
 
-**Schedule note, November 11:** the week assignments below are historical
+**Schedule note, November 29:** the week assignments below are historical
 preparation targets, not a record of completed cluster runs. The
 [current teaching plan](course-revision.html) records SFT/RM/PPO and DPO/GRPO
 as covered across Lectures 8–10, retains the data/evaluation materials in
-Lecture 10, and adds efficient adaptation and distillation in Lecture 11.
+Lecture 10, records diffusion models and DDPM/D3PM denoiser learning in
+Lectures 11–12, and assigns the final four lectures, 13–16, to LLM agents.
 Use that plan for lecture dates; the September measurements here have not
 been rerun.
 
