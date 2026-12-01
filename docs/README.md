@@ -12,16 +12,19 @@ remain collected in the Lecture 09 supplement for review. Rebuild these English
 notes after editing the matching Markdown with
 `node scripts/build-lecture-notes.mjs`. Equations and styles are hosted locally.
 
-## Remaining six lectures
+## Diffusion coverage and the final four agent lectures
 
 The [current course plan](course-revision.html) builds on the completed
 post-training sequence and Lecture 10's data/evaluation materials. It provides
 the released [Lecture 11 slides](../slides/lecture-11/) on diffusion models and
 diffusion language models, from image denoising to Mercury, LLaDA and Dream.
-It also provides timed preparation routes for Lectures 12–16: retrieval,
-inference and test-time compute, agents, a masked-diffusion follow-up, and
-project synthesis. These future routes include readings, proposed classroom
-exercises, expected evidence and a CPU fallback; their decks and notebooks
+Lecture 12 continued diffusion with learning the denoiser in DDPM and D3PM
+and the connection to LLaDA- and Dream-like models; its taught coverage is
+recorded in the plan. There is no separate published Lecture 12 package.
+The final four meetings, Lectures 13–16, focus on LLM agents: foundations and
+tool use; retrieval, memory and planning; learning from feedback; and
+evaluation and applications. These future routes include readings, proposed
+classroom exercises, expected evidence and a CPU fallback; their decks and notebooks
 still need preparation and verification. Edit
 [the Markdown source](course-revision.md); the same builder generates its HTML.
 

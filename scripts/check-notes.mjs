@@ -221,7 +221,7 @@ try {
     }
     await page.screenshot({ path: path.join(output, `${slug}-desktop.png`) });
     if (slug === 'course-revision') {
-      await page.locator('#lecture-13-inference-and-computation-at-test-time').scrollIntoViewIfNeeded();
+      await page.locator('#lecture-13-llm-agents-i-foundations-and-tool-use').scrollIntoViewIfNeeded();
       await page.screenshot({ path: path.join(output, `${slug}-lecture-13.png`) });
     } else {
       await page.locator('.katex-display').nth(1).scrollIntoViewIfNeeded();
@@ -268,18 +268,23 @@ try {
       const row = page.locator(`#lecture-${number}`);
       const plan = row.locator('a[href^="docs/course-revision.html#"]');
       assert.equal(await plan.count(), 1);
-      assert.match(await plan.textContent(), language === 'en' ? /preparation plan/ : /备课计划/);
+      const label = number === '12'
+        ? (language === 'en' ? /coverage summary/ : /内容回顾/)
+        : (language === 'en' ? /preparation plan/ : /备课计划/);
+      assert.match(await plan.textContent(), label);
+      const title = await row.locator('td').nth(2).locator('strong').textContent();
+      assert.match(title, number === '12' ? /DDPM.*D3PM/ : (language === 'en' ? /LLM agents/ : /大语言模型智能体/));
       assert.doesNotMatch(await row.textContent(), /To be updated|待更新/);
       await row.screenshot({ path: path.join(output, `course-week-${number}-${language}.png`) });
       await plan.click();
       await page.waitForURL('**/docs/course-revision.html*');
-      assert.equal(await page.evaluate(() => Boolean(document.getElementById(decodeURIComponent(location.hash.slice(1))))), true, `Missing plan section for Lecture ${number}`);
+      assert.equal(await page.evaluate(() => Boolean(document.getElementById(decodeURIComponent(location.hash.slice(1))))), true, `Missing course section for Lecture ${number}`);
     }
   }
   assert.deepEqual(errors, [], 'Browser errors or external runtime dependencies.');
   console.log('Passed bilingual articles, six accessible diagrams, tabs, copying, anchors, mobile layout, print, offline viewing, shared language controls, and project catalog filter/reset/topic navigation.');
   console.log('Review images: slides/.checks/notes/');
-  console.log('Passed Week 8–10 notes, Lecture 11 slide navigation, remaining-course plans, equations, local links, mobile layouts, print and bilingual course rows.');
+  console.log('Passed Week 8–10 notes, Lecture 11 slide navigation, Lecture 12 coverage, four agent plans, equations, local links, mobile layouts, print and bilingual course rows.');
 } finally {
   await browser?.close();
   await new Promise(resolve => server.close(resolve));

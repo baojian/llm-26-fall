@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this repository is
 
-Course materials for **Natural Language Processing and Large Language Models** (CS40008.01) at Fudan University, Fall 2026. The public course website is <https://baojian.github.io/llm-26-fall/>. All content (lecture notes, slides, notebooks, docs) is written in English, even though the course is taught in Chinese. The first class was September 9, 2026; the course runs on Wednesdays through December 23, with the October 7 meeting moved to Saturday, October 10 for National Day (see `docs/schedule.md`). Lecture 05 covers Transformers on October 10; Lecture 16 covers research synthesis and project revision on December 23.
+Course materials for **Natural Language Processing and Large Language Models** (CS40008.01) at Fudan University, Fall 2026. The public course website is <https://baojian.github.io/llm-26-fall/>. All content (lecture notes, slides, notebooks, docs) is written in English, even though the course is taught in Chinese. The first class was September 9, 2026; the course runs on Wednesdays through December 23, with the October 7 meeting moved to Saturday, October 10 for National Day (see `docs/schedule.md`). Lecture 05 covers Transformers on October 10. The instructor's November 29 update confirms diffusion models in Lectures 11–12, with DDPM/D3PM denoiser learning and the connection to LLaDA and Dream in Lecture 12. Lectures 13–16 focus on LLM agents; see `docs/course-revision.md` for preparation routes.
 
 ## Repository layout
 

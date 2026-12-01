@@ -56,11 +56,11 @@ Weeks follow the university academic calendar: they run Sunday through Saturday,
 | 9 | Wed, Nov 4, 2026 | [Reinforcement learning, REINFORCE and PPO](lecture-09-policy-optimization.html) | — |
 | 10 | Wed, Nov 11, 2026 | [Data preparation, evaluation and experimental design](lecture-10-data-evaluation.html) | Quiz 4; [A3 release Friday, Nov 13](../assignments/a3-sft-rm-ppo/README.md) |
 | 11 | Wed, Nov 18, 2026 | [Diffusion models and diffusion language models](../slides/lecture-11/) | — |
-| 12 | Wed, Nov 25, 2026 | [Retrieval and retrieval-augmented generation](course-revision.html#lecture-12-retrieval-and-rag) | Project progress update due |
-| 13 | Wed, Dec 2, 2026 | [Efficient inference and computation at test time](course-revision.html#lecture-13-inference-and-computation-at-test-time) | A3 due Friday, Dec 4 |
-| 14 | Wed, Dec 9, 2026 | [Agents and tool use](course-revision.html#lecture-14-agents-and-tool-use) | Quiz 5 |
-| 15 | Wed, Dec 16, 2026 | [Masked diffusion language models](course-revision.html#lecture-15-masked-diffusion-language-models) | — |
-| 16 | Wed, Dec 23, 2026 | [Research synthesis and project revision](course-revision.html#lecture-16-research-synthesis-and-project-revision) | Last class |
+| 12 | Wed, Nov 25, 2026 | [Learning denoisers: DDPM, D3PM and diffusion language models](course-revision.html#lecture-12-learning-denoisers-in-ddpm-and-d3pm) | Project progress update due |
+| 13 | Wed, Dec 2, 2026 | [LLM agents I: foundations and tool use](course-revision.html#lecture-13-llm-agents-i-foundations-and-tool-use) | A3 due Friday, Dec 4 |
+| 14 | Wed, Dec 9, 2026 | [LLM agents II: retrieval, memory and planning](course-revision.html#lecture-14-llm-agents-ii-retrieval-memory-and-planning) | Quiz 5 |
+| 15 | Wed, Dec 16, 2026 | [LLM agents III: learning from feedback](course-revision.html#lecture-15-llm-agents-iii-learning-from-feedback) | — |
+| 16 | Wed, Dec 23, 2026 | [LLM agents IV: evaluation and applications](course-revision.html#lecture-16-llm-agents-iv-evaluation-and-applications) | Last class |
 
 - October 7 falls on the National Day holiday. Its meeting moves to Saturday,
   October 10; time and room follow the university make-up-day notice.
@@ -82,11 +82,16 @@ Weeks follow the university academic calendar: they run Sunday through Saturday,
   language models, with its slide deck linked above. It introduces forward
   noising, learned denoising, training and sampling, then Mercury, LLaDA and
   Dream. This replaces the earlier adaptation/distillation plan for Lecture 11.
-- Lectures 12–16 retain preparation plans. Lectures 12–13 develop retrieval
-  and inference/test-time compute. Agents remain in Lecture 14, followed by
-  the planned masked-diffusion follow-up in Lecture 15. Quiz 5 stays on December 9 and covers
-  previously taught core material, not the new agent lesson.
-- December 23 includes guided revision of project claims and evidence.
+- **November 29 update:** The instructor confirms that both Lectures 11 and 12
+  covered diffusion models. Lecture 12 focused on learning the denoiser in
+  DDPM and D3PM and why these ideas lead to LLaDA- and Dream-like language
+  models. Lectures 13–16 are now a four-lecture sequence on LLM agents.
+  Their linked preparation plans develop tool use; retrieval, memory and
+  planning; learning from feedback; and evaluation and applications.
+  This supersedes the earlier retrieval/inference/diffusion/synthesis sequence.
+- Quiz 5 stays on December 9 with its previously published core scope;
+  the schedule change does not add agent topics to the quiz.
+- December 23's agent evaluation lesson includes an audit of claims and evidence.
   Project checkpoints remain individual written submissions through eLearning.
 - Weeks 17–18 (Dec 27, 2026 – Jan 9, 2027) are exam weeks with no classes.
   The final project report, code, and experiment record are due December 30.
