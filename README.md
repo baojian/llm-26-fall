@@ -44,7 +44,10 @@ resource needs. Students may use resources they obtain outside the course pool.
 Every project requires practical or experimental work; survey-only projects
 are not allowed.
 The one-page proposal is due **October 21, 2026,
-23:59 (Asia/Shanghai)** through eLearning.
+23:59 (Asia/Shanghai)** through eLearning. The proposal and progress report
+are required, ungraded checkpoints for feedback. Only the final report, code,
+and experiment record determine the [project grade](https://baojian.github.io/llm-26-fall/#project),
+worth 45% of the course grade.
 
 ## What is in this repository
 

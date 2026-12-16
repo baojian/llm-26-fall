@@ -24,8 +24,10 @@ Lectures 01–10 have slide and notebook packages. Lecture 11 has an available
 [69-slide deck](../slides/lecture-11/) with the instructor's original figures
 and demonstrations. Lecture 12 is recorded below as completed teaching;
 there is no separate published Lecture 12 slide or notebook package.
-Lectures 13–16 below remain **preparation plans**, with proposed activities
-to check before release.
+Lectures 13–15 share [Intro to Agentic Systems](../slides/lecture-13/).
+Lecture 13 ended on slide 34, on procedural memory. The
+[Lecture 14 restart](../slides/lecture-13/#/architecture-tools) opens slide 35, on tools.
+The weekly plans below describe the proposed classroom activities.
 Lecture 10 has 57 core slides, five offline exercises and an optional
 appendix; its [teaching plan](../slides/lecture-10/teaching-plan.md) reserves
 15 minutes for Quiz 4 after 120 minutes of instruction.
@@ -256,11 +258,10 @@ presentation or oral assessment.
 ## Preparation status and compute budgets
 
 Lecture 11's 69-slide package is available, and Lecture 12's taught diffusion
-coverage is recorded above. The four agent routes for Lectures 13–16
-remain plans; each needs a finished deck, checked examples and a classroom
-rehearsal. Their exercise IDs and times are proposed authoring
-targets, not claims that new notebooks are available; prepare expected answers
-and validate them before release. All classroom activities are ungraded.
+coverage is recorded above. The shared deck for Lectures 13–15 includes a
+[practice notebook](../slides/lecture-13/practice.ipynb). The exercise IDs
+and timings in the four weekly plans are proposed classroom activities.
+All classroom activities are ungraded.
 Preserve a CPU route for every lesson. The following
 optional live-demo budgets are **unmeasured planning estimates**, not course-pool
 allocations or claims about an already-tested model.
@@ -377,7 +378,7 @@ than receiving duplicate credit for the same submission.
 | [A3: SFT, Reward Modeling, and PPO](../assignments/a3-sft-rm-ppo/README.md) | Week 10, Nov 13 | Week 13, Fri, Dec 4 |
 | Project proposal | Project introduced Week 1 | Week 7, Oct 21 |
 | Project progress update, including baseline and initial results | Follows proposal feedback | Week 12, Nov 25 |
-| Final report, code, experiment record | Reuses the written checkpoints | Week 17, Dec 30 |
+| Final report, code, experiment record | Sole basis for the project grade | Week 17, Dec 30 |
 
 Quiz weeks are 3, 5, 7, 10, and 14. All five quizzes count, each contributing
 2% of the course grade. A3's November 13 release package follows its original
@@ -389,9 +390,12 @@ October 31. No practical deadline coincides with a project deadline or the
 holiday. Core data-quality and scaling exercises can use supplied results
 when extra training would exceed the pilot-tested budget.
 
-Within the project grade, propose question/motivation 20%, experimental design
-25%, evidence/reproducibility 25%, interpretation/iteration 20%, and written
-communication/checkpoints 10%. Undergraduate and master's students have the same
+The proposal and progress report are required checkpoints for feedback and each
+carries 0%. Grade only the final report, code, and experiment record. The rubric
+allocates 20% to question and motivation, 25% to experimental design, 25% to
+evidence and reproducibility, 20% to interpretation and iteration, and 10% to
+written communication, including disclosure of material AI use.
+Undergraduate and master's students have the same
 required work, learning objectives, rubric, points, and maximum scores.
 Optional practice carries no extension bonus or extra-credit grading track.
 

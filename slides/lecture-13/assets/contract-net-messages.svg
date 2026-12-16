@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="375" viewBox="0 0 740 375" role="img" aria-labelledby="title desc">
+  <title id="title">Assigning a deadline check with Contract Net</title>
+  <desc id="desc">The manager asks both helpers. A can consult the syllabus and B can read the latest notice. The manager awards the task to B. B reports Friday at 8 pm and links the notice.</desc>
+  <defs>
+    <marker id="head-20578c" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L11 6L1 11" fill="none" stroke="#20578c" stroke-width="2"/></marker>
+    <marker id="head-28673f" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L11 6L1 11" fill="none" stroke="#28673f" stroke-width="2"/></marker>
+  </defs>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <path d="M91 58 L91 365" fill="none" stroke="#8b9ca9" stroke-dasharray="7 6" stroke-width="2"/>
+    <rect x="5.5" y="4" width="171" height="54" fill="#eff4f7" stroke="#20578c" stroke-width="2"/>
+    <text x="91.0" y="41.0" font-size="30" text-anchor="middle" fill="#142e4b">Manager</text>
+    <path d="M377 58 L377 365" fill="none" stroke="#8b9ca9" stroke-dasharray="7 6" stroke-width="2"/>
+    <rect x="292.0" y="4" width="170" height="54" fill="#eff4f7" stroke="#20578c" stroke-width="2"/>
+    <text x="377.0" y="41.0" font-size="30" text-anchor="middle" fill="#142e4b">Helper A</text>
+    <path d="M649 58 L649 365" fill="none" stroke="#8b9ca9" stroke-dasharray="7 6" stroke-width="2"/>
+    <rect x="564.0" y="4" width="170" height="54" fill="#eff4f7" stroke="#20578c" stroke-width="2"/>
+    <text x="649.0" y="41.0" font-size="30" text-anchor="middle" fill="#142e4b">Helper B</text>
+    <text x="234.5" y="99.0" font-size="30" text-anchor="middle" fill="#20578c">Ask both</text>
+    <path d="M91 108 L374 108" fill="none" stroke="#20578c" marker-end="url(#head-20578c)" stroke-width="3"/>
+    <path d="M91 119 L646 119" fill="none" stroke="#20578c" marker-end="url(#head-20578c)" stroke-width="3"/>
+    <text x="234.0" y="166.0" font-size="30" text-anchor="middle" fill="#28673f">Bid (syllabus)</text>
+    <path d="M377 175 L94 175" fill="none" stroke="#28673f" marker-end="url(#head-28673f)" stroke-width="3"/>
+    <text x="513.5" y="222.0" font-size="30" text-anchor="middle" fill="#28673f">Bid (latest notice)</text>
+    <path d="M649 231 L94 231" fill="none" stroke="#28673f" marker-end="url(#head-28673f)" stroke-width="3"/>
+    <text x="234.0" y="282.0" font-size="30" text-anchor="middle" fill="#20578c">Award to B</text>
+    <path d="M91 291 L646 291" fill="none" stroke="#20578c" marker-end="url(#head-20578c)" stroke-width="3"/>
+    <text x="514.0" y="342.0" font-size="30" text-anchor="middle" fill="#28673f">Fri 8 pm + link</text>
+    <path d="M649 351 L94 351" fill="none" stroke="#28673f" marker-end="url(#head-28673f)" stroke-width="3"/>
+  </g>
+</svg>

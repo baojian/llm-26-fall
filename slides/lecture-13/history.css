@@ -1,0 +1,112 @@
+/* Shared arrangements for the original figures in the history section. */
+.reveal .history-gallery {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  margin: 8px 0 24px;
+}
+.reveal .history-gallery figure {
+  flex: 1 1 0;
+  min-width: 0;
+  margin: 0;
+}
+.reveal .history-gallery img,
+.reveal .history-milestones img {
+  display: block;
+  width: 100%;
+  height: 262px;
+  object-fit: contain;
+  margin: 0;
+  border: 0;
+  box-shadow: none;
+}
+.reveal .history-gallery figcaption {
+  margin-top: 16px;
+  line-height: 1.25;
+}
+.reveal .history-gallery figcaption strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--r-heading-color);
+}
+.reveal .history-milestones {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+  padding: 0;
+  margin: 0 0 28px;
+  list-style: none;
+}
+.reveal .history-milestones li {
+  border-top: 3px solid var(--course-accent);
+  padding: 12px 0 0;
+  margin: 0;
+}
+.reveal .history-milestones time {
+  display: block;
+  color: var(--course-muted);
+  font-size: 24px;
+  font-variant-numeric: tabular-nums;
+}
+.reveal .history-milestones img {
+  height: 155px;
+  margin-top: 18px;
+}
+.reveal .history-page .history-figure {
+  display: block;
+  width: 100%;
+  height: 360px;
+  object-fit: contain;
+  margin: 0 0 20px;
+}
+.reveal .history-page .history-chart {
+  display: block;
+  width: 100%;
+  height: 425px;
+  object-fit: contain;
+}
+.reveal .history-explainer {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 36px;
+  margin: 22px 0 26px;
+}
+.reveal .history-explainer.contract-example {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+}
+.reveal .history-explainer figure {
+  margin: 0;
+}
+.reveal .history-explainer img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  max-height: none;
+  margin: 0;
+  border: 0;
+  box-shadow: none;
+}
+.reveal .history-explainer figcaption {
+  margin-top: 10px;
+  font-size: 24px;
+  line-height: 1.3;
+}
+.reveal .history-readings {
+  display: grid;
+  gap: 28px;
+}
+.reveal .history-book {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  align-items: center;
+  gap: 16px;
+}
+.reveal .history-book figcaption {
+  margin: 0;
+}
+.reveal .history-followup {
+  padding-top: 16px;
+  border-top: 2px solid var(--course-line);
+}

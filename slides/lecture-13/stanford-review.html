@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CS329Z Lecture 1 · Slide-aligned notes</title>
+  <link rel="stylesheet" href="./stanford-review.css">
+  <script type="module" src="./stanford-review.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <span class="course">Stanford <span>CS329Z</span></span>
+      <nav aria-label="Related materials">
+        <a href="./">Fudan Lecture 13</a>
+        <select id="lecture-select" aria-label="Stanford lecture">
+          <option value="1">1 · Intro to Agentic Systems</option>
+          <option value="2">2 · LLMs for Builders</option>
+          <option value="3">3 · RAG + Agents</option>
+        </select>
+        <a id="notes-link" href="./stanford-notes.md">Markdown notes</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="introduction">
+      <p class="kicker" id="lecture-number">Engineering AI Agents · Lecture 1</p>
+      <h1 id="lecture-title">Intro to Agentic Systems</h1>
+      <p class="byline" id="byline">Diyi Yang <span aria-hidden="true">/</span> With Michael Ryan and John Yang</p>
+    </div>
+    <p id="loading" role="status">Loading the slide notes…</p>
+    <div id="reader" hidden>
+      <nav class="page-nav" aria-label="Slide navigation">
+        <label for="slide-select">Go to slide</label>
+        <select id="slide-select"></select>
+        <div class="step-controls">
+          <button type="button" id="previous" aria-label="Previous slide"><span aria-hidden="true">←</span> Previous</button>
+          <button type="button" id="next" aria-label="Next slide">Next <span aria-hidden="true">→</span></button>
+        </div>
+      </nav>
+      <div class="spread">
+        <figure>
+          <div id="slide-image" class="slide-image"></div>
+          <figcaption>
+            <span id="image-caption"></span>
+            <a id="pdf" target="_blank" rel="noopener">Open PDF page ↗</a>
+          </figcaption>
+        </figure>
+        <article aria-labelledby="note-title">
+          <div class="note-meta"><span id="page-count"></span><span class="rule"></span><span id="status"></span></div>
+          <h2 id="note-title" aria-live="polite"></h2>
+          <details id="course-script" lang="zh-CN" open hidden>
+            <summary>复旦第 13 讲 · 中文讲稿</summary>
+            <p id="course-script-text"></p>
+          </details>
+          <div id="note-body"></div>
+          <a id="watch" class="watch" target="_blank" rel="noopener"></a>
+          <div id="related"></div>
+        </article>
+      </div>
+    </div>
+    <footer>
+      <p>The English notes paraphrase the Stanford recording. The Chinese teaching script follows the Fudan slides. Timestamps mark the spoken topic and can differ slightly from the slide change.</p>
+      <p><a id="original-slides" href="https://web.stanford.edu/class/cs329z/slides/lecture01.pdf" target="_blank" rel="noopener">Stanford slides</a>
+        <span aria-hidden="true">·</span> <a id="recording" href="https://www.youtube.com/watch?v=DGI4vucR71w" target="_blank" rel="noopener">Full recording</a>
+        <span aria-hidden="true">·</span> <a id="captions" href="https://reducer.xgoose.org/items/13800" target="_blank" rel="noopener">Timed captions</a></p>
+    </footer>
+  </main>
+</body>
+</html>
