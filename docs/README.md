@@ -23,9 +23,9 @@ and the connection to LLaDA- and Dream-like models; its taught coverage is
 recorded in the plan. There is no separate published Lecture 12 package.
 The final four meetings, Lectures 13–16, focus on LLM agents: foundations and
 tool use; retrieval, memory and planning; learning from feedback; and
-evaluation and applications. These future routes include readings, proposed
-classroom exercises, expected evidence and a CPU fallback; their decks and notebooks
-still need preparation and verification. Edit
+evaluation and applications. Lectures 13–15 share the
+[Intro to Agentic Systems slides](../slides/lecture-13/). The weekly plans
+include readings, proposed classroom exercises and a CPU fallback. Edit
 [the Markdown source](course-revision.md); the same builder generates its HTML.
 
 ## Other course readings

@@ -1,0 +1,8 @@
+{
+  "number": "13",
+  "title": "Intro to Agentic Systems",
+  "subtitle": "How does an observation change the next action?",
+  "language": "en",
+  "notebook": "practice.ipynb",
+  "demo": "./demo.js"
+}

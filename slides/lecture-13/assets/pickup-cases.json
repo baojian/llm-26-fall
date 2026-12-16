@@ -1,0 +1,40 @@
+{
+  "routine": {
+    "label": "Ready for pickup",
+    "hold": {
+      "kind": "ready",
+      "source": "H17",
+      "desk": "East Desk"
+    },
+    "bulletins": {}
+  },
+  "moved": {
+    "label": "Pickup moved",
+    "hold": {
+      "kind": "redirect",
+      "source": "H17",
+      "bulletin": "B4"
+    },
+    "bulletins": {
+      "B4": {
+        "kind": "ready",
+        "source": "B4",
+        "desk": "West Desk"
+      }
+    }
+  },
+  "unavailable": {
+    "label": "Bulletin unavailable",
+    "hold": {
+      "kind": "redirect",
+      "source": "H17",
+      "bulletin": "B4"
+    },
+    "bulletins": {
+      "B4": {
+        "kind": "unavailable",
+        "source": "B4"
+      }
+    }
+  }
+}

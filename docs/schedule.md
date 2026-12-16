@@ -57,9 +57,9 @@ Weeks follow the university academic calendar: they run Sunday through Saturday,
 | 10 | Wed, Nov 11, 2026 | [Data preparation, evaluation and experimental design](lecture-10-data-evaluation.html) | Quiz 4; [A3 release Friday, Nov 13](../assignments/a3-sft-rm-ppo/README.md) |
 | 11 | Wed, Nov 18, 2026 | [Diffusion models and diffusion language models](../slides/lecture-11/) | — |
 | 12 | Wed, Nov 25, 2026 | [Learning denoisers: DDPM, D3PM and diffusion language models](course-revision.html#lecture-12-learning-denoisers-in-ddpm-and-d3pm) | Project progress update due |
-| 13 | Wed, Dec 2, 2026 | [LLM agents I: foundations and tool use](course-revision.html#lecture-13-llm-agents-i-foundations-and-tool-use) | A3 due Friday, Dec 4 |
-| 14 | Wed, Dec 9, 2026 | [LLM agents II: retrieval, memory and planning](course-revision.html#lecture-14-llm-agents-ii-retrieval-memory-and-planning) | Quiz 5 |
-| 15 | Wed, Dec 16, 2026 | [LLM agents III: learning from feedback](course-revision.html#lecture-15-llm-agents-iii-learning-from-feedback) | — |
+| 13 | Wed, Dec 2, 2026 | [LLM agents I: foundations and tool use](course-revision.html#lecture-13-llm-agents-i-foundations-and-tool-use) · [Shared slides](../slides/lecture-13/) | A3 due Friday, Dec 4 |
+| 14 | Wed, Dec 9, 2026 | [LLM agents II: retrieval, memory and planning](course-revision.html#lecture-14-llm-agents-ii-retrieval-memory-and-planning) · [Shared slides](../slides/lecture-13/) (continue from slide 35) | Quiz 5 |
+| 15 | Wed, Dec 16, 2026 | [LLM agents III: learning from feedback](course-revision.html#lecture-15-llm-agents-iii-learning-from-feedback) · [Shared slides](../slides/lecture-13/) | — |
 | 16 | Wed, Dec 23, 2026 | [LLM agents IV: evaluation and applications](course-revision.html#lecture-16-llm-agents-iv-evaluation-and-applications) | Last class |
 
 - October 7 falls on the National Day holiday. Its meeting moves to Saturday,
@@ -92,7 +92,7 @@ Weeks follow the university academic calendar: they run Sunday through Saturday,
 - Quiz 5 stays on December 9 with its previously published core scope;
   the schedule change does not add agent topics to the quiz.
 - December 23's agent evaluation lesson includes an audit of claims and evidence.
-  Project checkpoints remain individual written submissions through eLearning.
+  The proposal and progress report are required, ungraded submissions for feedback through eLearning.
 - Weeks 17–18 (Dec 27, 2026 – Jan 9, 2027) are exam weeks with no classes.
   The final project report, code, and experiment record are due December 30.
 - Holiday dates follow the university administration office's notices. The
@@ -117,7 +117,7 @@ have the same requirements, points, and deadlines.
 | [A3: SFT, Reward Modeling, and PPO](../assignments/a3-sft-rm-ppo/README.md) | November 13 | Friday, December 4 |
 | Project proposal | Project introduced September 9 | October 21 |
 | Project progress update | Follows proposal feedback | November 25 |
-| Final report, code, and experiment record | Builds on project checkpoints | December 30 |
+| Final report, code, and experiment record | Sole basis for the project grade | December 30 |
 
 The A3 release package is dated November 13, following the instructor's
 November 13 confirmation; its original scheduled release was November 11.

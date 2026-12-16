@@ -249,6 +249,12 @@ try {
   }
   for (const language of ['en', 'zh']) {
     await page.goto(`${origin}/index.html?lang=${language}`, { waitUntil: 'networkidle' });
+    const grading = await page.locator('#project-grading').innerText();
+    assert.match(grading, language === 'en' ? /Each carries 0%.*Only the final report, code, and experiment record/ : /两项均占 0%.*仅依据最终报告、代码和实验记录/);
+    const projectGuide = await context.newPage();
+    await projectGuide.goto(`${origin}/docs/project-candidates.html?lang=${language}`);
+    assert.equal(await projectGuide.getByText(grading, { exact: true }).count(), 1);
+    await projectGuide.close();
     const releasedRow = page.locator('#lecture-11');
     const releasedTitle = await releasedRow.locator('td').nth(2).locator('strong').textContent();
     assert.match(releasedTitle, language === 'en' ? /diffusion models.*diffusion language models/i : /扩散模型.*扩散语言模型/);
@@ -266,6 +272,19 @@ try {
     for (const number of ['12', '13', '14', '15', '16']) {
       await page.goto(`${origin}/index.html?lang=${language}`, { waitUntil: 'networkidle' });
       const row = page.locator(`#lecture-${number}`);
+      if (['13', '14', '15'].includes(number)) {
+        const shared = row.locator('a[data-local-path="/slides/lecture-13/"]');
+        assert.match(await shared.innerText(), language === 'en' ? /Intro to Agentic Systems/ : /共用课件/);
+        assert.equal(await shared.getAttribute('href'), `${origin}/slides/lecture-13/`);
+      }
+      if (number === '14') {
+        const resume = row.locator('a[href="slides/lecture-13/#/architecture-tools"]');
+        const [continued] = await Promise.all([context.waitForEvent('page'), resume.click()]);
+        await continued.evaluate(() => window.courseReady);
+        await continued.locator('#architecture-tools.present').waitFor();
+        assert.equal(await continued.evaluate(() => Reveal.getIndices().h + 1), 35);
+        await continued.close();
+      }
       const plan = row.locator('a[href^="docs/course-revision.html#"]');
       assert.equal(await plan.count(), 1);
       const label = number === '12'
@@ -284,7 +303,7 @@ try {
   assert.deepEqual(errors, [], 'Browser errors or external runtime dependencies.');
   console.log('Passed bilingual articles, six accessible diagrams, tabs, copying, anchors, mobile layout, print, offline viewing, shared language controls, and project catalog filter/reset/topic navigation.');
   console.log('Review images: slides/.checks/notes/');
-  console.log('Passed Week 8–10 notes, Lecture 11 slide navigation, Lecture 12 coverage, four agent plans, equations, local links, mobile layouts, print and bilingual course rows.');
+  console.log('Passed Week 8–10 notes, Lecture 11 slide navigation, Lecture 12 coverage, shared Lectures 13–15 slides, agent plans, the bilingual project grading policy, equations, local links, mobile layouts and print.');
 } finally {
   await browser?.close();
   await new Promise(resolve => server.close(resolve));

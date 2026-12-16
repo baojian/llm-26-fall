@@ -345,6 +345,7 @@
         <td><strong>LLM agents I: foundations and tool use</strong><span class="lens">What turns a language model into an agent that can act and use tools?</span></td>
         <td>Agents, environments and trajectories; fixed workflows and agent loops; tool schemas, observations and stopping rules; ReAct-style interaction, error recovery and action budgets.
           <div class="practice"><strong>Practice:</strong> Trace a bounded agent, repair a failed tool call and compare task success and cost with direct generation.</div>
+          <div class="materials"><strong>Slides:</strong> <a href="slides/lecture-13/" data-local-path="/slides/lecture-13/" target="_blank" rel="noopener noreferrer">Intro to Agentic Systems (Lectures 13–15)</a></div>
           <div class="materials"><strong>Plan:</strong> <a href="docs/course-revision.html#lecture-13-llm-agents-i-foundations-and-tool-use">Lecture 13 preparation plan</a></div>
           <div class="materials"><strong>References:</strong> <a href="https://arxiv.org/abs/2210.03629" target="_blank" rel="noopener noreferrer">ReAct</a></div></td>
         <td>A3 due Friday, December 4</td>
@@ -355,6 +356,7 @@
         <td><strong>LLM agents II: retrieval, memory and planning</strong><span class="lens">How should an agent find evidence, remember useful information and plan its next action?</span></td>
         <td>Retrieval as a tool; evidence support and abstention; working context and persistent memory; task decomposition, replanning and recovery under a fixed budget.
           <div class="practice"><strong>Practice:</strong> Diagnose a retrieval or planning failure, then compare agent behavior with and without memory on the same held-out tasks.</div>
+          <div class="materials"><strong>Slides:</strong> <a href="slides/lecture-13/" data-local-path="/slides/lecture-13/" target="_blank" rel="noopener noreferrer">Intro to Agentic Systems (Lectures 13–15)</a> · <a href="slides/lecture-13/#/architecture-tools" target="_blank" rel="noopener noreferrer">Continue from slide 35</a></div>
           <div class="materials"><strong>Plan:</strong> <a href="docs/course-revision.html#lecture-14-llm-agents-ii-retrieval-memory-and-planning">Lecture 14 preparation plan</a></div>
           <div class="materials"><strong>References:</strong> <a href="https://arxiv.org/abs/2005.11401" target="_blank" rel="noopener noreferrer">RAG</a> · <a href="https://arxiv.org/abs/2303.11366" target="_blank" rel="noopener noreferrer">Reflexion</a></div></td>
         <td>Quiz 5</td>
@@ -365,6 +367,7 @@
         <td><strong>LLM agents III: learning from feedback</strong><span class="lens">How can feedback improve an agent, with or without changing its parameters?</span></td>
         <td>Demonstrations and tool-use trajectories; supervised learning and reinforcement learning; task and step rewards, credit assignment and verifiers; reflection in memory versus parameter updates.
           <div class="practice"><strong>Practice:</strong> Identify trajectory learning targets, check a toy return and audit a feedback comparison for reward quality, leakage and cost.</div>
+          <div class="materials"><strong>Slides:</strong> <a href="slides/lecture-13/" data-local-path="/slides/lecture-13/" target="_blank" rel="noopener noreferrer">Intro to Agentic Systems (Lectures 13–15)</a></div>
           <div class="materials"><strong>Plan:</strong> <a href="docs/course-revision.html#lecture-15-llm-agents-iii-learning-from-feedback">Lecture 15 preparation plan</a></div>
           <div class="materials"><strong>References:</strong> <a href="https://arxiv.org/abs/2302.04761" target="_blank" rel="noopener noreferrer">Toolformer</a> · <a href="docs/rl-posttraining-and-agents.md">Reading guide</a></div></td>
         <td>—</td>
@@ -388,7 +391,7 @@
       </tr>
     </tbody></table></div>
     <p>November 29 coverage update: Lectures 11–12 covered diffusion models. Lecture 12 focused on learning denoisers in DDPM and D3PM and the connection to LLaDA- and Dream-like language models.</p>
-    <p>The final four lectures, 13–16, focus on LLM agents: foundations and tool use; retrieval, memory and planning; learning from feedback; and evaluation and applications. Their links lead to preparation plans; slide and notebook packages will be added after verification.</p>
+    <p>Lectures 13–15 share the Intro to Agentic Systems slides. The Lecture 16 plan covers agent evaluation and applications.</p>
     <p>There are 16 teaching sessions, including the Saturday make-up class on October 10. References will remain available on this course page. December 23 covers LLM agent evaluation and applications, including an audit of project evidence. Individual project feedback is provided through written comments and office hours.</p>
 </section>
 <section id="assessment">
@@ -409,6 +412,7 @@
     </div>
     <div class="card">
       <p id="project"><strong>Individual project:</strong> One project per student, centered on an important, interesting, and answerable question. Ambitious AI-assisted work is welcome. A strong project develops evidence through successive experiments and explains what changed in the student's understanding.</p>
+      <p id="project-grading">The proposal and progress report are required checkpoints for feedback. Each carries 0%. Only the final report, code, and experiment record determine the project grade, worth 45% of the course grade. You may revise your question or approach as your work develops.</p>
       <p class="callout" id="project-candidates"><a href="docs/project-candidates.html">Propose your own project or explore 48 candidates</a> · October 10, 2026. Start with a topic that interests you, or browse recent papers, concrete experiments, and open-source contribution opportunities. Student-proposed projects follow the same individual-project requirements and rubric.</p>
       <h3>Choosing a question</h3>
       <ol>
@@ -423,18 +427,18 @@
       <h3>Written checkpoints</h3>
       <ol>
         <li><span>Week 7 · Proposal (one page), due October 21.</span> Motivation, relevant prior work, an uncertain question, baseline, evaluation plan, and approximate compute budget. Later-topic projects may use a supplied baseline before those lectures occur.</li>
-        <li><span>Week 12 · Progress update (up to two pages), due November 25.</span> A working baseline, inspected evaluation examples, initial measurements, and one controlled comparison. Discuss a finding or failure, a competing explanation, and the next experiment. Staff provide written feedback; incorporate it in the final report.</li>
+        <li><span>Week 12 · Progress update (up to two pages), due November 25.</span> A working baseline, inspected evaluation examples, initial measurements, and one controlled comparison. Discuss a finding or failure, a competing explanation, and the next experiment. Staff provide written feedback to guide further work.</li>
         <li><span>Week 17 · Final submission, due December 30.</span> The main report is limited to six pages; references and appendices have no page limit. Include code and a concise experiment record. Use the <a href="https://www.overleaf.com/latex/templates/association-for-computational-linguistics-acl-conference/jvxskxpnznfj" target="_blank" rel="noopener noreferrer">ACL template</a>. Checkpoint text can be revised into the report.</li>
       </ol>
       <p>No slides, posters, oral defenses, or group deliverables are required. Peer discussion is welcome; each student submits and is assessed on their own work.</p>
-      <h3>Experiment record and proposed rubric</h3>
+      <h3>Experiment record and final project rubric</h3>
       <p>Record the configurations, data versions/splits, metrics, and artifact locations needed to trace the main results. Include a brief account of material AI assistance and key decisions: what was proposed, how it was checked, what was adopted or revised, and why. A complete prompt transcript is not required.</p>
       <div class="table-wrap"><table><thead><tr><th scope="col">Criterion</th><th scope="col">Share of project grade</th><th scope="col">Evidence</th></tr></thead><tbody>
         <tr><td>Question and motivation</td><td>20%</td><td>Significance, prior work, and a clear uncertainty</td></tr>
         <tr><td>Experimental design</td><td>25%</td><td>Baselines, controls, metrics, and appropriate comparisons</td></tr>
         <tr><td>Evidence and reproducibility</td><td>25%</td><td>Correct implementation, traceable runs, and inspected results</td></tr>
         <tr><td>Interpretation and iteration</td><td>20%</td><td>Failure analysis, alternative explanations, limitations, and follow-up experiments</td></tr>
-        <tr><td>Written communication and checkpoints</td><td>10%</td><td>Clear report, timely progress records, and transparent AI use</td></tr>
+        <tr><td>Written communication</td><td>10%</td><td>A clear final report and transparent disclosure of material AI use</td></tr>
       </tbody></table></div>
     </div>
   </div>

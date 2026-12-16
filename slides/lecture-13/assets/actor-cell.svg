@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="614" height="324" viewBox="0 0 614 324" role="img" aria-labelledby="title desc">
+  <title id="title">Reading and writing a cell actor</title>
+  <desc id="desc">The caller asks a cell to store 4 in place of 3. After the write, a read returns 4.</desc>
+  <defs>
+    <marker id="head-20578c" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L11 6L1 11" fill="none" stroke="#20578c" stroke-width="2"/></marker>
+    <marker id="head-28673f" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L11 6L1 11" fill="none" stroke="#28673f" stroke-width="2"/></marker>
+  </defs>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <path d="M85 58 L85 314" fill="none" stroke="#8b9ca9" stroke-dasharray="7 6" stroke-width="2"/>
+    <rect x="5.0" y="4" width="160" height="54" fill="#eff4f7" stroke="#20578c" stroke-width="2"/>
+    <text x="85.0" y="41.0" font-size="30" text-anchor="middle" fill="#142e4b">Caller</text>
+    <path d="M425 58 L425 314" fill="none" stroke="#8b9ca9" stroke-dasharray="7 6" stroke-width="2"/>
+    <rect x="336.0" y="4" width="178" height="54" fill="#eff4f7" stroke="#20578c" stroke-width="2"/>
+    <text x="425.0" y="41.0" font-size="30" text-anchor="middle" fill="#142e4b">Cell actor</text>
+    <text x="445" y="97.0" font-size="30" text-anchor="start" fill="#526371">Holds 3</text>
+    <text x="255.5" y="128.0" font-size="30" text-anchor="middle" fill="#20578c">Store 4</text>
+    <path d="M85 137 L422 137" fill="none" stroke="#20578c" marker-end="url(#head-20578c)" stroke-width="3"/>
+    <text x="445" y="150.0" font-size="30" text-anchor="start" fill="#28673f">Holds 4</text>
+    <text x="255.5" y="212.0" font-size="30" text-anchor="middle" fill="#20578c">Read value</text>
+    <path d="M85 221 L422 221" fill="none" stroke="#20578c" marker-end="url(#head-20578c)" stroke-width="3"/>
+    <text x="255.5" y="288.0" font-size="30" text-anchor="middle" fill="#28673f">4</text>
+    <path d="M425 297 L88 297" fill="none" stroke="#28673f" marker-end="url(#head-28673f)" stroke-width="3"/>
+  </g>
+</svg>

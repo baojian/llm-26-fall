@@ -141,8 +141,14 @@ Lecture 12 continued the diffusion sequence, focusing on learning denoisers
 in DDPM and D3PM and the connection to LLaDA- and Dream-like models. Its
 [coverage record](../docs/course-revision.html#lecture-12-learning-denoisers-in-ddpm-and-d3pm)
 links the existing slides and review papers; no separate Lecture 12 deck or
-notebook is published. Lectures 13–16 are planned as four meetings on LLM
-agents. See the [current preparation routes](../docs/course-revision.html).
+notebook is published.
+
+[Intro to Agentic Systems](lecture-13/index.html) is the shared deck for
+Lectures 13–15. Its 132 slides cover agent history, architectures and compound
+systems, structured I/O and context engineering, challenges, and RAG with agents.
+Lecture 14 [continues at slide 35](lecture-13/index.html#/architecture-tools).
+The [practice notebook](lecture-13/practice.ipynb) and
+[source reader](lecture-13/stanford-review.html) accompany the deck.
 
 ## Teaching from a classroom browser
 

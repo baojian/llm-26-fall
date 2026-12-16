@@ -934,6 +934,21 @@ try {
     for (const outline of outlines) assert.deepEqual(outline.topics, outlines[0].topics);
     assert.deepEqual(outlines.map(outline => outline.active), [[0], [1], [2], [3], [3]]);
   }
+  if (folder === 'lecture-13') {
+    const narrow = await context.newPage();
+    await narrow.setViewportSize({ width: 390, height: 844 });
+    await narrow.goto(url + '#/outline-history', { waitUntil: 'networkidle' });
+    await narrow.locator('#outline-history.present a[href="#rag-why-retrieval"]').click();
+    await narrow.locator('#rag-why-retrieval.present').waitFor();
+    assert.equal(new URL(narrow.url()).hash, '#/rag-why-retrieval');
+    await narrow.locator('#rag-page-11').evaluate(slide => slide.closest('.scroll-page').scrollIntoView());
+    await narrow.waitForURL(current => current.hash === '#/rag-page-11');
+    const appendix = slideSources(source).find(slide => slide.id === 'rag-why-retrieval');
+    const speech = appendix.section.split('\nNote:\n')[1].split('\n\n')[0];
+    await narrow.goto(url + 'stanford-review.html?lecture=3#p=10');
+    assert.equal(await narrow.locator('#course-script-text:visible').innerText(), speech);
+    await narrow.close();
+  }
   if (exportPDF) {
     if (folder === 'lecture-03') {
       // Reproduce a chart fetch that finishes after Reveal replaces the print
