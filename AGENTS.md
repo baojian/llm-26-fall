@@ -38,11 +38,12 @@ up to **six pages of main content**. References and appendices do not count
 toward this limit and have no page limit. Code and a concise experiment record
 are also required. Apply this limit equally to all students.
 
-Instructor decision, December 16, 2026: the proposal and progress report are
-required, ungraded checkpoints for feedback. Apply the full project rubric
-only to the final report, code, and experiment record. Evaluate the question
-and approach in that submission independently of the earlier plans. The
-individual project contributes 45% of the course grade.
+Instructor decision, December 20, 2026: restore the original project rubric.
+This supersedes the December 16 change. The required proposal and progress
+report count toward “Written communication and checkpoints” (10% of the
+project grade). Assess timely progress records, final report clarity and
+transparent AI use together. The rubric assigns no separate weights to the
+two checkpoints. The project remains 45% of the course grade.
 
 Instructor decision, October 9, 2026: students may propose an NLP or LLM project
 based on their own interests. Present this as the first project category, ahead
