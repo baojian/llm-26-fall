@@ -92,7 +92,9 @@ Weeks follow the university academic calendar: they run Sunday through Saturday,
 - Quiz 5 stays on December 9 with its previously published core scope;
   the schedule change does not add agent topics to the quiz.
 - December 23's agent evaluation lesson includes an audit of claims and evidence.
-  The proposal and progress report are required, ungraded submissions for feedback through eLearning.
+- Submit the required proposal and progress report individually through eLearning.
+  Both count toward “Written communication and checkpoints” (10% of the
+  [project grade](../index.html#project-grading)).
 - Weeks 17–18 (Dec 27, 2026 – Jan 9, 2027) are exam weeks with no classes.
   The final project report, code, and experiment record are due December 30.
 - Holiday dates follow the university administration office's notices. The
@@ -117,7 +119,7 @@ have the same requirements, points, and deadlines.
 | [A3: SFT, Reward Modeling, and PPO](../assignments/a3-sft-rm-ppo/README.md) | November 13 | Friday, December 4 |
 | Project proposal | Project introduced September 9 | October 21 |
 | Project progress update | Follows proposal feedback | November 25 |
-| Final report, code, and experiment record | Sole basis for the project grade | December 30 |
+| Final report, code, and experiment record | Builds on project checkpoints | December 30 |
 
 The A3 release package is dated November 13, following the instructor's
 November 13 confirmation; its original scheduled release was November 11.
