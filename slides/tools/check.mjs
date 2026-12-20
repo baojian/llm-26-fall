@@ -893,6 +893,20 @@ try {
     assert.equal(await graph.getAttribute('aria-label'), initialReview);
     assert.equal(await page.getByRole('button', { name: 'Use context I', exact: true }).getAttribute('aria-pressed'), 'true');
   }
+  if (folder === 'lecture-16') {
+    await page.evaluate(() => Reveal.slide(Reveal.getIndices(document.getElementById('mix')).h));
+    const scores = page.locator('#mix-scores');
+    assert.match(await scores.textContent(), /77\.5%.*77\.5%.*Tie/);
+    await page.locator('#mix-low').click();
+    assert.match(await scores.textContent(), /75\.0%.*83\.0%.*\+8\.0 points/);
+    await page.locator('#mix-high').click();
+    assert.match(await scores.textContent(), /81\.7%.*68\.3%.*−13\.3 points/);
+    await page.locator('#missing-share').fill('100');
+    assert.match(await scores.textContent(), /90\.0%.*50\.0%.*−40\.0 points/);
+    await page.locator('#mix-form button[type="reset"]').click();
+    assert.equal(await page.locator('#missing-share').inputValue(), '25');
+    assert.match(await scores.textContent(), /77\.5%.*77\.5%.*Tie/);
+  }
   if (folder === 'lecture-01') {
     const developmentStart = ids.indexOf('outline-development');
     const currentModelsStart = ids.indexOf('models-2026');

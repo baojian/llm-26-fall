@@ -1,6 +1,6 @@
-# Course progress and the final four lectures on LLM agents
+# Course progress, LLM agents and final project review
 
-## Current progress: November 29, 2026
+## Current progress · December 20, 2026
 
 The instructor confirms that Lectures 8–10 have covered InstructGPT, SFT,
 reward models, REINFORCE/PPO, GRPO and DPO. These are prerequisites for the
@@ -13,10 +13,9 @@ protocol reference for the experiments below.
 diffusion models and diffusion language models. Lecture 12 focused on
 **learning the denoiser in DDPM and D3PM**, then explained how these ideas
 lead to language models such as **LLaDA and Dream**.
-The instructor confirmed this coverage on November 29 and assigned the
-remaining four meetings, **Lectures 13–16, to LLM agents**. The preparation
-routes below develop tool use, retrieval and memory, learning from feedback,
-and evaluation and applications.
+Lectures 13–15 cover tools, retrieval, memory and learning from feedback.
+The December 20 revision dedicates [Lecture 16](../slides/lecture-16/) to
+the three assignments, proposal and progress reports, and final submission.
 The [current schedule](schedule.md) and [notes index](README.md) carry this
 sequence. Existing assessment dates and weights remain unchanged.
 
@@ -44,14 +43,14 @@ dates and class times use **Asia/Shanghai (UTC+08:00)**.
   details needed for the common exercises, and provide a preparation notebook.
 - Plan 16 teaching meetings. The Week 5 meeting moves from October 7 to
   Saturday, October 10. Teach Transformers there and advance later topics by
-  one meeting. Use the final four meetings for LLM agents, with project
-  evidence and revision guidance integrated into the final agent lesson.
+  one meeting. Use the last meeting to revisit assignment experiments and
+  help students check their individual project submissions.
 - Retain NLP foundations and the useful spring notebooks. Add explicit data,
   training, resource-accounting, and evaluation work from CS336.
 - Build on the completed post-training sequence. Use brief prerequisite checks
   instead of another SFT, PPO, DPO or GRPO derivation. Connect these methods
   to learning from agent trajectories in Lecture 15.
-- Carry one small, versioned task collection through the four agent lectures
+- Carry one small, versioned task collection through the three agent lectures
   where suitable. Keep its evaluation questions held out
   of model tuning. Each class changes one declared factor
   and produces an interpretable comparison; students need not change projects.
@@ -91,17 +90,15 @@ mandatory curriculum delivered during every meeting.
 | 13 | Dec 2 | LLM agents I: foundations and tool use | Trace and check a bounded agent loop against a direct-generation baseline |
 | 14 | Dec 9 | LLM agents II: retrieval, memory and planning | Compare evidence access and planning policies under the same task and action budget |
 | 15 | Dec 16 | LLM agents III: learning from feedback | Distinguish memory-based improvement from parameter updates and audit trajectory rewards |
-| 16 | Dec 23 | LLM agents IV: evaluation and applications | Evaluate an agent application, diagnose failures and connect claims to reproducible evidence |
+| 16 | Dec 23 | [Assignments and the final project](../slides/lecture-16/) | Compare homework results, interpret the two checkpoints and trace a final claim to code and evidence |
 | 17 | Dec 30 | Final submission; no lecture | Report, code, and experiment record |
 
 BERT is introduced as a bidirectional architecture/objective contrast in Week 5,
 revisited through classification in Week 10, and provides a contrast for
 masked prediction in the diffusion sequence and representations in retrieval.
-It has no standalone survey week. Weeks 13–16 form one agent sequence;
-the final meeting connects agent evaluation to project claims and evidence.
-
-All 16 meetings retain instruction and practical work. Project checkpoints
-are written submissions; agent classroom activities add no graded deliverable.
+It has no standalone survey week. The last meeting uses a retrieval example
+to connect the assignments and the individual project. All classroom exercises
+are ungraded. Project checkpoints remain written submissions.
 
 The instructor moved scaling to Week 7 for Jiaxuan Zou's guest talk,
 [How to Build a Scientific Scaling Ladder](https://jiaxuanzou0714.github.io/blog/2026/how-to-build-scientific-scaling-ladder/),
@@ -224,43 +221,38 @@ no large-agent training run is required. If supplied results are synthetic,
 label them as illustrations. Report training and evaluation budgets separately,
 and evaluate actual task outcomes independently of the training reward.
 
-## Lecture 16: LLM agents IV — evaluation and applications
+## Lecture 16 · Assignments and the final project
 
-**December 23 · 135 minutes · preparation plan.** How do we establish that
-an agent helps on a real task, and identify what still fails?
-Use coding, information-seeking and scientific-tool examples to connect agent
-design choices to reproducible evidence. Students should compare an agent with
-a direct model and a fixed workflow, inspect its traces and qualify its claims.
+**December 23 · 135 minutes.** What does your evidence let you claim?
+Use the [slides](../slides/lecture-16/), [timed teaching plan](../slides/lecture-16/teaching-plan.md),
+[offline notebook](../slides/lecture-16/practice.ipynb) and
+[final project checklist](lecture-16-final-project.html).
 
-| Period | Teaching route | Proposed student evidence |
+| Period | Discussion | Ungraded practice |
 | --- | --- | --- |
-| 1, 45 min | Agent applications and benchmark design; environments, task splits and outcome checks | E01, 10 min: specify a task, a simpler baseline and an independent success criterion |
-| 2, 45 min | Tool, retrieval, planning and reward failures; repeated runs, resource use and budget exhaustion | E02, 12 min: classify failed traces and check whether a gain survives a matched-budget comparison |
-| 3, 45 min | Agent ablations and reproducible reporting; transfer the evidence audit to individual projects | E03, 15 min: link one claim to code, configuration and results, then write its limitation and revision step |
+| 13:30–14:15 | A1 tokenization and language models, A2 training and deduplication, A3 SFT, reward modeling and PPO | E01–E03 compare units, training budgets and paired outcomes |
+| 14:25–15:10 | The one-page proposal and the progress report of up to two pages | E04–E05 turn a topic into a testable question and investigate a regression |
+| 15:25–16:10 | Report structure, rubric, code, experiment record, AI disclosure and submission questions | E06 trace a numerical claim and state its limits |
 
-Read [SWE-bench](https://arxiv.org/abs/2310.06770) as an evaluation-design
-case; a full benchmark run is not required. Prepare a small local task suite
-and replayable traces with independently checked outcomes. Report success,
-tool calls, tokens, wall time and failure categories, counting all attempts.
-Distinguish replay validation from live agent evaluation and a classroom
-fixture from a benchmark score. Multi-agent coordination is optional discussion
-with the same requirement to count total cost.
+A fictional library assistant links the two project discussions. Showing three
+passages yields more supported answers and fewer correct abstentions. Students
+can use this example throughout or work privately with their own evidence.
+The examples are synthetic and require no new project experiment.
 
-Use the [project guidance](project-candidates.html) and
-[Lecture 10 experiment-report template](lecture-10-data-evaluation.html#11-a-minimum-useful-experiment-report)
-for the closing evidence audit. Provide an authored example as a fallback and
-keep student work private. Projects retain their chosen topics; no switch to
-agents or new large experiment is required. The final report still allows six
-pages of main content, excluding references and appendices. Report, code and
-experiment record remain due December 30, 23:59 Asia/Shanghai, with no new
-presentation or oral assessment.
+Both earlier reports are required feedback checkpoints worth 0% each.
+Students may change direction. Only the final report, code and experiment
+record determine the project grade, worth 45% of the course grade. Submit
+individually through [eLearning](https://elearning.fudan.edu.cn/) by
+**December 30, 2026, 23:59 Asia/Shanghai**. Use the ACL template with up
+to six pages of main content. References and appendices have no page limit.
+No presentation, poster or oral defense is required.
 
 ## Preparation status and compute budgets
 
 Lecture 11's 69-slide package is available, and Lecture 12's taught diffusion
 coverage is recorded above. The shared deck for Lectures 13–15 includes a
-[practice notebook](../slides/lecture-13/practice.ipynb). The exercise IDs
-and timings in the four weekly plans are proposed classroom activities.
+[practice notebook](../slides/lecture-13/practice.ipynb).
+Lecture 16 has six discussions with [offline checks](../slides/lecture-16/practice.ipynb).
 All classroom activities are ungraded.
 Preserve a CPU route for every lesson. The following
 optional live-demo budgets are **unmeasured planning estimates**, not course-pool
@@ -273,7 +265,7 @@ allocations or claims about an already-tested model.
 | 13 | CPU tools and replayed agent episodes; 0 GPU-hours | One 16–24 GB GPU; up to 0.25 GPU-hours for bounded generation across all runs |
 | 14 | CPU retrieval, memory and planning traces; 0 GPU-hours | One 16–24 GB GPU; up to 0.25 GPU-hours for bounded generation across all runs |
 | 15 | CPU trajectory calculations and feedback comparisons; 0 GPU-hours | One 16–24 GB GPU; up to 0.25 GPU-hours for inference across all runs; no large-agent training |
-| 16 | CPU task checks, saved agent traces and evidence audit; 0 GPU-hours | One 16–24 GB GPU; up to 0.25 GPU-hours for bounded evaluation across all runs |
+| 16 | Synthetic assignment examples and project review on CPU, 0 GPU-hours | None required |
 
 These are per-lecture totals across devices and attempts, not per-run allowances.
 Pin the model and data before a live rehearsal; measure memory/runtime and reduce
@@ -297,7 +289,7 @@ available as references; do not delete their source files.
 | BERT notebook | Masked prediction, contextual embeddings, classification example | Standalone BERT/SpanBERT family survey | Integrate architecture comparison with evaluation and retrieval |
 | SFT/RM/PPO notebook | SFT, response-token masking, preference data, reward diagnostics; PPO/GAE as taught | Full classroom notebook implementation optional; A3 separately requires its fixed GPT-2 SFT/RM/PPO recipe | Post-training foundations completed across Weeks 8–10; learning from agent trajectories in Week 15 |
 | L10 retrieval/RAG | TF-IDF/BM25, dense retrieval, reranking, pipeline and evaluation | Detailed ColBERT internals optional; retrieval is integrated into Week 14's agent lesson | Evidence support, abstention, and retrieval-versus-generation failure analysis |
-| Frontier sessions | Diffusion and denoiser learning in Weeks 11–12; four agent meetings in Weeks 13–16 | Standalone inference survey and additional diffusion meeting superseded | Agent tools, memory, learning, evaluation and applications with explicit budgets |
+| Frontier sessions | Diffusion and denoiser learning in Weeks 11–12; agents in Weeks 13–15 and project review in Week 16 | Standalone inference survey and additional diffusion meeting superseded | Agent tools, memory, learning, evaluation and applications with explicit budgets |
 
 Spring sources inspected:
 [course outline](https://baojian.github.io/llm-26/),
@@ -322,7 +314,7 @@ requirements for this course.
 | L09/L11 scaling; A3 | Week 7 | Fit supplied run results and optionally add small local runs; no Stanford API dependency |
 | L12 evaluation | Week 10 and project | Choose appropriate tasks, audit validity, and qualify conclusions |
 | L15–16 post-training; A5 | Weeks 8–10; A3 context | SFT/RM/PPO, DPO and GRPO already covered; A3 requires its supplied GPT-2 SFT/RM/PPO recipe |
-| L10 inference; A2 systems selections | Supporting material for Weeks 13–16 | Account for agent latency, tokens and total attempts; caching/batching/quantization, custom kernels and distributed training remain optional depth |
+| L10 inference; A2 systems selections | Supporting material for Weeks 13–15 | Account for agent latency, tokens and total attempts; caching/batching/quantization, custom kernels and distributed training remain optional depth |
 
 Source repositories:
 [lectures](https://github.com/stanford-cs336/lectures),

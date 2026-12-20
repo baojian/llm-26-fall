@@ -1,12 +1,12 @@
 # RL reading guide for LLM post-training and agents
 
 These optional resources support the post-training foundations covered across
-Lectures 8–10 (SFT, reward models, REINFORCE/PPO, GRPO and DPO) and the four
-LLM-agent lectures, 13–16 (tools; retrieval, memory and planning; learning from
-feedback; evaluation and applications). Lectures 11–12 covered diffusion
-models, including DDPM/D3PM denoiser learning and the connection to LLaDA and Dream.
-See the [course schedule](schedule.md). They introduce no new graded deliverable
-or deadline.
+Lectures 8–10 (SFT, reward models, REINFORCE/PPO, GRPO and DPO) and the three
+LLM-agent lectures, 13–15 (tools, retrieval, memory, planning and learning
+from feedback). Lectures 11–12 covered diffusion models, including DDPM/D3PM
+denoiser learning and the connection to LLaDA and Dream. Lecture 16 reviews
+the assignments and individual project. See the [course schedule](schedule.md).
+These readings introduce no new graded deliverable or deadline.
 
 We organize the material around two training settings: **alignment and
 reasoning through response generation**, and **interactive decision-making

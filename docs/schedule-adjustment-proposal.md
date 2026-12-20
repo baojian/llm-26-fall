@@ -2,12 +2,12 @@
 
 **Prepared and approved:** September 29, 2026. **Status:** approved for publication.
 
-**November 29 topic update:** the lecture-topic table below is a historical
+**December 20 update.** The lecture-topic table below is a historical
 record. Lectures 11–12 covered diffusion models, including DDPM/D3PM denoiser
-learning and the connection to LLaDA and Dream. Lectures 13–16 now focus on
-LLM agents. Use the [current schedule](schedule.md) and
-[teaching plan](course-revision.html) for the updated topics; assessment dates
-are unchanged by this topic revision.
+learning and the connection to LLaDA and Dream. Lectures 13–15 focus on LLM
+agents. Lecture 16 reviews the assignments and individual project.
+The [current schedule](schedule.md) and [teaching plan](course-revision.html)
+give the updated topics. Assessment dates remain unchanged.
 
 **November 13 update:** A3's release package is dated November 13 and its
 deadline is now Friday, December 4, 2026, 23:59 Asia/Shanghai. This supersedes

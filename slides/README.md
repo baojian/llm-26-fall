@@ -150,6 +150,13 @@ Lecture 14 [continues at slide 35](lecture-13/index.html#/architecture-tools).
 The [practice notebook](lecture-13/practice.ipynb) and
 [source reader](lecture-13/stanford-review.html) accompany the deck.
 
+[Lecture 16](lecture-16/index.html) revisits all three assignments, discusses
+the proposal and progress reports, and checks the final individual project
+submission. The [teaching plan](lecture-16/teaching-plan.md) maps the 43 slides
+to three discussions. The [offline notebook](lecture-16/practice.ipynb) covers
+E01–E06 using synthetic examples. See the
+[final project checklist](../docs/lecture-16-final-project.html).
+
 ## Teaching from a classroom browser
 
 Once the slide files reach the branch published by GitHub Pages, open the deck

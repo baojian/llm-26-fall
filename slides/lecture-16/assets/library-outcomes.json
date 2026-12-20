@@ -1,0 +1,33 @@
+{
+  "data": [
+    {
+      "type": "bar",
+      "name": "One passage",
+      "x": ["Supported answers", "Correct abstentions", "All questions"],
+      "y": [73.33333333333333, 90, 77.5],
+      "text": ["22/30", "9/10", "31/40"],
+      "textposition": "outside",
+      "marker": {"color": "#235b8a"},
+      "hovertemplate": "%{text} · %{y:.1f}%<extra>One passage</extra>"
+    },
+    {
+      "type": "bar",
+      "name": "Three passages",
+      "x": ["Supported answers", "Correct abstentions", "All questions"],
+      "y": [86.66666666666667, 50, 77.5],
+      "text": ["26/30", "5/10", "31/40"],
+      "textposition": "outside",
+      "marker": {"color": "#ad5429"},
+      "hovertemplate": "%{text} · %{y:.1f}%<extra>Three passages</extra>"
+    }
+  ],
+  "layout": {
+    "barmode": "group",
+    "bargap": 0.32,
+    "bargroupgap": 0.08,
+    "yaxis": {"title": {"text": "Success rate (%)"}, "range": [0, 108], "dtick": 25, "gridcolor": "#dce2e7"},
+    "legend": {"orientation": "h", "x": 0.22, "y": 1.2},
+    "margin": {"l": 105, "r": 15, "t": 64, "b": 65}
+  },
+  "config": {"displayModeBar": false}
+}
