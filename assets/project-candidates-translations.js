@@ -2,7 +2,7 @@
 // remain available in English so paper titles and technical specifications
 // stay easy to verify against their sources.
 window.projectCandidateTranslations = {
-  "The project is worth 45% of your course grade. The required proposal and progress report count toward “Written communication and checkpoints” (10% of the project grade). This criterion covers timely progress records, a clear final report, and transparent disclosure of AI use. You may revise your question or approach as your work develops.": "个人项目占课程总评的 45%。项目提案和进展报告均须提交，二者都计入“书面表达与阶段材料”这一评分项（占项目成绩的 10%）。该项综合考察是否按时记录进展、最终报告是否清晰以及是否如实说明 AI 使用情况。你可以随研究进展调整问题或方法。",
+  "Updated December 21, 2026. The individual project is worth 45% of your course grade. The proposal contributes 5% and the progress report contributes 5%. The final report, code, and experiment record together contribute 35%. We grade each submission separately out of 100. You may revise your question or approach as your work develops.": "2026 年 12 月 21 日更新。个人项目占课程总评的 45%。项目提案占总评的 5%，进展报告占 5%，最终报告、代码和实验记录合计占 35%。三次提交分别按百分制评分。你可以随研究进展调整问题或方法。",
   "Individual project candidates · NLP and LLMs · Fall 2026": "个人项目选题 · 自然语言处理与大语言模型 · 2026 年秋季",
   "Choose an individual NLP or LLM project with a concrete question, suggested readings, and explicit CPU, one-GPU, or two-GPU resource requirements.": "选择一个具体的自然语言处理或大语言模型个人项目，明确研究问题、推荐阅读材料，以及 CPU、单卡或双卡资源需求。",
   "Skip to project candidates": "跳转到候选项目",
