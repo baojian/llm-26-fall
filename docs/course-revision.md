@@ -390,12 +390,15 @@ October 31. No practical deadline coincides with a project deadline or the
 holiday. Core data-quality and scaling exercises can use supplied results
 when extra training would exceed the pilot-tested budget.
 
-The project rubric allocates 20% to question and motivation, 25% to
+Under the December 21 grading update, the proposal contributes 5% of the
+course grade, the progress report 5%, and the final report, code and
+experiment record together 35%. Grade each submission separately out of 100.
+
+The final submission rubric allocates 20% to question and motivation, 25% to
 experimental design, 25% to evidence and reproducibility, 20% to interpretation
-and iteration, and 10% to written communication and checkpoints. The required
-proposal and progress report count toward this last criterion. It covers
-timely progress records, a clear final report, and transparent AI use.
+and iteration, and 10% to written communication and AI disclosure.
 Incorporate the teaching team’s written feedback into the final report.
+The proposal and progress report each count only in their own score.
 
 Undergraduate and master's students have the same
 required work, learning objectives, rubric, points, and maximum scores.

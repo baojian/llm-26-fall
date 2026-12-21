@@ -24,7 +24,7 @@ Two channels, and they do not mix:
 | --- | --- | --- | --- |
 | Quizzes 1–5 | Quizzes 10% | In class; grades recorded on [Fudan eLearning](https://elearning.fudan.edu.cn/) | no |
 | Assignments A1–A3 | Assignments 45% | [Fudan eLearning](https://elearning.fudan.edu.cn/), as announced there | no |
-| Individual project (proposal, progress update, final report) | Project 45% | [Fudan eLearning](https://elearning.fudan.edu.cn/), as announced there | no |
+| Individual project | [45% of the course grade](../index.html#project-grading) across the proposal (5%), progress report (5%) and final submission (35%) | [Fudan eLearning](https://elearning.fudan.edu.cn/), as announced there | no |
 | Weekly tasks and surveys (this page) | Participation record on the [progress board](../tasks/PROGRESS.md); how it counts toward the grade is announced on the course website | Pull request to this repository | yes |
 | Proposals and problem reports about course material | Credited in the task or file you improved | GitHub issue form, then a pull request | yes |
 

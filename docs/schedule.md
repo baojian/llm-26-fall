@@ -92,9 +92,8 @@ Weeks follow the university academic calendar: they run Sunday through Saturday,
 - Quiz 5 stays on December 9 with its previously published core scope;
   the schedule change does not add agent topics to the quiz.
 - December 23's agent evaluation lesson includes an audit of claims and evidence.
-- Submit the required proposal and progress report individually through eLearning.
-  Both count toward “Written communication and checkpoints” (10% of the
-  [project grade](../index.html#project-grading)).
+- Submit all three parts of the [individual project](../index.html#project-grading)
+  through eLearning. Each submission is graded separately out of 100.
 - Weeks 17–18 (Dec 27, 2026 – Jan 9, 2027) are exam weeks with no classes.
   The final project report, code, and experiment record are due December 30.
 - Holiday dates follow the university administration office's notices. The
@@ -132,8 +131,10 @@ The [September 29 review proposal](schedule-adjustment-proposal.md) records
 the schedule adjustment and explains the three-week assignment windows.
 On October 9, the instructor extended the project proposal deadline to
 October 21 to give students more time to consider their project questions.
-Assessment weights are quizzes 10%, assignments 45%, and the individual
-project 45%.
+Quizzes contribute 10% of the course grade and assignments contribute 45%.
+The remaining 45% comes from the proposal (5%), progress report (5%) and
+final submission (35%). The final submission includes the report, code
+and experiment record.
 
 ## Sources
 
