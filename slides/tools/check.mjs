@@ -921,6 +921,20 @@ try {
     await page.locator('#proposal-form button[type="reset"]').click();
     assert.match(await proposal.textContent(), /90 points → 90 \/ 100 → 4\.50/);
 
+    await page.evaluate(() => Reveal.slide(Reveal.getIndices(document.getElementById('progress-calculator')).h));
+    const progress = page.locator('#progress-output');
+    const progressFields = page.locator('#progress-form select');
+    assert.equal(await progressFields.count(), 5);
+    assert.match(await progress.textContent(), /94 points → 94 \/ 100 → 4\.70/);
+    await page.locator('#progress-form select[name="checks"]').selectOption('10');
+    assert.match(await progress.textContent(), /96 points → 96 \/ 100 → 4\.80/);
+    for (const value of ['5', '10']) {
+      for (const field of await progressFields.all()) await field.selectOption(value);
+      assert.ok((await progress.textContent()).includes(value === '5' ? '50 / 100' : '100 / 100'));
+    }
+    await page.locator('#progress-form button[type="reset"]').click();
+    assert.match(await progress.textContent(), /94 points → 94 \/ 100 → 4\.70/);
+
     await page.evaluate(() => Reveal.slide(Reveal.getIndices(document.getElementById('exercise-07')).h));
     const grade = page.locator('#grade-output');
     const mark = name => page.locator('#grade-form input[name="' + name + '"]');

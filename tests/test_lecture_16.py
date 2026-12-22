@@ -91,13 +91,14 @@ def test_lecture_order_and_rubric_points():
              for section in sections}
     order = list(by_id)
     topics = ["a1-rubric", "a2-rubric", "a3-rubric", "proposal-rubric",
-              "progress-rubric", "rubric", "course-weights", "worked-grade", "exercise-07"]
+              "progress-rubric", "progress-calculator", "rubric", "course-weights", "worked-grade", "exercise-07"]
     assert [key for key in order if key in topics] == topics
     for key, points in {
         "a1-rubric": [25, 25, 25, 10, 15],
         "a2-rubric": [40, 30, 10, 20],
         "a3-rubric": [25, 25, 30, 20],
         "proposal-rubric": [20, 25, 25, 20, 10],
+        "progress-rubric": [20, 20, 20, 20, 20],
         "rubric": [20, 25, 25, 20, 10],
         "course-weights": [10, 45, 5, 5, 35],
     }.items():
@@ -133,3 +134,32 @@ def test_proposal_rounding_keeps_both_half_points(practice):
     for invalid in ([], [0] * 5, [9, 8.5, 9, 9, 9]):
         with pytest.raises(ValueError):
             grade(invalid)
+
+
+def test_progress_ratings_and_course_points(practice):
+    from decimal import Decimal
+
+    grade = practice["progress_grade"]
+    assert practice["progress_items"] == [20, 18, 18, 20, 18]
+    assert practice["progress_mark"] == 94
+    assert practice["progress_points"] == Decimal("4.70")
+    assert grade([10, 9, 9, 10, 10])[1:] == (96, Decimal("4.80"))
+    assert grade([5] * 5)[1] == 50
+    assert grade([10] * 5)[1] == 100
+    for i in range(5):
+        ratings = [10] * 5
+        ratings[i] -= 1
+        assert grade(ratings)[1] == 98
+    for invalid in ([], [4] * 5, [9, 8.5, 9, 9, 9], [11] * 5):
+        with pytest.raises(ValueError):
+            grade(invalid)
+
+
+def test_worked_assignment_examples(practice):
+    slides = (DECK / "slides.md").read_text().split("\n---\n")
+    for assignment, expected in zip([2, 3], [94, 88], strict=True):
+        page = next(s for s in slides if f'id="a{assignment}-review"' in s)
+        parts = re.findall(r"^\| .* \| (\d+) / (\d+) \|$", page, re.M)
+        assert sum(int(cap) for _, cap in parts) == 40
+        assert 60 + sum(int(mark) for mark, _ in parts) == expected
+        assert practice["assignments"][assignment - 1] == expected

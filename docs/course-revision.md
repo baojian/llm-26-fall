@@ -252,6 +252,15 @@ The five item scores in eLearning already include their weights. For example,
 The final submission has a separate rubric that assesses the evidence and
 reproducibility of completed work.
 
+For the **progress report**, three independent readers assessed each report.
+A fourth reviewer checked the criterion medians and disagreements against the
+submission. Each of five criteria carries 20 points. We assessed the baseline
+and inspected examples, measurement and controls, the finding and a competing
+explanation, the next experiment, and traceability and verification.
+Double each whole rating from 5 to 10 and add the points. In the fictional
+example, 10, 9, 9, 10 and 9 yield 94/100, worth 4.70 course points. A
+well-explained failure can earn full credit at this stage.
+
 A fictional library assistant links the three project discussions. Showing three
 passages yields more supported answers and fewer correct abstentions. Students
 can use this example throughout or work privately with their own evidence.
