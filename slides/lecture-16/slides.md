@@ -351,7 +351,7 @@ Compare the lifetime of a batch with the lifetime of the whole PPO stage. The ol
 
 What accuracy could a system get by always saying `unknown`?
 
-<div class="answer fragment">25% on each complete A3 split. Inspect answerable questions separately to see whether lookup works.</div>
+<div class="answer fragment">25% on each full split. Check lookup on answerable questions separately.</div>
 
 Note:
 The record is an invented excerpt. A3 asks for one attribute or unknown when the object or attribute is missing. Absent queries account for 25% of each complete split. A valid label can still be factually wrong. See [A3, Data and evaluation boundary](../../assignments/a3-sft-rm-ppo/README.md).
