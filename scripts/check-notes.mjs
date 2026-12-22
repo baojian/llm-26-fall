@@ -255,7 +255,18 @@ try {
   for (const language of ['en', 'zh']) {
     await page.goto(`${origin}/index.html?lang=${language}`, { waitUntil: 'networkidle' });
     const grading = await page.locator('#project-grading').innerText();
-    assert.match(grading, language === 'en' ? /Each carries 0%.*Only the final report, code, and experiment record/ : /两项均占 0%.*仅依据最终报告、代码和实验记录/);
+    assert.match(grading, language === 'en'
+      ? /45% of your course grade.*proposal contributes 5%.*progress report contributes 5%.*final report, code, and experiment record together contribute 35%.*separately out of 100/
+      : /课程总评的 45%.*项目提案占总评的 5%.*进展报告占 5%.*最终报告、代码和实验记录合计占 35%.*分别按百分制评分/);
+    const labels = await page.locator('#assessment ol:last-of-type li > span:first-child').allTextContents();
+    assert.deepEqual(labels.map(label => label.match(/\d+%/)?.[0]), ['5%', '5%', '35%']);
+    assert.equal(await page.locator('#assessment table th:nth-child(2)').innerText(),
+      language === 'en' ? 'Share of final submission score' : '占最终提交成绩的比例');
+    const rubric = page.locator('#assessment table tbody');
+    assert.deepEqual(await rubric.locator('td:nth-child(2)').allTextContents(), ['20%', '25%', '25%', '20%', '10%']);
+    assert.deepEqual(await rubric.locator('tr:last-child td').allTextContents(), language === 'en'
+      ? ['Written communication and AI disclosure', '10%', 'A clear final report and transparent disclosure of material AI use']
+      : ['书面表达与 AI 使用说明', '10%', '最终报告清晰，如实说明对项目有实质影响的 AI 使用情况']);
     const projectGuide = await context.newPage();
     await projectGuide.goto(`${origin}/docs/project-candidates.html?lang=${language}`);
     assert.equal(await projectGuide.getByText(grading, { exact: true }).count(), 1);

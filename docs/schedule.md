@@ -90,9 +90,11 @@ Weeks follow the university academic calendar: they run Sunday through Saturday,
   This supersedes the earlier retrieval/inference/diffusion/synthesis sequence.
 - Quiz 5 stays on December 9 with its previously published core scope;
   the schedule change does not add agent topics to the quiz.
-- **December 20 update.** On December 23, we will discuss A1, A2 and A3,
-  revisit the proposal and progress reports, and review the final project
-  submission. Both earlier reports are required for feedback and carry 0% each.
+- December 23 starts with A1, A2 and A3 in order. We then discuss how we grade
+  the proposal, the progress report and the final submission. We finish by
+  calculating one student's course grade from all eleven scores.
+- Submit all three parts of the [individual project](../index.html#project-grading)
+  through eLearning. Each submission is graded separately out of 100.
 - Weeks 17–18 (Dec 27, 2026 – Jan 9, 2027) are exam weeks with no classes.
   The final project report, code, and experiment record are due December 30.
 - Holiday dates follow the university administration office's notices. The
@@ -117,7 +119,7 @@ have the same requirements, points, and deadlines.
 | [A3: SFT, Reward Modeling, and PPO](../assignments/a3-sft-rm-ppo/README.md) | November 13 | Friday, December 4 |
 | Project proposal | Project introduced September 9 | October 21 |
 | Project progress update | Follows proposal feedback | November 25 |
-| Final report, code, and experiment record | Sole basis for the project grade | December 30 |
+| Final report, code, and experiment record | Builds on project checkpoints | December 30 |
 
 The A3 release package is dated November 13, following the instructor's
 November 13 confirmation; its original scheduled release was November 11.
@@ -130,8 +132,10 @@ The [September 29 review proposal](schedule-adjustment-proposal.md) records
 the schedule adjustment and explains the three-week assignment windows.
 On October 9, the instructor extended the project proposal deadline to
 October 21 to give students more time to consider their project questions.
-Assessment weights are quizzes 10%, assignments 45%, and the individual
-project 45%.
+Quizzes contribute 10% of the course grade and assignments contribute 45%.
+The remaining 45% comes from the proposal (5%), progress report (5%) and
+final submission (35%). The final submission includes the report, code
+and experiment record.
 
 ## Sources
 

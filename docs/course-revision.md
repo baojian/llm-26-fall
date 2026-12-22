@@ -370,7 +370,7 @@ than receiving duplicate credit for the same submission.
 | [A3: SFT, Reward Modeling, and PPO](../assignments/a3-sft-rm-ppo/README.md) | Week 10, Nov 13 | Week 13, Fri, Dec 4 |
 | Project proposal | Project introduced Week 1 | Week 7, Oct 21 |
 | Project progress update, including baseline and initial results | Follows proposal feedback | Week 12, Nov 25 |
-| Final report, code, experiment record | Sole basis for the project grade | Week 17, Dec 30 |
+| Final report, code, experiment record | Builds on the written checkpoints | Week 17, Dec 30 |
 
 Quiz weeks are 3, 5, 7, 10, and 14. All five quizzes count, each contributing
 2% of the course grade. A3's November 13 release package follows its original
@@ -382,11 +382,16 @@ October 31. No practical deadline coincides with a project deadline or the
 holiday. Core data-quality and scaling exercises can use supplied results
 when extra training would exceed the pilot-tested budget.
 
-The proposal and progress report are required checkpoints for feedback and each
-carries 0%. Grade only the final report, code, and experiment record. The rubric
-allocates 20% to question and motivation, 25% to experimental design, 25% to
-evidence and reproducibility, 20% to interpretation and iteration, and 10% to
-written communication, including disclosure of material AI use.
+Under the December 21 grading update, the proposal contributes 5% of the
+course grade, the progress report 5%, and the final report, code and
+experiment record together 35%. Grade each submission separately out of 100.
+
+The final submission rubric allocates 20% to question and motivation, 25% to
+experimental design, 25% to evidence and reproducibility, 20% to interpretation
+and iteration, and 10% to written communication and AI disclosure.
+Incorporate the teaching team’s written feedback into the final report.
+The proposal and progress report each count only in their own score.
+
 Undergraduate and master's students have the same
 required work, learning objectives, rubric, points, and maximum scores.
 Optional practice carries no extension bonus or extra-credit grading track.

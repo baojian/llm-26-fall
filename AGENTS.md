@@ -38,11 +38,13 @@ up to **six pages of main content**. References and appendices do not count
 toward this limit and have no page limit. Code and a concise experiment record
 are also required. Apply this limit equally to all students.
 
-Instructor decision, December 16, 2026: the proposal and progress report are
-required, ungraded checkpoints for feedback. Apply the full project rubric
-only to the final report, code, and experiment record. Evaluate the question
-and approach in that submission independently of the earlier plans. The
-individual project contributes 45% of the course grade.
+The December 21, 2026 instructor decision supersedes the December 20
+project grading rule for Fall 2026. Grade the proposal, progress report and
+final submission separately out of 100. They contribute 5%, 5% and 35% of
+the course grade respectively, for a total of 45%. Apply the five rubric
+shares (20%, 25%, 25%, 20%, 10%) only to the final report, code and
+experiment record. The last criterion covers writing and AI disclosure.
+Count each earlier submission once, in its own score.
 
 Instructor decision, October 9, 2026: students may propose an NLP or LLM project
 based on their own interests. Present this as the first project category, ahead
