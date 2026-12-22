@@ -236,14 +236,21 @@ Use the [slides](../slides/lecture-16/), [timed teaching plan](../slides/lecture
 | 14:46–15:10 | Grade a progress report of up to two pages against measured evidence and a next test | E05 investigate a regression |
 | 15:25–16:10 | Final rubric, report, code, experiment record, disclosure, submission and course grade | E06 trace a claim to its source. E07 combine all eleven scores |
 
-For the proposal, three independent reviewers rated the research question
-and motivation (20%), experimental design (25%), feasibility (25%),
-interpretation and analysis (20%) and communication (10%). Ratings run
-from 0 to 10 in half-point increments. A fourth reviewer checked the
-criterion medians against the proposal. The rubric score equals 60 plus
-four times the weighted average rating. The December 20 draft used a
-ranking curve after this step. The final submission has a separate rubric
-that evaluates the evidence and reproducibility of the completed work.
+The **December 22 proposal grades** use five criteria. Question and motivation
+carry 20 points, experimental design 25, feasibility 25, interpretation 20
+and communication 10. Three independent reviewers assessed each criterion.
+A fourth reviewer checked the medians against the original proposal.
+
+For each checked 0–10 rating, add 5 to half that rating and round to a whole
+number, with halves up. This gives a final rating from 5 to 10. Multiply
+each final rating by its criterion maximum and divide by 10. Keep the item
+points at full precision and round their sum once, again with halves up.
+Class rank plays no role. A missing submission receives zero.
+
+The five item scores in eLearning already include their weights. For example,
+18 + 25 + 22.5 + 18 + 9 = 92.5 rounds to 93, worth 4.65 course points.
+The final submission has a separate rubric that assesses the evidence and
+reproducibility of completed work.
 
 A fictional library assistant links the three project discussions. Showing three
 passages yields more supported answers and fewer correct abstentions. Students

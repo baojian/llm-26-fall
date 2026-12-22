@@ -148,3 +148,34 @@
 .reveal #proposal-scale thead th:last-child { background: var(--ink); font-weight: 600; }
 .reveal #proposal-score :is(th, td) { text-align: center; }
 .reveal #proposal-score tbody tr:last-child { background: var(--mint); color: var(--teal); font-weight: 700; }
+
+/* Keep final ratings, earned item points and the rounded total visually distinct. */
+.reveal #proposal-conversion td:last-child {
+  color: var(--teal);
+  font-weight: 700;
+  background: var(--mint);
+}
+.reveal #proposal-conversion :is(th, td):is(:first-child, :last-child) { text-align: center; }
+.reveal .rating-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+.reveal .rating-grid label {
+  display: grid;
+  gap: 12px;
+  text-align: center;
+  font-weight: 600;
+  background: var(--ice);
+  padding: 12px 10px 15px;
+  color: var(--ink);
+}
+.reveal .rating-grid label:nth-child(2) { background: var(--mint); }
+.reveal .rating-grid select {
+  width: 100%;
+  background: white;
+  border: 1px solid #7992ab;
+  padding: 6px 12px;
+  font: 700 32px var(--r-main-font);
+  text-align: center;
+  color: var(--ink);
+  cursor: pointer;
+}
+.reveal .rating-grid select:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+.reveal .rating-grid span { color: var(--teal); }

@@ -453,7 +453,7 @@ These are examples of extensions, never extra assignment requirements. Invite on
 <li><span>15:25</span><strong>Final submission</strong><span>Rubric and course grade</span><b>35%</b></li>
 </ol>
 
-<p class="caption">One page · October 21 · A specific question and a feasible test</p>
+<p class="caption">One page · October 21 · Grades and itemized feedback posted December 22</p>
 
 Note:
 14:25–14:46. Use a fictional library desk to connect a question to a controlled comparison. An earlier report has its own score even if a later experiment changes the direction. See [course assessment](../../index.html#assessment) and [project weights](../../index.html#project-grading).
@@ -485,85 +485,152 @@ The December 21 update applies to everyone. The five criteria in the final rubri
 
 <p class="chapter two">02 / Proposal <b>5%</b></p>
 
-## What makes a strong research plan?
+## What did the one-page plan need to show?
 
-| Proposal criterion | What the reviewers looked for | Weight |
+| Criterion | Evidence in a proposal | Points |
 | --- | --- | ---: |
-| Question and motivation | Importance, prior work and clear objectives | 20% |
-| Experimental design | Baselines, data, metrics and controls | 25% |
-| Feasibility | Compute, access, difficulty and scope | 25% |
-| Interpretation and analysis | Failures, alternatives and next tests | 20% |
-| Communication | Clear writing, logic and commitments | 10% |
+| Question and motivation | Prior work, a clear gap and why it matters | 20 |
+| Experimental design | Data, a baseline, controls and metrics | 25 |
+| Feasibility | Data access, compute, difficulty and scope | 25 |
+| Interpretation | Possible outcomes, alternatives and next tests | 20 |
+| Communication | Clear reasoning and concrete commitments | 10 |
 
-<p class="takeaway">Reviewers judged the plan. Completed experiments and novelty were optional.</p>
-
-Note:
-14:27. Reviewers judged the quality of the proposed research plan. Ask what findings the student expects and what follow-up would distinguish competing explanations after a failure. In particular, feasibility covers data availability, implementation difficulty and a realistic compute budget. The final submission has a different third criterion. It asks for actual evidence and reproducibility. Source — instructor’s Fall 2026 proposal grading policy and [proposal requirements](../../index.html#project).
-
----
-
-<!-- .slide: class="rubric-table" id="proposal-scale" -->
-
-<p class="chapter two">02 / Proposal <b>5%</b></p>
-
-## Reviewers used half-point ratings from 0 to 10
-
-| Rating | Standard for one criterion |
-| ---: | --- |
-| 10 | Exceptional |
-| 8 | Well specified and justified |
-| 6 | Workable with important unresolved issues |
-| 4 | Plausible but substantial gaps remain |
-| 2 | Preliminary idea with critical weaknesses |
-| 0 | Missing or incompatible evidence |
-
-<p class="caption">These are reference points. Intermediate ratings such as 7.5 and 8.5 are valid.</p>
+<p class="takeaway">The proposal earns credit for a research plan. Completed experiments and a novel method were optional.</p>
 
 Note:
-Read this scale once for each of the five dimensions. Ask for a feasibility difference between a project with an untested data source and one with confirmed access and a working fallback. The ratings describe a plan as submitted. Source — instructor’s Fall 2026 proposal rating scale.
+14:26. Compare feasibility here with evidence and reproducibility in the final submission. Ask what a student could learn if their proposed method failed. The five maxima sum to 100. The posted proposal mark carries 5% of the course grade. Source — December 22 instructor decision on proposal grading and the [proposal requirements](../../index.html#project).
 
 ---
 
 <!-- .slide: id="proposal-review" -->
 
-<p class="chapter two">02 / Proposal <b>5%</b></p>
+<p class="chapter two">02 / Proposal <b>Review process</b></p>
 
-## How we reviewed all 147 proposals
+## How did the reviewers reach a decision?
 
 <div class="columns">
-<div><h3>Three independent reviews</h3><p>Each reviewer rated all five criteria. We took the median for each criterion separately.</p></div>
-<div><h3>A fourth review</h3><p>The fourth reviewer checked those five medians against the original proposal and verified the evidence.</p></div>
+<div><h3>Three independent reviews</h3><p>Each reviewer assessed all five criteria. We took the middle rating for each criterion separately.</p></div>
+<div><h3>A fourth review</h3><p>The fourth reviewer compared each median with the original proposal and revised it when the evidence warranted a change.</p></div>
 </div>
 
-<p class="takeaway">Example for design &nbsp; 7.5, <strong>8.5</strong> and 9.0 &nbsp; → &nbsp; median <strong>8.5 / 10</strong></p>
+<p class="takeaway">Example for design &nbsp; 8.5, <strong>9.0</strong> and 9.5 &nbsp; → &nbsp; median <strong>9.0</strong></p>
 
-Why might taking the median of three overall scores give a different result?
+The five checked ratings determine the mark. Class rank plays no role.
 
 Note:
-The ratings in the example are fictional. Reviewers can disagree on different dimensions. The middle rating on design can come from a different reviewer than the middle rating on feasibility. Check the original evidence before combining the five ratings. Source — instructor’s Fall 2026 proposal review procedure.
+The example uses fictional review ratings. Explain why the reviewer supplying the middle value for design might differ from the reviewer supplying it for feasibility. Assume the fourth reviewer confirms 9.0 for this example. The review records allowed half points. The final ratings in eLearning use whole numbers. Source — instructor’s proposal review procedure and December 22 decision.
+
+---
+
+<!-- .slide: class="rubric-table" id="proposal-scale" -->
+
+<p class="chapter two">02 / Proposal <b>Posted ratings</b></p>
+
+## What do the six rating levels mean?
+
+| Rating | Standard for one criterion |
+| ---: | --- |
+| 10 | Exceptional |
+| 9 | Well specified and justified |
+| 8 | Workable with important unresolved issues |
+| 7 | Plausible but substantial gaps |
+| 6 | Preliminary idea with critical weaknesses |
+| 5 | Missing or incompatible evidence |
+
+<p class="caption">These levels apply to submitted proposals. A missing submission receives 0/100 and no item ratings.</p>
+
+Note:
+A rating of 5 belongs to one criterion in a submitted proposal. A missing proposal has no criterion ratings. The same scale applies to every student. A student can identify the level of a criterion from the standard beside it in the eLearning comment. Source — December 22 approved proposal standards.
+
+---
+
+<!-- .slide: id="proposal-conversion" -->
+
+<p class="chapter two">02 / Proposal <b>Step 1 of 2</b></p>
+
+## Convert each checked rating to a whole number
+
+<p class="takeaway">Start with the checked 0–10 rating. Calculate <strong>5 + (rating ÷ 2)</strong> and round to the nearest whole number. Round halves up.</p>
+
+| Original rating | Calculation | Final rating |
+| ---: | --- | ---: |
+| 6.0 | 5 + 6.0 ÷ 2 = 8.00 | 8 |
+| 8.5 | 5 + 8.5 ÷ 2 = 9.25 | 9 |
+| 9.0 | 5 + 9.0 ÷ 2 = 9.50 | 10 |
+
+Apply the conversion once. Your eLearning feedback already uses the final scale.
+
+Note:
+Start with the five checked ratings from the original 0–10 review. The design median of 9 in the previous example becomes a final design rating of 10. A checked rating of 0 becomes 5, and 10 remains 10. Convert each criterion before applying its weight. The final score depends only on the five ratings. Class rank has no role. Source — December 22 approved calculation.
 
 ---
 
 <!-- .slide: id="proposal-score" -->
 
-<p class="chapter two">02 / Proposal <b>5%</b></p>
+<p class="chapter two">02 / Proposal <b>Step 2 of 2</b></p>
 
-## From five ratings to a proposal score
+## How can 92.5 points become a grade of 93?
 
-| Question | Design | Feasibility | Analysis | Writing |
+Fictional example · Item points = maximum × final rating ÷ 10.
+
+| Question | Design | Feasibility | Interpretation | Writing |
 | ---: | ---: | ---: | ---: | ---: |
-| 9 × 20% | 8.5 × 25% | 8.5 × 25% | 8 × 20% | 8.5 × 10% |
-| 1.80 | 2.125 | 2.125 | 1.60 | 0.85 |
-
-<p class="takeaway">Weighted average rating = <strong>8.50 / 10</strong></p>
+| 9 × 20 ÷ 10 | 10 × 25 ÷ 10 | 9 × 25 ÷ 10 | 9 × 20 ÷ 10 | 9 × 10 ÷ 10 |
+| 18 | 25 | 22.5 | 18 | 9 |
 
 <div class="columns">
-<div><h3>Rubric score</h3><p>60 + 4 × weighted average<br>60 + 4 × 8.50 = <strong>94 / 100</strong></p></div>
-<div><h3>December 20 draft</h3><p>A ranking curve then mapped class positions to proposed grades.</p></div>
+<div><h3>Keep the half point</h3><p>18 + 25 + 22.5 + 18 + 9 = <strong>92.5</strong></p></div>
+<div><h3>Round the total once</h3><p><strong>93 / 100</strong> × 5% = <strong>4.65 course points</strong></p></div>
 </div>
 
 Note:
-The five fictional ratings yield 1.80 + 2.125 + 2.125 + 1.60 + 0.85 = 8.50. The rubric score is 94. A proposed curved grade cannot be recovered from this number alone. It also depends on rank. Only the recorded proposal score enters the course calculation, once, at 5%. The worked course example later uses a separate fictional proposal mark of 90. Source — instructor’s proposal scoring policy and December 20 draft.
+This fictional proposal has checked review ratings 8, 9, 8.5, 8 and 8. Each becomes a whole-number rating before weighting. Keep each weighted item at full precision. Round their sum to a whole number with halves up, then apply the 5% course weight. The same calculation appears in the notebook. Source — December 22 proposal scoring decision and [course weights](../../index.html#assessment).
+
+---
+
+<!-- .slide: id="proposal-calculator" -->
+
+<p class="chapter two">02 / Proposal <b>Try the calculation</b></p>
+
+## What changes when design moves from 9 to 10?
+
+<form id="proposal-form" autocomplete="off">
+<div class="rating-grid">
+<label>Question<select name="question" data-max="20" aria-label="Question and motivation rating"><option>5</option><option>6</option><option>7</option><option>8</option><option selected>9</option><option>10</option></select><span>18 / 20</span></label>
+<label>Design<select name="design" data-max="25" aria-label="Experimental design rating"><option>5</option><option>6</option><option>7</option><option>8</option><option selected>9</option><option>10</option></select><span>22.5 / 25</span></label>
+<label>Feasibility<select name="feasibility" data-max="25" aria-label="Feasibility rating"><option>5</option><option>6</option><option>7</option><option>8</option><option selected>9</option><option>10</option></select><span>22.5 / 25</span></label>
+<label>Interpretation<select name="interpretation" data-max="20" aria-label="Interpretation rating"><option>5</option><option>6</option><option>7</option><option>8</option><option selected>9</option><option>10</option></select><span>18 / 20</span></label>
+<label>Writing<select name="communication" data-max="10" aria-label="Communication rating"><option>5</option><option>6</option><option>7</option><option>8</option><option selected>9</option><option>10</option></select><span>9 / 10</span></label>
+</div>
+<div class="score-result"><output id="proposal-output" aria-live="polite">90 points → 90 / 100 → 4.50 course points</output><button type="reset">Reset ratings</button></div>
+</form>
+
+Two ratings of 9 on 25-point criteria give **22.5 + 22.5 = 45**.
+
+<p class="answer fragment">Raise design to 10. The sum rises to 92.5, so the posted grade rises to 93.</p>
+
+Note:
+Use only fictional ratings. Start with fives, nines or tens to see the range of scores for submitted work. With all nines, rounding both 22.5s separately would incorrectly give 91. Change design alone to 10 and ask why a 2.5-point increase yields a three-point change in the posted mark. Reset to all nines for the 90 used in E07. Source — December 22 scoring decision. The calculator works locally.
+
+---
+
+<!-- .slide: id="proposal-feedback" -->
+
+<p class="chapter two">02 / Proposal <b>eLearning feedback</b></p>
+
+## How to check your proposal grade
+
+Each comment lists the points and standard for every criterion. Here are two lines from the fictional 93-point example.
+
+<div class="columns">
+<div><h3>Design &nbsp; 25 / 25</h3><p>Exceptional</p><p>25 ÷ 25 × 10 = <strong>10</strong></p></div>
+<div><h3>Feasibility &nbsp; 22.5 / 25</h3><p>Well specified and justified</p><p>22.5 ÷ 25 × 10 = <strong>9</strong></p></div>
+</div>
+
+<p class="takeaway">Add all five item scores, then round the total once. Multiply the posted mark by 0.05 to get course points.</p>
+
+Note:
+Students can check this privately after class. The comment already contains the weighted item points. Use the standard to decide where the plan could be clearer. For feasibility, ask what resource has the greatest risk and what fallback would still answer the question. The proposal contributes once. A later change of topic is allowed. Source — December 22 eLearning proposal feedback format and [assessment](../../index.html#project-grading).
 
 ---
 
@@ -581,10 +648,10 @@ The five fictional ratings yield 1.80 + 2.125 + 2.125 + 1.60 + 0.85 = 8.50. The 
 | Analysis | “Expect a gain” | Check for wrong-desk answers |
 | Writing | “Study errors” | Commit to inspecting each regression |
 
-<p class="takeaway">Example mark &nbsp; <strong>90 / 100</strong> × 5% = <strong>4.50 course points</strong></p>
+<p class="takeaway">What could the student still learn if more passages made the answers worse?</p>
 
 Note:
-14:33. Ask which decision would change if retrieving more passages increased the number of unsupported answers. The right column sketches the fictional library case. The 90 is an invented recorded proposal mark for E07. It has no implied class rank. See [project guidance](../../docs/project-candidates.html#how-to-choose).
+Ask which decision would change if retrieving more passages increased the number of unsupported answers. The right column sketches the fictional library case. The proposal can earn full credit for a clear question and a credible plan even if the answer ultimately favors the baseline. See [project guidance](../../docs/project-candidates.html#how-to-choose).
 
 ---
 
@@ -1178,7 +1245,7 @@ Note:
 <div class="total-band"><span>Project &nbsp; <b>40.00 / 45</b></span><span>Course &nbsp; <b>88.60 / 100</b></span></div>
 
 Note:
-Use the invented marks from the three project slides. The quiz marks sum to 450 and the assignments sum to 264. The project contributes 4.50 + 4.70 + 30.80 = 40.00. Add 9.00 + 39.60 + 40.00. Ask what happens if only one score changes. [Assessment](../../index.html#assessment).
+Use the proposal calculator’s starting example with five ratings of 9. That gives 90. The other fictional example earned 93, which would raise this total by 0.15 to 88.75. The quiz marks sum to 450 and the assignments sum to 264. The project contributes 4.50 + 4.70 + 30.80 = 40.00. Add 9.00 + 39.60 + 40.00. Ask what happens if only one score changes. [Assessment](../../index.html#assessment).
 
 ---
 

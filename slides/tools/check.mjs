@@ -907,6 +907,20 @@ try {
     assert.equal(await page.locator('#missing-share').inputValue(), '25');
     assert.match(await scores.textContent(), /77\.5%.*77\.5%.*Tie/);
 
+    await page.evaluate(() => Reveal.slide(Reveal.getIndices(document.getElementById('proposal-calculator')).h));
+    const ratings = page.locator('#proposal-form select');
+    const proposal = page.locator('#proposal-output');
+    assert.equal(await ratings.count(), 5);
+    assert.match(await proposal.textContent(), /90 points → 90 \/ 100 → 4\.50/);
+    await page.locator('#proposal-form select[name="design"]').selectOption('10');
+    assert.match(await proposal.textContent(), /92\.5 points → 93 \/ 100 → 4\.65/);
+    for (const value of ['5', '10']) {
+      for (const field of await ratings.all()) await field.selectOption(value);
+      assert.ok((await proposal.textContent()).includes(value === '5' ? '50 / 100' : '100 / 100'));
+    }
+    await page.locator('#proposal-form button[type="reset"]').click();
+    assert.match(await proposal.textContent(), /90 points → 90 \/ 100 → 4\.50/);
+
     await page.evaluate(() => Reveal.slide(Reveal.getIndices(document.getElementById('exercise-07')).h));
     const grade = page.locator('#grade-output');
     const mark = name => page.locator('#grade-form input[name="' + name + '"]');

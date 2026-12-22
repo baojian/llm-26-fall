@@ -31,10 +31,12 @@ Keep pending work out of the denominator.
 
 | Time | Start at | Discussion |
 | --- | --- | --- |
-| 14:25–14:27 | Project submissions | Contrast the three separately scored submissions. Explain what could be known when the one-page proposal was due. |
-| 14:27–14:33 | Proposal rubric | Five ratings in half-point increments. Explain the three independent reviews, fourth check and weighted average. Distinguish the rubric score from the December 20 draft curve. |
-| 14:33–14:37 | Proposal evidence | Compare a broad topic with a concrete decision. Show the library notices one at a time. Ask when an honest abstention still signals retrieval failure. |
-| 14:37–14:46 | E04 | Allow six minutes to write and compare proposals. Count planned calls and discuss a cheaper fallback. Convert a fictional proposal mark to course points. |
+| 14:25–14:27 | Project submissions | Identify the three weights. Compare planning for feasibility with supplying evidence in the final report. |
+| 14:27–14:30 | Review and ratings | Explain three independent assessments, the fourth check and the six final levels. Show why a checked 9 becomes 10. |
+| 14:30–14:34 | Proposal arithmetic and feedback | Keep the 22.5 in the worked example. Use the calculator to compare all nines with a 10 for design, reset, then read the two fictional feedback lines. |
+| 14:34–14:36 | Posted grades | Distinguish the submitted population from the class. Discuss aggregate results only. Explain why the score is independent of class rank. |
+| 14:36–14:39 | Proposal evidence | Compare a broad topic with a specific decision. Use the library notices to ask when an honest abstention still signals retrieval failure. |
+| 14:39–14:46 | E04 | Allow six minutes to write and compare plans. Count responses and name a cheaper fallback. |
 
 ## 3 · Progress grading · 14:46–15:10
 
@@ -75,7 +77,13 @@ by **December 30, 2026, 23:59 Asia/Shanghai**. No presentation is required.
 - **E03.** [A3, Sections 2–3](../../assignments/a3-sft-rm-ppo/README.md).
   One gain and two regressions yield −12.5 percentage points. Both losses
   concern one source family. A change in reward alone cannot answer the question.
-- **Proposal score.** The fictional ratings 9, 8.5, 8.5, 8 and 8.5 give a weighted mean of 8.50 and a rubric score of 94. The ranking curve was a separate draft step. Use the recorded proposal mark once at 5%.
+- **Proposal score.** The December 22 decision uses checked original ratings.
+  Add 5 to half of each original rating and round halves up. The fictional
+  inputs 8, 9, 8.5, 8 and 8 give 9, 10, 9, 9 and 9. The five item points
+  sum to 18 + 25 + 22.5 + 18 + 9 = 92.5. Round the total once to 93.
+  The contribution is 4.65 course points. Five nines instead yield 90,
+  worth 4.50 in E07. The posted score uses no curve. An unsubmitted proposal
+  receives zero. Students can check their itemized feedback privately.
 - **E04.** Compare one versus three passages under the same ranking and
   generator. Decide answerability from the collection. The plan covers 120
   responses before extra checks. [Lewis et al., abstract](https://arxiv.org/abs/2005.11401)

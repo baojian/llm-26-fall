@@ -1,6 +1,7 @@
 // Reweight the two synthetic groups. The observed counts stay fixed.
 export function initialize() {
   initializeGrades();
+  initializeProposal();
   const share = document.getElementById('missing-share');
   const label = document.getElementById('mix-label');
   const scores = document.getElementById('mix-scores');
@@ -55,4 +56,30 @@ function initializeGrades() {
     field.addEventListener('keydown', event => event.stopPropagation());
   }
   updateGrade();
+}
+
+// Ratings already use the final 5–10 scale. Keep weighted marks in tenths.
+function initializeProposal() {
+  const form = document.getElementById('proposal-form');
+  const fields = [...form.querySelectorAll('select')];
+  const output = document.getElementById('proposal-output');
+
+  function updateProposal() {
+    let tenths = 0;
+    for (const field of fields) {
+      const maximum = Number(field.dataset.max);
+      const item = maximum * Number(field.value);
+      field.nextElementSibling.textContent = (item / 10) + ' / ' + maximum;
+      tenths += item;
+    }
+    const grade = Math.floor((tenths + 5) / 10);
+    output.value = (tenths / 10) + ' points → ' + grade + ' / 100 → '
+      + (grade / 20).toFixed(2) + ' course points';
+  }
+
+  form.addEventListener('change', updateProposal);
+  form.addEventListener('reset', () => queueMicrotask(updateProposal));
+  form.addEventListener('submit', event => event.preventDefault());
+  for (const field of fields) field.addEventListener('keydown', event => event.stopPropagation());
+  updateProposal();
 }

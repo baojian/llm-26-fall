@@ -97,6 +97,7 @@ def test_lecture_order_and_rubric_points():
         "a1-rubric": [25, 25, 25, 10, 15],
         "a2-rubric": [40, 30, 10, 20],
         "a3-rubric": [25, 25, 30, 20],
+        "proposal-rubric": [20, 25, 25, 20, 10],
         "rubric": [20, 25, 25, 20, 10],
         "course-weights": [10, 45, 5, 5, 35],
     }.items():
@@ -110,9 +111,25 @@ def test_lecture_order_and_rubric_points():
         assert sum(int(row[0]) for row in parts) == 60
 
 
-def test_proposal_ratings_are_separate_from_recorded_grade(practice):
-    assert practice["design_median"] == 8.5
-    assert practice["proposal_weights"] == [20, 25, 25, 20, 10]
-    assert practice["weighted_rating"] == 8.5
-    assert practice["rubric_score"] == 94
-    assert "December 20 draft" in (DECK / "slides.md").read_text()
+def test_posted_proposal_score(practice):
+    from decimal import Decimal
+
+    assert practice["design_median"] == 9
+    assert practice["ratings"] == [9, 10, 9, 9, 9]
+    assert practice["items"] == [18, 25, Decimal("22.5"), 18, 9]
+    assert practice["posted"] == 93
+    assert practice["contribution"] == Decimal("4.65")
+    rating = practice["proposal_rating"]
+    assert [rating(i / 2) for i in range(21)] == [
+        5, 5, 6, 6, 6, 6, 7, 7, 7, 7, 8, 8, 8, 8, 9, 9, 9, 9, 10, 10, 10,
+    ]
+
+
+def test_proposal_rounding_keeps_both_half_points(practice):
+    grade = practice["proposal_grade"]
+    assert grade([9] * 5)[1:] == (90, 4.5)
+    assert grade([5] * 5)[1] == 50
+    assert grade([10] * 5)[1] == 100
+    for invalid in ([], [0] * 5, [9, 8.5, 9, 9, 9]):
+        with pytest.raises(ValueError):
+            grade(invalid)
