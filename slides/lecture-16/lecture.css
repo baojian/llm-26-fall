@@ -41,30 +41,62 @@
 .reveal .chapter::after { content: ""; height: 2px; flex: 1; background: var(--tint); }
 .reveal .chapter b { background: var(--tint); padding: 4px 13px; letter-spacing: 0; }
 .reveal .chapter.total b { color: white; background: var(--ink); }
-.reveal .slides .title-slide .eyebrow { margin-bottom: 48px; }
-.reveal .slides .title-slide h1 { width: 710px; font-size: 76px; line-height: 1.05; }
-.reveal .slides .title-slide .subtitle { width: 670px; color: var(--blue); font-size: 38px; }
-.reveal .slides .title-slide .byline { margin: 60px 0 0; color: var(--course-muted); }
-.reveal .cover-scale {
-  position: absolute;
-  top: 132px;
-  right: 64px;
-  width: 385px;
-  color: white;
+.reveal .slides .title-slide .eyebrow {
+  border-left: 8px solid var(--teal);
+  padding-left: 18px;
+  margin-bottom: 40px;
 }
-.reveal .cover-scale div {
+.reveal .slides .title-slide h1 { max-width: 840px; font-size: 94px; line-height: 1.02; }
+.reveal .slides .title-slide .subtitle { color: var(--blue); font-size: 40px; }
+.reveal .slides .title-slide .byline { margin: 52px 0 0; color: var(--course-muted); }
+
+/* Keep the five quiz rows and the two sets of three submissions aligned. */
+.reveal .assessment-columns {
   display: grid;
-  grid-template-columns: 137px 1fr;
-  align-items: center;
-  box-sizing: border-box;
-  height: 134px;
-  padding: 14px 22px;
-  line-height: 1.14;
-  background: #455974;
+  grid-template-columns: 28fr 34fr 38fr;
+  gap: 18px;
+  margin-bottom: 22px;
 }
-.reveal .cover-scale div:nth-child(2) { background: var(--blue); }
-.reveal .cover-scale div:last-child { background: var(--teal); }
-.reveal .cover-scale b { font-size: 55px; letter-spacing: -.04em; }
+.reveal .assessment-columns > div {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  background: var(--tint);
+}
+.reveal .quiz-list { --accent: #455974; --tint: #edf1f5; }
+.reveal .assignment-list { --accent: var(--blue); --tint: var(--ice); }
+.reveal .project-list { --accent: var(--teal); --tint: var(--mint); }
+.reveal .assessment-columns h3 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0;
+  padding: 14px 19px;
+  color: white;
+  background: var(--accent);
+}
+.reveal .assessment-columns h3 b { font-size: 44px; }
+.reveal .assessment-columns ul {
+  display: grid;
+  margin: 0 18px;
+  list-style: none;
+}
+.reveal .assessment-columns li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-content: center;
+  gap: 4px 10px;
+  margin: 0;
+  padding: 10px 0;
+  line-height: 1.15;
+}
+.reveal .assessment-columns li + li { border-top: 1px solid #afc3cb; }
+.reveal .assessment-columns li strong { color: var(--ink); }
+.reveal .assessment-columns li b { color: var(--accent); }
+.reveal .assessment-columns .quiz-list li { grid-template-columns: 1fr 1fr auto; }
+.reveal .assessment-columns :is(.assignment-list, .project-list) span {
+  grid-column: 1 / -1;
+  text-wrap: balance;
+}
 .reveal .total-band, .reveal .score-result {
   display: flex;
   align-items: center;

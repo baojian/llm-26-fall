@@ -6,8 +6,6 @@
 
 <p class="subtitle">How is your course grade calculated?</p>
 
-<div class="cover-scale" role="img" aria-label="Quizzes count 10 percent. Assignments and the project each count 45 percent."><div><b>10%</b>Five quizzes</div><div><b>45%</b>Three assignments</div><div><b>45%</b>Individual project</div></div>
-
 <p class="byline">Baojian Zhou &nbsp; · &nbsp; Fudan University &nbsp; · &nbsp; Fall 2026</p>
 
 Note:
@@ -15,11 +13,53 @@ Note:
 
 ---
 
+<!-- .slide: id="assessment-overview" -->
+
+<p class="chapter total">Course assessment <b>100%</b></p>
+
+## How your 11 scores add up
+
+<div class="assessment-columns">
+<div class="quiz-list">
+<h3>5 quizzes <b>10%</b></h3>
+<ul>
+<li><strong>Quiz 1</strong><span>Sep 23</span><b>2%</b></li>
+<li><strong>Quiz 2</strong><span>Oct 10</span><b>2%</b></li>
+<li><strong>Quiz 3</strong><span>Oct 21</span><b>2%</b></li>
+<li><strong>Quiz 4</strong><span>Nov 11</span><b>2%</b></li>
+<li><strong>Quiz 5</strong><span>Dec 9</span><b>2%</b></li>
+</ul>
+</div>
+<div class="assignment-list">
+<h3>3 assignments <b>45%</b></h3>
+<ul>
+<li><strong>A1 · Sep 30</strong><b>15%</b><span>Tokenization and language models</span></li>
+<li><strong>A2 · Oct 31</strong><b>15%</b><span>Building a small language model</span></li>
+<li><strong>A3 · Dec 4</strong><b>15%</b><span>SFT, reward&nbsp;modeling and PPO</span></li>
+</ul>
+</div>
+<div class="project-list">
+<h3>Individual project <b>45%</b></h3>
+<ul>
+<li><strong>Proposal report</strong><b>5%</b><span>Oct 21 · One page</span></li>
+<li><strong>Progress report</strong><b>5%</b><span>Nov 25 · Up to two pages</span></li>
+<li><strong>Final submission</strong><b>35%</b><span>Dec 30 · Project&nbsp;report, source&nbsp;code and experiment&nbsp;record</span></li>
+</ul>
+</div>
+</div>
+
+<p class="caption">We grade each item out of 100. The three parts of the final submission receive one combined score.</p>
+
+Note:
+13:31. All five quizzes count equally. Each assignment contributes 15%. The individual project has three scores. The proposal and progress report each contribute 5%, and the final submission contributes 35%. Ask how many grades the final files produce. The final submission has one grade for all three parts. Dates show the 2026 quiz schedule and submission deadlines. Submit the final work privately on eLearning by December 30 at 23:59 Asia/Shanghai. See the [course schedule](../../docs/schedule.md), [assessment weights](../../index.html#assessment) and [project requirements](../../index.html#project-grading).
+
+---
+
 <!-- .slide: class="outline-slide" id="assignments" -->
 
 <p class="eyebrow">Lecture 16 &nbsp; / &nbsp; 01 of 04</p>
 
-## How does each score count?
+## Today’s four discussions
 
 <ol class="outline-topics">
 <li aria-current="step"><span>13:30</span><strong>Three assignments</strong><span>15% each, from A1 to A3</span><b>45%</b></li>
@@ -28,10 +68,10 @@ Note:
 <li><span>15:25</span><strong>Final submission</strong><span>Rubric and course grade</span><b>35%</b></li>
 </ol>
 
-<p class="caption">Five quizzes contribute the remaining 10%. We’ll combine all eleven scores at the end.</p>
+<p class="caption">We’ll finish by calculating a course grade for one fictional student.</p>
 
 Note:
-13:30–14:15. Spend thirteen minutes on each assignment. Read the points first, then compare two examples. When discussing a distribution, state its denominator and whether it represents a component or the whole assignment. See [course assessment](../../index.html#assessment) and [project weights](../../index.html#project-grading).
+13:32. Preview the four discussions. Spend thirteen minutes on each assignment. Read the points first, then compare two examples. When discussing a distribution, state its denominator and whether it represents a component or the whole assignment. See [course assessment](../../index.html#assessment) and [project weights](../../index.html#project-grading).
 
 ---
 

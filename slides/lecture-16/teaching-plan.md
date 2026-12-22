@@ -22,7 +22,7 @@ and any late adjustment. Exclude blank entries from these summaries.
 
 | Time | Start at | Discussion |
 | --- | --- | --- |
-| 13:30–13:33 | Opening | Introduce the four discussions. Ask how much ten more points on A1 would change a course grade. Return to this at the end. |
+| 13:30–13:33 | Opening | Use slide 2 to count five quizzes, three assignments and three project scores. Ask why the final report, source code and experiment record earn one score. Preview the four discussions on slide 3. |
 | 13:33–13:46 | A1 · Tokenization and language models | Review five parts. Compare predictions on six bytes. Give E01 four minutes. Discuss the two corpora and read a distribution. |
 | 13:46–13:59 | A2 · Build a small language model | Spend four minutes on controls and decoding. Give E02 four minutes. Explain 60 + 34 = 94 and read the distribution. |
 | 13:59–14:12 | A3 · SFT, reward modeling and PPO | Trace the three signals and distinguish the PPO policies. Give E03 five minutes. Explain 60 + 28 = 88 and compare recorded scores. |

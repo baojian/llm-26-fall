@@ -152,7 +152,7 @@ The [practice notebook](lecture-13/practice.ipynb) and
 
 [Lecture 16](lecture-16/index.html) reviews A1, A2 and A3 in order, then
 grades a proposal, a progress report and a final submission. The
-[teaching plan](lecture-16/teaching-plan.md) maps 70 slides to four discussions.
+[teaching plan](lecture-16/teaching-plan.md) maps 71 slides to four discussions.
 The [offline notebook](lecture-16/practice.ipynb) covers E01–E07. Use the
 fictional scores to try the proposal, progress and course grade calculators. See the
 [final project checklist](../docs/lecture-16-final-project.html).
