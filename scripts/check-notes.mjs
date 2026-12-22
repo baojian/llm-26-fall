@@ -211,6 +211,7 @@ try {
     if (slug === 'lecture-16-final-project') {
       assert.match(await page.locator('article').innerText(), /December 30, 2026, 23:59 Asia\/Shanghai/);
       assert.equal(await page.locator('#what-to-submit + ol > li').count(), 3);
+      assert.match(await page.locator('article').innerText(), /proposal \(5%\).*progress report \(5%\).*final submission \(35%\)/i);
     } else if (slug !== 'course-revision') {
       assert.ok(await page.locator('article .katex').count() > 0);
     }
@@ -311,6 +312,7 @@ try {
       if (number === '16') {
         assert.match(title, language === 'en' ? /Assignments and the final project/ : /三次作业回顾与期末项目/);
         assert.match(await row.innerText(), language === 'en' ? /proposal and progress reports/ : /项目提案和进展报告/);
+        assert.match(await row.innerText(), language === 'en' ? /five quizzes, three assignments and three project scores/ : /五次测验、三次作业和三次项目提交/);
         const slides = row.locator('a[data-local-path="/slides/lecture-16/"]');
         assert.equal(await slides.getAttribute('href'), `${origin}/slides/lecture-16/`);
         const checklist = row.locator('a[href="docs/lecture-16-final-project.html"]');

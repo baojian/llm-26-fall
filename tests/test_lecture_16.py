@@ -30,7 +30,7 @@ def test_exercises_match_in_order_and_minutes():
     headings = "\n".join("".join(c["source"]) for c in notebook["cells"]
                          if c["cell_type"] == "markdown")
     times = re.findall(r"Exercise (E\d+) · (\d+) minutes", slides)
-    assert [label for label, _ in times] == [f"E{i:02d}" for i in range(1, 7)]
+    assert [label for label, _ in times] == [f"E{i:02d}" for i in range(1, 8)]
     assert times == re.findall(r"^## (E\d+) · .+ · (\d+) minutes$", headings, re.M)
 
 
@@ -63,3 +63,56 @@ def test_reweighting_reverses_the_comparison(practice):
     score = practice["weighted_success"]
     for fraction, expected in [(0, 4 / 30), (0.1, 0.08), (0.25, 0), (0.5, -2 / 15), (1, -0.4)]:
         assert score("three", fraction) - score("one", fraction) == pytest.approx(expected)
+
+
+def test_grade_example_and_weights(practice):
+    from decimal import Decimal
+
+    grade = practice["course_grade"]
+    assert practice["final_mark"] == 88
+    assert practice["baseline_grade"] == Decimal("88.60")
+    assert practice["higher_a1"] == Decimal("90.10")
+    assert practice["higher_final"] == Decimal("92.10")
+    weights = [2] * 5 + [15] * 3 + [5, 5, 35]
+    for i, weight in enumerate(weights):
+        scores = [0] * len(weights)
+        scores[i] = 100
+        assert grade(scores[:5], scores[5:8], *scores[8:]) == weight
+    assert grade([100] * 5, [100] * 3, 100, 100, 100) == 100
+    with pytest.raises(ValueError):
+        grade([95] * 4, [95] * 3, 95, 95, 95)
+    with pytest.raises(ValueError):
+        grade([95] * 5, [95] * 3, 95, 95, 101)
+
+
+def test_lecture_order_and_rubric_points():
+    sections = (DECK / "slides.md").read_text().split("\n---\n")
+    by_id = {re.search(r'\.slide: .*?id="([^"]+)"', section)[1]: section
+             for section in sections}
+    order = list(by_id)
+    topics = ["a1-rubric", "a2-rubric", "a3-rubric", "proposal-rubric",
+              "progress-rubric", "rubric", "course-weights", "worked-grade", "exercise-07"]
+    assert [key for key in order if key in topics] == topics
+    for key, points in {
+        "a1-rubric": [25, 25, 25, 10, 15],
+        "a2-rubric": [40, 30, 10, 20],
+        "a3-rubric": [25, 25, 30, 20],
+        "rubric": [20, 25, 25, 20, 10],
+        "course-weights": [10, 45, 5, 5, 35],
+    }.items():
+        rows = re.findall(r"^\| .* \| (\d+) \|$", by_id[key], re.M)
+        assert list(map(int, rows)) == points
+        assert sum(points) == 100
+    for key in ("a2-rubric", "a3-rubric"):
+        parts = re.findall(r"(\d+) \| (\d+) \| (\d+) \|$", by_id[key], re.M)
+        assert len(parts) == 4
+        assert all(int(auto) + int(ta) == int(total) for auto, ta, total in parts)
+        assert sum(int(row[0]) for row in parts) == 60
+
+
+def test_proposal_ratings_are_separate_from_recorded_grade(practice):
+    assert practice["design_median"] == 8.5
+    assert practice["proposal_weights"] == [20, 25, 25, 20, 10]
+    assert practice["weighted_rating"] == 8.5
+    assert practice["rubric_score"] == 94
+    assert "December 20 draft" in (DECK / "slides.md").read_text()

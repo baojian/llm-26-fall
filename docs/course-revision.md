@@ -17,7 +17,8 @@ Lectures 13–15 cover tools, retrieval, memory and learning from feedback.
 The December 20 revision dedicates [Lecture 16](../slides/lecture-16/) to
 the three assignments, proposal and progress reports, and final submission.
 The [current schedule](schedule.md) and [notes index](README.md) carry this
-sequence. Existing assessment dates and weights remain unchanged.
+sequence. The [December 21 grading update](../index.html#project-grading) assigns
+5%, 5% and 35% to the three project submissions.
 
 Lectures 01–10 have slide and notebook packages. Lecture 11 has an available
 [69-slide deck](../slides/lecture-11/) with the instructor's original figures
@@ -90,7 +91,7 @@ mandatory curriculum delivered during every meeting.
 | 13 | Dec 2 | LLM agents I: foundations and tool use | Trace and check a bounded agent loop against a direct-generation baseline |
 | 14 | Dec 9 | LLM agents II: retrieval, memory and planning | Compare evidence access and planning policies under the same task and action budget |
 | 15 | Dec 16 | LLM agents III: learning from feedback | Distinguish memory-based improvement from parameter updates and audit trajectory rewards |
-| 16 | Dec 23 | [Assignments and the final project](../slides/lecture-16/) | Compare homework results, interpret the two checkpoints and trace a final claim to code and evidence |
+| 16 | Dec 23 | [Assignments and the final project](../slides/lecture-16/) | Explain grading for A1–A3 and the three project submissions, then calculate a course grade |
 | 17 | Dec 30 | Final submission; no lecture | Report, code, and experiment record |
 
 BERT is introduced as a bidirectional architecture/objective contrast in Week 5,
@@ -223,25 +224,37 @@ and evaluate actual task outcomes independently of the training reward.
 
 ## Lecture 16 · Assignments and the final project
 
-**December 23 · 135 minutes.** What does your evidence let you claim?
+**December 23 · 135 minutes.** How is your course grade calculated?
 Use the [slides](../slides/lecture-16/), [timed teaching plan](../slides/lecture-16/teaching-plan.md),
 [offline notebook](../slides/lecture-16/practice.ipynb) and
 [final project checklist](lecture-16-final-project.html).
 
 | Period | Discussion | Ungraded practice |
 | --- | --- | --- |
-| 13:30–14:15 | A1 tokenization and language models, A2 training and deduplication, A3 SFT, reward modeling and PPO | E01–E03 compare units, training budgets and paired outcomes |
-| 14:25–15:10 | The one-page proposal and the progress report of up to two pages | E04–E05 turn a topic into a testable question and investigate a regression |
-| 15:25–16:10 | Report structure, rubric, code, experiment record, AI disclosure and submission questions | E06 trace a numerical claim and state its limits |
+| 13:30–14:15 | Review A1, A2 and A3 in order, including each 100-point breakdown and how to read a score distribution | E01–E03 compare units, training budgets and paired outcomes |
+| 14:25–14:46 | Grade a one-page proposal against its motivation, prior work, design and feasibility | E04 turn a topic into a testable question |
+| 14:46–15:10 | Grade a progress report of up to two pages against measured evidence and a next test | E05 investigate a regression |
+| 15:25–16:10 | Final rubric, report, code, experiment record, disclosure, submission and course grade | E06 trace a claim to its source. E07 combine all eleven scores |
 
-A fictional library assistant links the two project discussions. Showing three
+For the proposal, three independent reviewers rated the research question
+and motivation (20%), experimental design (25%), feasibility (25%),
+interpretation and analysis (20%) and communication (10%). Ratings run
+from 0 to 10 in half-point increments. A fourth reviewer checked the
+criterion medians against the proposal. The rubric score equals 60 plus
+four times the weighted average rating. The December 20 draft used a
+ranking curve after this step. The final submission has a separate rubric
+that evaluates the evidence and reproducibility of the completed work.
+
+A fictional library assistant links the three project discussions. Showing three
 passages yields more supported answers and fewer correct abstentions. Students
 can use this example throughout or work privately with their own evidence.
 The examples are synthetic and require no new project experiment.
 
-Both earlier reports are required feedback checkpoints worth 0% each.
-Students may change direction. Only the final report, code and experiment
-record determine the project grade, worth 45% of the course grade. Submit
+We grade each project submission out of 100. The proposal contributes 5%
+of the course grade, progress contributes 5%, and the final report, code
+and experiment record together contribute 35%. Students may change direction.
+Five quizzes at 2% each and three assignments at 15% each supply the remaining
+55%. [Course weights](../index.html#assessment) apply to everyone. Submit
 individually through [eLearning](https://elearning.fudan.edu.cn/) by
 **December 30, 2026, 23:59 Asia/Shanghai**. Use the ACL template with up
 to six pages of main content. References and appendices have no page limit.
@@ -252,7 +265,7 @@ No presentation, poster or oral defense is required.
 Lecture 11's 69-slide package is available, and Lecture 12's taught diffusion
 coverage is recorded above. The shared deck for Lectures 13–15 includes a
 [practice notebook](../slides/lecture-13/practice.ipynb).
-Lecture 16 has six discussions with [offline checks](../slides/lecture-16/practice.ipynb).
+Lecture 16 has seven exercises with [offline checks](../slides/lecture-16/practice.ipynb).
 All classroom activities are ungraded.
 Preserve a CPU route for every lesson. The following
 optional live-demo budgets are **unmeasured planning estimates**, not course-pool

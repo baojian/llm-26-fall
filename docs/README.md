@@ -22,8 +22,8 @@ Lecture 12 continued diffusion with learning the denoiser in DDPM and D3PM
 and the connection to LLaDA- and Dream-like models; its taught coverage is
 recorded in the plan. There is no separate published Lecture 12 package.
 Lectures 13–15 share the [Intro to Agentic Systems slides](../slides/lecture-13/).
-[Lecture 16](../slides/lecture-16/) reviews A1–A3, the proposal and progress
-reports, and the final project. See the [final submission checklist](lecture-16-final-project.html).
+[Lecture 16](../slides/lecture-16/) reviews grading for A1–A3 and all three
+project submissions, then calculates a course grade. See the [final submission checklist](lecture-16-final-project.html).
 The same builder renders the [course plan](course-revision.md) and
 [checklist](lecture-16-final-project.md) from Markdown.
 

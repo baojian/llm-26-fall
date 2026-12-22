@@ -150,11 +150,11 @@ Lecture 14 [continues at slide 35](lecture-13/index.html#/architecture-tools).
 The [practice notebook](lecture-13/practice.ipynb) and
 [source reader](lecture-13/stanford-review.html) accompany the deck.
 
-[Lecture 16](lecture-16/index.html) revisits all three assignments, discusses
-the proposal and progress reports, and checks the final individual project
-submission. The [teaching plan](lecture-16/teaching-plan.md) maps the 43 slides
-to three discussions. The [offline notebook](lecture-16/practice.ipynb) covers
-E01–E06 using synthetic examples. See the
+[Lecture 16](lecture-16/index.html) reviews A1, A2 and A3 in order, then
+grades a proposal, a progress report and a final submission. The
+[teaching plan](lecture-16/teaching-plan.md) maps 61 slides to four discussions.
+The [offline notebook](lecture-16/practice.ipynb) covers E01–E07. Use the
+fictional scores to try the course grade calculator. See the
 [final project checklist](../docs/lecture-16-final-project.html).
 
 ## Teaching from a classroom browser

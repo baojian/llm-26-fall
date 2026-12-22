@@ -1,5 +1,6 @@
 // Reweight the two synthetic groups. The observed counts stay fixed.
 export function initialize() {
+  initializeGrades();
   const share = document.getElementById('missing-share');
   const label = document.getElementById('mix-label');
   const scores = document.getElementById('mix-scores');
@@ -22,4 +23,36 @@ export function initialize() {
   document.getElementById('mix-high').addEventListener('click', () => update(50));
   document.getElementById('mix-form').addEventListener('reset', () => update(25));
   update(25);
+}
+
+function initializeGrades() {
+  const form = document.getElementById('grade-form');
+  const output = document.getElementById('grade-output');
+  const fields = [...form.querySelectorAll('input')];
+
+  function updateGrade() {
+    if (!form.checkValidity()) {
+      output.value = 'Enter 11 scores from 0 to 100 (up to 2 decimals).';
+      return;
+    }
+    // Keep hundredths as integers. The 5- and 3-score means cannot tie at half a cent.
+    const mark = name => Math.round(100 * form.elements.namedItem(name).valueAsNumber);
+    const mean = names => Math.round(names.reduce((sum, name) => sum + mark(name), 0) / names.length);
+    const quizzes = mean(['q1', 'q2', 'q3', 'q4', 'q5']);
+    const assignments = mean(['a1', 'a2', 'a3']);
+    const weighted = 10 * quizzes + 45 * assignments + 5 * mark('proposal')
+      + 5 * mark('progress') + 35 * mark('final');
+    // Round the total to two decimals, with exact halfway ties going to even.
+    const lower = Math.floor(weighted / 100);
+    const hundredths = weighted % 100 === 50 ? lower + lower % 2 : Math.round(weighted / 100);
+    output.value = 'Course grade  ' + (hundredths / 100).toFixed(2) + ' / 100';
+  }
+
+  form.addEventListener('submit', event => event.preventDefault());
+  form.addEventListener('input', updateGrade);
+  form.addEventListener('reset', () => queueMicrotask(updateGrade));
+  for (const field of fields) {
+    field.addEventListener('keydown', event => event.stopPropagation());
+  }
+  updateGrade();
 }

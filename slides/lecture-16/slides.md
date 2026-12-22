@@ -1,40 +1,72 @@
 <!-- .slide: class="title-slide" id="title" -->
 
-<p class="eyebrow">CS40008.01 · Lecture 16 · December 23, 2026</p>
+<p class="eyebrow">CS40008.01 &nbsp; / &nbsp; Lecture 16 &nbsp; / &nbsp; December 23, 2026</p>
 
 # Assignments and the final project
 
-<p class="subtitle">What does your evidence let you claim?</p>
+<p class="subtitle">How is your course grade calculated?</p>
 
-<p class="byline">Baojian Zhou<br>Fudan University · Fall 2026</p>
+<div class="weight-line" aria-label="Course weights"><span>Quizzes <b>10%</b></span><span>Assignments <b>45%</b></span><span>Project <b>45%</b></span></div>
+
+<p class="byline">Baojian Zhou &nbsp; · &nbsp; Fudan University &nbsp; · &nbsp; Fall 2026</p>
 
 Note:
-Period 6, 13:30–14:15. Open with a show of hands. Who has seen two models tie on a metric but make different mistakes? We will return to that question with a fictional library example. All exercises are ungraded. The public handouts supply the assignment specifications. All example scores are synthetic.
+13:30. Ask the class to predict the effect of ten more points on A1. Save the answer for E07. Ask for reasoning, never a show of personal grades. All seven exercises are ungraded and the student in the worked example is fictional. [Assessment](../../index.html#assessment).
 
 ---
 
 <!-- .slide: class="outline-slide" id="assignments" -->
 
-## Today’s discussion
+<p class="eyebrow">Lecture 16 &nbsp; / &nbsp; 01 of 04</p>
 
-<ol class="outline-topics"><li aria-current="step">Three assignments</li><li>Proposal and progress reports</li><li>Final project submission</li></ol>
+## How we grade each piece of work
 
-<p class="caption">13:30–14:15 · Compare scores, check controls and inspect mistakes.</p>
+<ol class="outline-topics">
+<li aria-current="step"><span>13:30</span><strong>Three assignments</strong><span>A1 → A2 → A3</span><b>45%</b></li>
+<li><span>14:25</span><strong>Project proposal</strong><span>Can we test the idea?</span><b>5%</b></li>
+<li><span>14:46</span><strong>Progress report</strong><span>What have we learned?</span><b>5%</b></li>
+<li><span>15:25</span><strong>Final submission</strong><span>Rubric and course grade</span><b>35%</b></li>
+</ol>
+
+<p class="caption">We’ll finish by adding the five quizzes (10%) to these four contributions.</p>
 
 Note:
-Each assignment contributes 15% of the course grade. Use a fresh example for each discussion. Invite students to talk about a check they found useful without showing anyone’s files or asking for marks. Source [course assessment](../../index.html#assessment).
+13:30–14:15. Spend thirteen minutes on each assignment. Read the points first, then compare two examples. When discussing a distribution, state its denominator and whether it represents a component or the whole assignment. See [course assessment](../../index.html#assessment) and [project weights](../../index.html#project-grading).
+
+---
+
+<!-- .slide: class="rubric-table" id="a1-rubric" -->
+
+<p class="chapter a1">01 / Assignment 1 <b>15%</b></p>
+
+## A1 · Tokenization and language models
+
+| Part | What we check | Points |
+| --- | --- | ---: |
+| Byte-level BPE | Learn merges and recover the original text | 25 |
+| N-gram models | Smooth counts and tune on development data | 25 |
+| Neural model | Train embeddings and predict the next token | 25 |
+| Held-out evaluation | Count predictions and UTF-8 bytes consistently | 10 |
+| Report | Analyze samples, a design choice and neighbors | 15 |
+
+<p class="takeaway">Three implementations earn 75 points. Evaluation and the report earn 25.</p>
+
+Note:
+13:33. Read the columns as maximum points out of 100. A1 used TinyStories and Chinese web text for the tokenizer and count models. The neural model used TinyStories. Ask for a design claim supported by two numbers and one limitation. The report also includes the AI-use disclosure. [A1, Parts 1–5](../../assignments/a1-tokenization-and-language-models/README.md).
 
 ---
 
 <!-- .slide: id="a1-models" -->
+
+<p class="chapter a1">01 / Assignment 1 <b>15%</b></p>
 
 ## A1 · What did the model predict?
 
 Byte-level BPE produces tokens. An n-gram model uses counts to predict the next one.
 
 <div class="columns">
-<div><h3>An unseen history</h3><p>What should the probabilities across all tokens and the end marker sum to?</p></div>
-<div><h3>A familiar pattern</h3><p>How might a neural n-gram model share information across similar histories?</p></div>
+<div><h3>A smoothed model</h3><p>With an unseen history, what should the probabilities of all tokens and the end marker sum to?</p></div>
+<div><h3>A neural model</h3><p>How might a neural n-gram model share information across similar histories?</p></div>
 </div>
 
 <p class="answer fragment">The probabilities must sum to one. Similar embeddings can give similar predictions.</p>
@@ -45,6 +77,8 @@ Ask what happens after a context never observed during training. Backing off can
 ---
 
 <!-- .slide: id="a1-text" -->
+
+<p class="chapter a1">01 / Assignment 1 <b>15%</b></p>
 
 ## A1 · Same text, different predictions
 
@@ -86,21 +120,68 @@ Give two minutes for arithmetic, then ask for the denominator behind each answer
 
 <!-- .slide: id="a1-claim" -->
 
-## A1 · What can we infer across languages?
+<p class="chapter a1">01 / Assignment 1 <b>15%</b></p>
 
-> “Chinese is harder to model than English.”
+## A1 · Can we compare languages?
 
-A1 used Chinese web documents and English children’s stories. Topic, genre, sampling and tokenizers all differ.
+<div class="columns">
+<div><h3>Too broad</h3><p>“Chinese is harder to model than English.”</p></div>
+<div><h3>Testable on one corpus</h3><p>“Does a larger vocabulary lower trigram bits per byte on the same stories?”</p></div>
+</div>
 
-**A narrower question**<br>
-On the same held-out stories, does changing the vocabulary lower bits per byte for our trigram model?
+A1 used Chinese web documents and English children’s stories. The languages, genres, topics and tokenizers all changed.
+
+<p class="takeaway">A common unit helps. A fair comparison also needs a common test set.</p>
 
 Note:
 Ask for one confound before revealing your own. A fixed unit helps comparisons but cannot control a change of corpus. Fit on training text, choose settings on development text and reserve the test split for reporting. The quotation is a deliberately unsupported classroom claim. See [A1, Data and Part 5](../../assignments/a1-tokenization-and-language-models/README.md).
 
 ---
 
+<!-- .slide: id="distribution-example" -->
+
+<p class="chapter a1">01 / Assignment 1 <b>15%</b></p>
+
+## How do we read a score distribution?
+
+<p class="takeaway">Ten fictional marks &nbsp; 70 · 78 · 80 · 84 · <strong>86 · 90</strong> · 90 · 92 · 96 · 100</p>
+
+| Score out of 100 | Students | Class share |
+| --- | ---: | ---: |
+| 90 to 100 | 5 | 50% |
+| 80 to below 90 | 3 | 30% |
+| Below 80 | 2 | 20% |
+
+The median is (86 + 90) ÷ 2 = **88**. A mark of **90** contributes **13.50** course points.
+
+Note:
+Use this constructed example to explain the denominator. Every mark belongs in one band. Unresolved grades stay out of a distribution. An assignment contributes 15% of the recorded score regardless of the class median. [Assignment weights](../../index.html#assessment).
+
+---
+
+<!-- .slide: class="rubric-table" id="a2-rubric" -->
+
+<p class="chapter a2">01 / Assignment 2 <b>15%</b></p>
+
+## A2 · Build a small language model
+
+| Part | What we check | Automatic | TA | Points |
+| --- | --- | ---: | ---: | ---: |
+| Architecture | Causal masking and decoder behavior | 30 | 10 | 40 |
+| Training | Restart and diagnose an update | 18 | 12 | 30 |
+| Decoding | Compare outputs at a fixed prompt | 6 | 4 | 10 |
+| Data | Remove duplicates at a fixed budget | 6 | 14 | 20 |
+
+<p class="takeaway">60 points for automatic checks + 40 for evidence and interpretation.</p>
+
+Note:
+13:46. In the data experiment, six points cover automated checks and fourteen cover the analysis. Ask what the student would show if two loss curves separated. Hardware speed and additional training carry no bonus. [A2, Grading and submission](../../assignments/a2-build-a-small-lm/README.md).
+
+---
+
 <!-- .slide: id="a2-causality" -->
+
+<p class="chapter a2">01 / Assignment 2 <b>15%</b></p>
 
 ## A2 · Can the decoder see the future?
 
@@ -120,6 +201,8 @@ These are toy tokens. Hold weights, positions and evaluation mode fixed. The tar
 
 <!-- .slide: id="a2-controls" -->
 
+<p class="chapter a2">01 / Assignment 2 <b>15%</b></p>
+
 ## A2 · What does each check isolate?
 
 | Question | Compare | Hold fixed |
@@ -135,7 +218,29 @@ Ask for AdamW moments and step counters. A2’s weights-only control illustrates
 
 ---
 
+<!-- .slide: id="a2-decoding" -->
+
+<p class="chapter a2">01 / Assignment 2 <b>15%</b></p>
+
+## A2 · Does sampling reduce repetition?
+
+Use one checkpoint, three prompts and three decoding settings. Inspect all nine continuations for coherence, repetition and why generation stopped.
+
+<div class="columns">
+<div><h3>Output A · the cat the cat</h3><p>Three adjacent pairs. Two distinct pairs.<br><strong>1 − 2/3 = 33.3%</strong> repeated.</p></div>
+<div><h3>Output B · the cat sat down</h3><p>Three adjacent pairs. All three are distinct.<br><strong>1 − 3/3 = 0%</strong> repeated.</p></div>
+</div>
+
+<p class="takeaway">One pair of outputs illustrates the metric. What would a fair comparison require?</p>
+
+Note:
+The toy continuations use space-separated tokens. Compare greedy decoding with sampling at temperature 0.7 and top-p 0.9, then temperature 1.0 and top-p 1.0. A2 uses seed 29 and at most 64 new tokens. Hold the checkpoint, prompts and cap fixed, then inspect all settings on all prompts. The fraction is zero if there are no bigrams. A low rate alone says little about coherence. [A2, Part 3](../../assignments/a2-build-a-small-lm/README.md).
+
+---
+
 <!-- .slide: id="a2-exposure" -->
+
+<p class="chapter a2">01 / Assignment 2 <b>15%</b></p>
 
 ## A2 · What changed after deduplication?
 
@@ -171,7 +276,29 @@ The corpus lengths are invented. The required training budget is real. Divide 1,
 
 ---
 
+<!-- .slide: class="rubric-table" id="a3-rubric" -->
+
+<p class="chapter a3">01 / Assignment 3 <b>15%</b></p>
+
+## A3 · SFT, reward modeling and PPO
+
+| Part | What we check | Automatic | TA | Points |
+| --- | --- | ---: | ---: | ---: |
+| SFT | Response mask and run comparison | 20 | 5 | 25 |
+| Reward model | Pair scores and failure cases | 20 | 5 | 25 |
+| PPO | Policy roles and a rollout trace | 20 | 10 | 30 |
+| Experiment | Paired results, costs and limitations | 0 | 20 | 20 |
+
+<p class="takeaway">The 60 automatic points test functions. The other 40 cover the analysis.</p>
+
+Note:
+13:59. The 20 experiment points cover tables and subsets (6), paired intervals (4), examples and claims (4), provenance and budget (4), and a follow-up (2). A run that fails can still provide evidence. Keep implementation correctness separate from model performance. [A3, Section 3](../../assignments/a3-sft-rm-ppo/README.md).
+
+---
+
 <!-- .slide: id="a3-signals" -->
+
+<p class="chapter a3">01 / Assignment 3 <b>15%</b></p>
 
 ## A3 · What did GPT-2 learn from?
 
@@ -188,7 +315,29 @@ The prompt supplies context while its targets are masked. Distinguish the old ro
 
 ---
 
+<!-- .slide: id="a3-policies" -->
+
+<p class="chapter a3">01 / Assignment 3 <b>15%</b></p>
+
+## A3 · Which model changes during PPO?
+
+| Object | Role | What changes? |
+| --- | --- | --- |
+| Current policy | Generates responses | We update its parameters |
+| Behavior policy | Sampled this batch | Keep this batch’s log probabilities |
+| Reference policy | Anchors the KL penalty | Keep the SFT checkpoint fixed |
+| Reward model | Scores each response | Freeze after fitting preferences |
+
+<p class="takeaway">A useful rollout trace identifies which model supplied each number.</p>
+
+Note:
+Compare the lifetime of a batch with the lifetime of the whole PPO stage. The old policy provides the stored log probabilities for this batch. The value head learns alongside the current policy. The separate task evaluation still uses the record as ground truth. [A3, Section 3, PPO](../../assignments/a3-sft-rm-ppo/README.md).
+
+---
+
 <!-- .slide: id="a3-unknown" -->
+
+<p class="chapter a3">01 / Assignment 3 <b>15%</b></p>
 
 ## A3 · When is “unknown” correct?
 
@@ -232,6 +381,8 @@ Use the same eight prompt IDs. A rise in reward can coexist with worse exact acc
 
 <!-- .slide: id="a3-families" -->
 
+<p class="chapter a3">01 / Assignment 3 <b>15%</b></p>
+
 ## A3 · Two mistakes can share a cause
 
 | Toy source family | SFT correct | PPO correct | Change |
@@ -248,7 +399,31 @@ In family C the same question succeeds under both policies. Ask for a paired ana
 
 ---
 
+<!-- .slide: id="late-policy" -->
+
+<p class="chapter one">01 / Assignments <b>45%</b></p>
+
+## How does a late day affect an assignment?
+
+After ordinary deductions, count one late day for each started 24-hour period past the deadline.
+
+| Late days | 0 | 1 | 2 | 3 | 4 | 5 | 6+ |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Share kept | 100% | 90% | 80% | 70% | 60% | 50% | 0% |
+
+<div class="columns">
+<div><h3>On time</h3><p>90 earned → 90 recorded<br><strong>13.50 course points</strong></p></div>
+<div><h3>25 hours late</h3><p>90 × 0.80 → 72 recorded<br><strong>10.80 course points</strong></p></div>
+</div>
+
+Note:
+14:12. Both examples are fictional and refer to one assignment. Use the eLearning timestamp. Once the recorded assignment score includes the penalty, multiply by 0.15 only. This slide describes the three assignment handouts. See [A1](../../assignments/a1-tokenization-and-language-models/README.md), [A2](../../assignments/a2-build-a-small-lm/README.md) and [A3](../../assignments/a3-sft-rm-ppo/README.md), late policies.
+
+---
+
 <!-- .slide: id="reuse" -->
+
+<p class="chapter one">01 / Assignments <b>45%</b></p>
 
 ## What could become a project?
 
@@ -267,36 +442,155 @@ These are examples of extensions, never extra assignment requirements. Invite on
 
 <!-- .slide: class="outline-slide" id="reports" -->
 
-## Today’s discussion
+<p class="eyebrow">Lecture 16 &nbsp; / &nbsp; 02 of 04</p>
 
-<ol class="outline-topics"><li>Three assignments</li><li aria-current="step">Proposal and progress reports</li><li>Final project submission</li></ol>
+## Proposal grading
 
-<p class="caption">14:25–15:10 · Turn a question into a comparison and a next experiment.</p>
+<ol class="outline-topics">
+<li><span>13:30</span><strong>Three assignments</strong><span>A1 → A2 → A3</span><b>45%</b></li>
+<li aria-current="step"><span>14:25</span><strong>Project proposal</strong><span>Can we test the idea?</span><b>5%</b></li>
+<li><span>14:46</span><strong>Progress report</strong><span>What have we learned?</span><b>5%</b></li>
+<li><span>15:25</span><strong>Final submission</strong><span>Rubric and course grade</span><b>35%</b></li>
+</ol>
+
+<p class="caption">One page · October 21 · A specific question and a feasible test</p>
 
 Note:
-Period 7. Revisit both checkpoints through a fictional library help desk. The class can use this case throughout. Students who prefer to work on their own topic should keep notes private. No one needs to present a report.
+14:25–14:46. Use a fictional library desk to connect a question to a controlled comparison. An earlier report has its own score even if a later experiment changes the direction. See [course assessment](../../index.html#assessment) and [project weights](../../index.html#project-grading).
 
 ---
 
-<!-- .slide: id="checkpoints" -->
+<!-- .slide: class="rubric-table" id="checkpoints" -->
 
-## What role did each report play?
+<p class="chapter two">Project overview <b>45%</b></p>
 
-| Required checkpoint | Scope | Purpose | Course weight |
+## One project, three separate scores
+
+| Submission | Scope | What we assess | Weight |
 | --- | --- | --- | ---: |
-| Oct 21 · Proposal | One page | Plan a test | 0% |
-| Nov 25 · Progress report | Up to two pages | Interpret early evidence | 0% |
+| Oct 21 · Proposal | One page | A feasible research plan | 5% |
+| Nov 25 · Progress | Up to two pages | Early evidence and next test | 5% |
+| Dec 30 · Final | Up to six main pages | Report, code and experiment record | 35% |
 
-Both checkpoints were for feedback. You can change your question or approach.
+<p class="takeaway">Three scores out of 100 contribute up to 45 course points.</p>
 
-**Only the final report, code and experiment record determine the project grade, worth 45% of the course grade.**
+You may revise your question or approach as you learn more.
 
 Note:
-Earlier submissions, comments and changes of direction do not enter grading. Make the final argument self-contained. Students may revise relevant checkpoint text into the report. See [project grading](../../index.html#project-grading) and [project guidance](../../docs/project-candidates.html#how-to-choose).
+The December 21 update applies to everyone. The five criteria in the final rubric apply to the December submission alone. Students can revise relevant earlier writing and should incorporate written feedback. The earlier scores enter the course grade once each. [Project grading](../../index.html#project-grading).
+
+---
+
+<!-- .slide: class="rubric-table" id="proposal-rubric" -->
+
+<p class="chapter two">02 / Proposal <b>5%</b></p>
+
+## What makes a strong research plan?
+
+| Proposal criterion | What the reviewers looked for | Weight |
+| --- | --- | ---: |
+| Question and motivation | Importance, prior work and clear objectives | 20% |
+| Experimental design | Baselines, data, metrics and controls | 25% |
+| Feasibility | Compute, access, difficulty and scope | 25% |
+| Interpretation and analysis | Failures, alternatives and next tests | 20% |
+| Communication | Clear writing, logic and commitments | 10% |
+
+<p class="takeaway">Reviewers judged the plan. Completed experiments and novelty were optional.</p>
+
+Note:
+14:27. Reviewers judged the quality of the proposed research plan. Ask what findings the student expects and what follow-up would distinguish competing explanations after a failure. In particular, feasibility covers data availability, implementation difficulty and a realistic compute budget. The final submission has a different third criterion. It asks for actual evidence and reproducibility. Source — instructor’s Fall 2026 proposal grading policy and [proposal requirements](../../index.html#project).
+
+---
+
+<!-- .slide: class="rubric-table" id="proposal-scale" -->
+
+<p class="chapter two">02 / Proposal <b>5%</b></p>
+
+## Reviewers used half-point ratings from 0 to 10
+
+| Rating | Standard for one criterion |
+| ---: | --- |
+| 10 | Exceptional |
+| 8 | Well specified and justified |
+| 6 | Workable with important unresolved issues |
+| 4 | Plausible but substantial gaps remain |
+| 2 | Preliminary idea with critical weaknesses |
+| 0 | Missing or incompatible evidence |
+
+<p class="caption">These are reference points. Intermediate ratings such as 7.5 and 8.5 are valid.</p>
+
+Note:
+Read this scale once for each of the five dimensions. Ask for a feasibility difference between a project with an untested data source and one with confirmed access and a working fallback. The ratings describe a plan as submitted. Source — instructor’s Fall 2026 proposal rating scale.
+
+---
+
+<!-- .slide: id="proposal-review" -->
+
+<p class="chapter two">02 / Proposal <b>5%</b></p>
+
+## How we reviewed all 147 proposals
+
+<div class="columns">
+<div><h3>Three independent reviews</h3><p>Each reviewer rated all five criteria. We took the median for each criterion separately.</p></div>
+<div><h3>A fourth review</h3><p>The fourth reviewer checked those five medians against the original proposal and verified the evidence.</p></div>
+</div>
+
+<p class="takeaway">Example for design &nbsp; 7.5, <strong>8.5</strong> and 9.0 &nbsp; → &nbsp; median <strong>8.5 / 10</strong></p>
+
+Why might taking the median of three overall scores give a different result?
+
+Note:
+The ratings in the example are fictional. Reviewers can disagree on different dimensions. The middle rating on design can come from a different reviewer than the middle rating on feasibility. Check the original evidence before combining the five ratings. Source — instructor’s Fall 2026 proposal review procedure.
+
+---
+
+<!-- .slide: id="proposal-score" -->
+
+<p class="chapter two">02 / Proposal <b>5%</b></p>
+
+## From five ratings to a proposal score
+
+| Question | Design | Feasibility | Analysis | Writing |
+| ---: | ---: | ---: | ---: | ---: |
+| 9 × 20% | 8.5 × 25% | 8.5 × 25% | 8 × 20% | 8.5 × 10% |
+| 1.80 | 2.125 | 2.125 | 1.60 | 0.85 |
+
+<p class="takeaway">Weighted average rating = <strong>8.50 / 10</strong></p>
+
+<div class="columns">
+<div><h3>Rubric score</h3><p>60 + 4 × weighted average<br>60 + 4 × 8.50 = <strong>94 / 100</strong></p></div>
+<div><h3>December 20 draft</h3><p>A ranking curve then mapped class positions to proposed grades.</p></div>
+</div>
+
+Note:
+The five fictional ratings yield 1.80 + 2.125 + 2.125 + 1.60 + 0.85 = 8.50. The rubric score is 94. A proposed curved grade cannot be recovered from this number alone. It also depends on rank. Only the recorded proposal score enters the course calculation, once, at 5%. The worked course example later uses a separate fictional proposal mark of 90. Source — instructor’s proposal scoring policy and December 20 draft.
+
+---
+
+<!-- .slide: class="rubric-table compare-table" id="proposal-comparison" -->
+
+<p class="chapter two">02 / Proposal <b>5%</b></p>
+
+## From a broad idea to a testable plan
+
+| Criterion | Too vague | A plan we can evaluate |
+| --- | --- | --- |
+| Question | “Improve search” | Can we avoid a trip to a closed desk? |
+| Design | “Try two systems” | One vs. three passages, same model |
+| Feasibility | “Use an API” | 120 responses plus a fallback |
+| Analysis | “Expect a gain” | Check for wrong-desk answers |
+| Writing | “Study errors” | Commit to inspecting each regression |
+
+<p class="takeaway">Example mark &nbsp; <strong>90 / 100</strong> × 5% = <strong>4.50 course points</strong></p>
+
+Note:
+14:33. Ask which decision would change if retrieving more passages increased the number of unsupported answers. The right column sketches the fictional library case. The 90 is an invented recorded proposal mark for E07. It has no implied class rank. See [project guidance](../../docs/project-candidates.html#how-to-choose).
 
 ---
 
 <!-- .slide: id="proposal" -->
+
+<p class="chapter two">02 / Proposal <b>5%</b></p>
 
 ## Proposal · What decision is at stake?
 
@@ -316,6 +610,8 @@ This is a fictional project. Ask who would change a decision if the result were 
 ---
 
 <!-- .slide: id="proposal-evidence" -->
+
+<p class="chapter two">02 / Proposal <b>5%</b></p>
 
 ## Which passage answers the question?
 
@@ -337,6 +633,8 @@ The fictional library collection contains the Friday fact even when the top resu
 ---
 
 <!-- .slide: id="proposal-design" -->
+
+<p class="chapter two">02 / Proposal <b>5%</b></p>
 
 ## Proposal · Define success before testing
 
@@ -375,6 +673,8 @@ Give students three minutes to write. Ask a partner to identify which outcome co
 
 <!-- .slide: id="proposal-budget" -->
 
+<p class="chapter two">02 / Proposal <b>5%</b></p>
+
 ## Could we finish that experiment?
 
 | Planned split | Questions | Settings | Responses |
@@ -391,7 +691,50 @@ These counts are planning arithmetic. They exclude any retries or extra diagnost
 
 ---
 
+<!-- .slide: class="outline-slide" id="progress-section" -->
+
+<p class="eyebrow">Lecture 16 &nbsp; / &nbsp; 03 of 04</p>
+
+## Progress report grading
+
+<ol class="outline-topics">
+<li><span>13:30</span><strong>Three assignments</strong><span>A1 → A2 → A3</span><b>45%</b></li>
+<li><span>14:25</span><strong>Project proposal</strong><span>Can we test the idea?</span><b>5%</b></li>
+<li aria-current="step"><span>14:46</span><strong>Progress report</strong><span>What have we learned?</span><b>5%</b></li>
+<li><span>15:25</span><strong>Final submission</strong><span>Rubric and course grade</span><b>35%</b></li>
+</ol>
+
+<p class="caption">Up to two pages · November 25 · Show one comparison and explain a result.</p>
+
+Note:
+14:46–15:10. Ask what changed between the proposal and the progress report. Compare a planned analysis with a measured result, then ask which uncertainty remains. See [course assessment](../../index.html#assessment) and [project weights](../../index.html#project-grading).
+
+---
+
+<!-- .slide: class="rubric-table compare-table" id="progress-rubric" -->
+
+<p class="chapter three">03 / Progress report <b>5%</b></p>
+
+## What earns credit in the progress report?
+
+| We look for | Plan only | Evidence from the pilot |
+| --- | --- | --- |
+| Baseline | “Run retrieval” | Check one reply against its source |
+| Comparison | “Try more context” | Vary passage count on the same 20 items |
+| Interpretation | “It improved” | One gain overall, three fewer abstentions |
+| Alternative | “Maybe noise” | Long input or a misleading desk name? |
+| Next test | “Run more cases” | Use neutral text of equal length |
+
+<p class="takeaway">Example score &nbsp; <strong>94 / 100</strong> × 5% = <strong>4.70 course points</strong></p>
+
+Note:
+Use the initial measurements, inspected examples and controlled comparison that were available at the time. Ask how a reader could verify one count. A failure with a credible next step can be strong evidence. The displayed 94 is fictional, and these prompts do not assign subweights. [Progress report](../../index.html#project).
+
+---
+
 <!-- .slide: id="progress" -->
+
+<p class="chapter three">03 / Progress report <b>5%</b></p>
 
 ## Progress report · What have we learned?
 
@@ -410,6 +753,8 @@ Use the quoted sentence as a hypothetical opening. Ask what evidence a reader ne
 
 <!-- .slide: id="progress-results" -->
 
+<p class="chapter three">03 / Progress report <b>5%</b></p>
+
 ## Development results · One extra success
 
 | Toy development set | One passage | Three passages |
@@ -426,6 +771,8 @@ Allow a vote before asking for the trade-off. The aggregate moves from 80% to 85
 ---
 
 <!-- .slide: id="progress-failure" -->
+
+<p class="chapter three">03 / Progress report <b>5%</b></p>
 
 ## Progress report · Inspect a regression
 
@@ -464,20 +811,25 @@ Spend two minutes distinguishing observation from explanation, three on controls
 
 <!-- .slide: id="progress-rewrite" -->
 
+<p class="chapter three">03 / Progress report <b>5%</b></p>
+
 ## A progress paragraph a reader can use
 
-> On 20 development questions, three passages yielded four more supported answers but three fewer correct abstentions. One reply used the wrong desk’s hours.
+<div class="columns">
+<div><h3>Observation</h3><p>On 20 development questions, three passages gave four more supported answers and three fewer correct abstentions. One reply used the wrong desk’s hours.</p></div>
+<div><h3>Explanation and next test</h3><p>The similar desk names may have distracted the model. We will substitute a neutral passage of equal length and count correct abstentions again.</p></div>
+</div>
 
-> Extra context may distract the model. We will replace the misleading passage with an equally long neutral one and recheck abstentions.
-
-Which sentence describes a result? Which proposes a test?
+<p class="takeaway">What result would make you doubt the explanation?</p>
 
 Note:
-Ask students to annotate observation, interpretation and next action. The proposed replacement need not become the final project. Keep the original rows available, including regressions. A helpful progress report opens a concrete question for feedback. This paragraph is synthetic.
+Ask students to distinguish the observation, interpretation and proposed test. If the neutral passage produces similar errors, the name alone is a weaker explanation. This proposed check has no measured result. The library case is fictional.
 
 ---
 
 <!-- .slide: id="revision" -->
+
+<p class="chapter three">03 / Progress report <b>5%</b></p>
 
 ## What if the question changed?
 
@@ -486,7 +838,7 @@ Ask students to annotate observation, interpretation and next action. The propos
 <div><h3>Revised question</h3><p>When does adding passages improve supported answers at the cost of correct abstentions?</p></div>
 </div>
 
-> Make the final report stand on its own. Explain your current question, the comparison you ran and what remains uncertain.
+> Use the written feedback. Explain what you changed, why you changed it and what the new experiment can establish.
 
 Note:
 A change of direction carries no penalty or bonus. A student can move to a different topic entirely. Include earlier observations only if useful in the final argument. If the test set was used to choose changes, describe that limitation and avoid presenting it as untouched. Break at 15:10. See [project grading](../../index.html#project-grading).
@@ -495,18 +847,69 @@ A change of direction carries no penalty or bonus. A student can move to a diffe
 
 <!-- .slide: class="outline-slide" id="final" -->
 
-## Today’s discussion
+<p class="eyebrow">Lecture 16 &nbsp; / &nbsp; 04 of 04</p>
 
-<ol class="outline-topics"><li>Three assignments</li><li>Proposal and progress reports</li><li aria-current="step">Final project submission</li></ol>
+## Grading the final submission
 
-<p class="caption">15:25–16:10 · Check a claim, trace a result and review what to submit.</p>
+<ol class="outline-topics">
+<li><span>13:30</span><strong>Three assignments</strong><span>A1 → A2 → A3</span><b>45%</b></li>
+<li><span>14:25</span><strong>Project proposal</strong><span>Can we test the idea?</span><b>5%</b></li>
+<li><span>14:46</span><strong>Progress report</strong><span>What have we learned?</span><b>5%</b></li>
+<li aria-current="step"><span>15:25</span><strong>Final submission</strong><span>Rubric and course grade</span><b>35%</b></li>
+</ol>
+
+<p class="caption">December 30 · Submit your report, code and experiment record on eLearning.</p>
 
 Note:
-Period 8. Keep the last several minutes for submission questions. Begin with the same library example, now using the separate held-out split. Tell students to keep the development result on the board for comparison.
+15:25–16:10. Begin with the five criteria. Work from an example rubric score back to what a reader can verify, then combine all eleven scores in one example. See [course assessment](../../index.html#assessment) and [project weights](../../index.html#project-grading).
+
+---
+
+<!-- .slide: class="rubric-table" id="rubric" -->
+
+<p class="chapter four">04 / Final submission <b>35%</b></p>
+
+## The final submission is worth 100 points
+
+| Criterion | What would a reader find? | Points |
+| --- | --- | ---: |
+| Question and motivation | Prior work, uncertainty and stakes | 20 |
+| Experimental design | Baseline, controls and metrics | 25 |
+| Evidence and reproducibility | Code, run records and examples | 25 |
+| Interpretation and iteration | Failures, alternatives and a next test | 20 |
+| Writing and AI disclosure | Clear claims and verified AI assistance | 10 |
+
+<p class="takeaway">Grade the report, code and experiment record together.</p>
+
+Note:
+These criteria score the final submission only. The same rubric applies to each student. A practical implementation, experiment or tested artifact with meaningful comparison and analysis is required. A sound negative result can earn full credit. See the [published rubric](../../index.html#project-grading).
+
+---
+
+<!-- .slide: class="rubric-table" id="rubric-example" -->
+
+<p class="chapter four">04 / Final submission <b>35%</b></p>
+
+## How might a report earn 88 points?
+
+| Criterion | Example judgment on a fictional submission | Score |
+| --- | --- | ---: |
+| Question | Clear decision, limited discussion of prior work | 18 / 20 |
+| Design | Matched questions, one model tested | 22 / 25 |
+| Evidence | Reproducible counts, incomplete cost record | 23 / 25 |
+| Interpretation | Identified a failure, left two causes unresolved | 16 / 20 |
+| Writing | Clear AI checks, one ambiguous figure label | 9 / 10 |
+
+<p class="takeaway"><strong>18 + 22 + 23 + 16 + 9 = 88</strong> &nbsp; → &nbsp; 88 × 35% = <strong>30.80 course points</strong></p>
+
+Note:
+These are illustrative judgments, not fixed deductions or a requirement to evaluate multiple models. Suppose the report claims a broad effect for all models. Restricting the claim to the tested model could address that limitation. Ask which piece of evidence the reader should verify next. The proposal and progress marks are separate. [Final rubric](../../index.html#project-grading).
 
 ---
 
 <!-- .slide: id="held-out" -->
+
+<p class="chapter four">04 / Final submission <b>35%</b></p>
 
 ## A tie on 40 new questions
 
@@ -527,6 +930,8 @@ Ask students to draw two patterns that would produce the same totals. In one, th
 
 <!-- .slide: id="outcomes" -->
 
+<p class="chapter four">04 / Final submission <b>35%</b></p>
+
 ## The tie hides two different outcomes
 
 <div class="plot" data-plotly="assets/library-outcomes.json" role="img" aria-label="Synthetic success rates with one versus three passages. Supported answers rise from 22 to 26 of 30, correct abstentions fall from 9 to 5 of 10, and both totals are 31 of 40."></div>
@@ -539,6 +944,8 @@ Read the denominators before the heights. Four additional supported answers offs
 ---
 
 <!-- .slide: id="mix" -->
+
+<p class="chapter four">04 / Final submission <b>35%</b></p>
 
 ## What if more questions lack an answer?
 
@@ -562,6 +969,8 @@ At 10% missing, one passage yields 75.0% and three yield 83.0%. At 50% missing t
 
 <!-- .slide: id="paired" -->
 
+<p class="chapter four">04 / Final submission <b>35%</b></p>
+
 ## Which answers actually changed?
 
 | Answer | Both succeed | One passage only | Three passages only | Both fail |
@@ -580,6 +989,8 @@ Read each row from left to right. The first row reconstructs 22 and 26 successes
 
 <!-- .slide: id="claim" -->
 
+<p class="chapter four">04 / Final submission <b>35%</b></p>
+
 ## What can we say about these 40 questions?
 
 > Both settings succeeded on 31 of 40 held-out questions. With three passages, supported answers rose from 22/30 to 26/30. Correct abstentions fell from 9/10 to 5/10.
@@ -593,6 +1004,8 @@ This is an example final paragraph using constructed counts. Ask what the librar
 ---
 
 <!-- .slide: id="report" -->
+
+<p class="chapter four">04 / Final submission <b>35%</b></p>
 
 ## How would you use six pages?
 
@@ -610,26 +1023,9 @@ The allocation is a suggestion. A shorter report can be complete. Keep the evide
 
 ---
 
-<!-- .slide: id="rubric" -->
-
-## How the project is graded
-
-| Criterion | Project share | Reader’s check |
-| --- | ---: | --- |
-| Question and motivation | 20% | What remains uncertain? |
-| Experimental design | 25% | Is the comparison fair? |
-| Evidence and reproducibility | 25% | Can I trace the reported result? |
-| Interpretation and iteration | 20% | What else could explain the failure? |
-| Written communication | 10% | Are conclusions and AI use clear? |
-
-<p class="caption">This rubric applies to everyone. The project contributes 45% of the course grade.</p>
-
-Note:
-These shares add to 100% of the project grade. Only the final report, code and experiment record are assessed. Iteration can be shown through experiments and analysis in the final submission. It does not depend on following previous feedback. See the [published rubric](../../index.html#project).
-
----
-
 <!-- .slide: id="record" -->
+
+<p class="chapter four">04 / Final submission <b>35%</b></p>
 
 ## Can a reader reconstruct one result?
 
@@ -648,6 +1044,8 @@ A concise table can connect a report row to executable code and the correspondin
 ---
 
 <!-- .slide: id="record-example" -->
+
+<p class="chapter four">04 / Final submission <b>35%</b></p>
 
 ## Trace the five correct abstentions
 
@@ -689,6 +1087,8 @@ Allow four minutes to trace the result, two to rewrite it and two for discussion
 
 <!-- .slide: id="disclosure" -->
 
+<p class="chapter four">04 / Final submission <b>35%</b></p>
+
 ## Explain a decision that AI influenced
 
 > “An assistant suggested counting every answer with a citation as supported. I checked the Sunday example. The cited notice described the wrong desk, so I required the source to match the desk and day.”
@@ -703,6 +1103,8 @@ This is fictional wording, not a statement to paste into a submission. Students 
 ---
 
 <!-- .slide: id="questions" -->
+
+<p class="chapter four">04 / Final submission <b>35%</b></p>
 
 ## What is still unclear?
 
@@ -719,6 +1121,8 @@ Reserve time here for open questions. Remind students that they may revise the q
 
 <!-- .slide: id="submission" -->
 
+<p class="chapter four">04 / Final submission <b>35%</b></p>
+
 ## Final submission · December 30, 2026
 
 Submit your **individual work** privately through [eLearning](https://elearning.fudan.edu.cn/) by **23:59 Asia/Shanghai**.
@@ -727,10 +1131,75 @@ Submit your **individual work** privately through [eLearning](https://elearning.
 2. **Code** for your implementation and analysis.
 3. **Concise experiment record** with traceable results and a disclosure of material AI assistance.
 
-No presentation, poster or oral defense is required.
+<p class="takeaway">No presentation, poster or oral defense is required.</p>
 
 Note:
-December 23 is the last class. December 30 is a submission deadline during exam week. Ask students to reopen the files and confirm the submitted versions. The two previous reports are ungraded feedback checkpoints. Only these final materials count. See [project requirements](../../index.html#project) and the [submission checklist](../../docs/lecture-16-final-project.html).
+December 23 is the last class. December 30 is a submission deadline during exam week. Ask students to reopen the files and confirm the submitted versions. The three final items jointly carry 35%. The earlier reports are each worth 5% of the course grade. See [project requirements](../../index.html#project) and the [submission checklist](../../docs/lecture-16-final-project.html).
+
+---
+
+<!-- .slide: class="rubric-table grade-table" id="course-weights" -->
+
+<p class="chapter total">Course grade <b>100%</b></p>
+
+## Eleven scores make up your course grade
+
+<div class="grade-scale" role="img" aria-label="Five quizzes total 10 percent, three assignments 45 percent, proposal 5 percent, progress report 5 percent and final submission 35 percent."><span>10%</span><span>45%</span><span>5%</span><span>5%</span><span>35%</span></div>
+
+| Scores out of 100 | Calculation | Maximum course points |
+| --- | --- | ---: |
+| Five quizzes | 2% × (Q1 + Q2 + Q3 + Q4 + Q5) | 10 |
+| Three assignments | 15% × (A1 + A2 + A3) | 45 |
+| Proposal | 5% × proposal score | 5 |
+| Progress report | 5% × progress score | 5 |
+| Final submission | 35% × final score | 35 |
+
+<p class="caption">All five quizzes count. Each project score enters the total once.</p>
+
+Note:
+15:55. Start with scores on the 0–100 scale. Use the recorded assignment marks after any late adjustment. The project weights sum to 45%, so applying a second 45% multiplier would count the weighting twice. These same rules apply to everyone. [Assessment](../../index.html#assessment) and [project grading](../../index.html#project-grading).
+
+---
+
+<!-- .slide: class="rubric-table grade-table" id="worked-grade" -->
+
+<p class="chapter total">Course grade <b>100%</b></p>
+
+## One student’s course grade
+
+| Fictional scores | Calculation | Course points |
+| --- | --- | ---: |
+| Quizzes | (80 + 90 + 100 + 85 + 95) × 0.02 | 9.00 |
+| Assignments | (82 + 94 + 88) × 0.15 | 39.60 |
+| Proposal | 90 × 0.05 | 4.50 |
+| Progress report | 94 × 0.05 | 4.70 |
+| Final submission | 88 × 0.35 | 30.80 |
+
+<div class="total-band"><span>Project &nbsp; <b>40.00 / 45</b></span><span>Course &nbsp; <b>88.60 / 100</b></span></div>
+
+Note:
+Use the invented marks from the three project slides. The quiz marks sum to 450 and the assignments sum to 264. The project contributes 4.50 + 4.70 + 30.80 = 40.00. Add 9.00 + 39.60 + 40.00. Ask what happens if only one score changes. [Assessment](../../index.html#assessment).
+
+---
+
+<!-- .slide: class="exercise" id="exercise-07" -->
+
+<p class="exercise-meta">Exercise E07 · 5 minutes · Notebook E07</p>
+
+## Where do ten more points matter most?
+
+<form id="grade-form" autocomplete="off">
+<div class="score-row"><label>Quiz 1<input type="number" min="0" max="100" step="0.01" required value="80" name="q1" autocomplete="off"></label><label>Quiz 2<input type="number" min="0" max="100" step="0.01" required value="90" name="q2" autocomplete="off"></label><label>Quiz 3<input type="number" min="0" max="100" step="0.01" required value="100" name="q3" autocomplete="off"></label><label>Quiz 4<input type="number" min="0" max="100" step="0.01" required value="85" name="q4" autocomplete="off"></label><label>Quiz 5<input type="number" min="0" max="100" step="0.01" required value="95" name="q5" autocomplete="off"></label></div>
+<div class="score-row"><label>A1<input type="number" min="0" max="100" step="0.01" required value="82" name="a1" autocomplete="off"></label><label>A2<input type="number" min="0" max="100" step="0.01" required value="94" name="a2" autocomplete="off"></label><label>A3<input type="number" min="0" max="100" step="0.01" required value="88" name="a3" autocomplete="off"></label><label>Proposal<input type="number" min="0" max="100" step="0.01" required value="90" name="proposal" autocomplete="off"></label><label>Progress<input type="number" min="0" max="100" step="0.01" required value="94" name="progress" autocomplete="off"></label><label>Final<input type="number" min="0" max="100" step="0.01" required value="88" name="final" autocomplete="off"></label></div>
+<div class="score-result"><output id="grade-output" aria-live="polite">Course grade &nbsp; 88.60 / 100</output><button type="reset">Reset example</button></div>
+</form>
+
+Try A1 at 92. Reset, then try the final submission at 98.
+
+<div class="answer fragment">A1 adds 1.50 course points → 90.10. The final adds 3.50 → 92.10.</div>
+
+Note:
+16:03. Let partners predict both changes and state their reasoning before revealing the answer. Each field is a fictional score out of 100. Use the published weights for an estimate. The browser calculator works locally and sends no marks. The example can also be done on paper with the previous table. Reset before leaving the slide. [Assessment](../../index.html#assessment).
 
 ---
 
@@ -738,8 +1207,8 @@ December 23 is the last class. December 30 is a submission deadline during exam 
 
 ## Materials for the final week
 
-- [Final submission checklist](../../docs/lecture-16-final-project.html) · [Project requirements and rubric](../../index.html#project) · [ACL template](https://www.overleaf.com/latex/templates/association-for-computational-linguistics-acl-conference/jvxskxpnznfj)
-- [A1, Parts 4–5](../../assignments/a1-tokenization-and-language-models/README.md) · [A2, Parts 2–4](../../assignments/a2-build-a-small-lm/README.md) · [A3, Sections 2–3](../../assignments/a3-sft-rm-ppo/README.md)
+- [Final submission checklist](../../docs/lecture-16-final-project.html) · [Project rubric](../../index.html#project) · [Course weights](../../index.html#assessment) · [ACL template](https://www.overleaf.com/latex/templates/association-for-computational-linguistics-acl-conference/jvxskxpnznfj)
+- [A1, Parts 1–5](../../assignments/a1-tokenization-and-language-models/README.md) · [A2, Parts 1–4](../../assignments/a2-build-a-small-lm/README.md) · [A3, Sections 2–3](../../assignments/a3-sft-rm-ppo/README.md)
 - [Lecture 10, Section 11 · Experiment report](../../docs/lecture-10-data-evaluation.html#11-a-minimum-useful-experiment-report) · [Project guidance](../../docs/project-candidates.html#how-to-choose)
 - [Lewis et al. (2020) · Retrieval-Augmented Generation, abstract](https://arxiv.org/abs/2005.11401)
 

@@ -906,6 +906,34 @@ try {
     await page.locator('#mix-form button[type="reset"]').click();
     assert.equal(await page.locator('#missing-share').inputValue(), '25');
     assert.match(await scores.textContent(), /77\.5%.*77\.5%.*Tie/);
+
+    await page.evaluate(() => Reveal.slide(Reveal.getIndices(document.getElementById('exercise-07')).h));
+    const grade = page.locator('#grade-output');
+    const mark = name => page.locator('#grade-form input[name="' + name + '"]');
+    const reset = page.locator('#grade-form button[type="reset"]');
+    assert.equal(await page.locator('#grade-form input').count(), 11);
+    assert.match(await grade.textContent(), /88\.60 \/ 100/);
+    await mark('a1').fill('92');
+    assert.match(await grade.textContent(), /90\.10 \/ 100/);
+    await reset.click();
+    await mark('final').fill('98');
+    assert.match(await grade.textContent(), /92\.10 \/ 100/);
+    for (const invalid of ['', '-1', '101', '99.999']) {
+      await mark('final').fill(invalid);
+      assert.match(await grade.textContent(), /Enter 11 scores/);
+    }
+    await reset.click();
+    assert.match(await grade.textContent(), /88\.60 \/ 100/);
+    for (const [field, result] of [['q1', '87.00'], ['proposal', '84.10'], ['progress', '83.90']]) {
+      await mark(field).fill('0');
+      assert.ok((await grade.textContent()).includes(result), field);
+      await reset.click();
+    }
+    for (const [value, result] of [['90.10', '88.60'], ['90.30', '88.62']]) {
+      await mark('proposal').fill(value);
+      assert.ok((await grade.textContent()).includes(result), 'Round exact half ties to even.');
+    }
+    await reset.click();
   }
   if (folder === 'lecture-01') {
     const developmentStart = ids.indexOf('outline-development');
