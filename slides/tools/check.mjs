@@ -893,6 +893,76 @@ try {
     assert.equal(await graph.getAttribute('aria-label'), initialReview);
     assert.equal(await page.getByRole('button', { name: 'Use context I', exact: true }).getAttribute('aria-pressed'), 'true');
   }
+  if (folder === 'lecture-16') {
+    await page.evaluate(() => Reveal.slide(Reveal.getIndices(document.getElementById('mix')).h));
+    const scores = page.locator('#mix-scores');
+    assert.match(await scores.textContent(), /77\.5%.*77\.5%.*Tie/);
+    await page.locator('#mix-low').click();
+    assert.match(await scores.textContent(), /75\.0%.*83\.0%.*\+8\.0 points/);
+    await page.locator('#mix-high').click();
+    assert.match(await scores.textContent(), /81\.7%.*68\.3%.*−13\.3 points/);
+    await page.locator('#missing-share').fill('100');
+    assert.match(await scores.textContent(), /90\.0%.*50\.0%.*−40\.0 points/);
+    await page.locator('#mix-form button[type="reset"]').click();
+    assert.equal(await page.locator('#missing-share').inputValue(), '25');
+    assert.match(await scores.textContent(), /77\.5%.*77\.5%.*Tie/);
+
+    await page.evaluate(() => Reveal.slide(Reveal.getIndices(document.getElementById('proposal-calculator')).h));
+    const ratings = page.locator('#proposal-form select');
+    const proposal = page.locator('#proposal-output');
+    assert.equal(await ratings.count(), 5);
+    assert.match(await proposal.textContent(), /90 points → 90 \/ 100 → 4\.50/);
+    await page.locator('#proposal-form select[name="design"]').selectOption('10');
+    assert.match(await proposal.textContent(), /92\.5 points → 93 \/ 100 → 4\.65/);
+    for (const value of ['5', '10']) {
+      for (const field of await ratings.all()) await field.selectOption(value);
+      assert.ok((await proposal.textContent()).includes(value === '5' ? '50 / 100' : '100 / 100'));
+    }
+    await page.locator('#proposal-form button[type="reset"]').click();
+    assert.match(await proposal.textContent(), /90 points → 90 \/ 100 → 4\.50/);
+
+    await page.evaluate(() => Reveal.slide(Reveal.getIndices(document.getElementById('progress-calculator')).h));
+    const progress = page.locator('#progress-output');
+    const progressFields = page.locator('#progress-form select');
+    assert.equal(await progressFields.count(), 5);
+    assert.match(await progress.textContent(), /94 points → 94 \/ 100 → 4\.70/);
+    await page.locator('#progress-form select[name="checks"]').selectOption('10');
+    assert.match(await progress.textContent(), /96 points → 96 \/ 100 → 4\.80/);
+    for (const value of ['5', '10']) {
+      for (const field of await progressFields.all()) await field.selectOption(value);
+      assert.ok((await progress.textContent()).includes(value === '5' ? '50 / 100' : '100 / 100'));
+    }
+    await page.locator('#progress-form button[type="reset"]').click();
+    assert.match(await progress.textContent(), /94 points → 94 \/ 100 → 4\.70/);
+
+    await page.evaluate(() => Reveal.slide(Reveal.getIndices(document.getElementById('exercise-07')).h));
+    const grade = page.locator('#grade-output');
+    const mark = name => page.locator('#grade-form input[name="' + name + '"]');
+    const reset = page.locator('#grade-form button[type="reset"]');
+    assert.equal(await page.locator('#grade-form input').count(), 11);
+    assert.match(await grade.textContent(), /88\.60 \/ 100/);
+    await mark('a1').fill('92');
+    assert.match(await grade.textContent(), /90\.10 \/ 100/);
+    await reset.click();
+    await mark('final').fill('98');
+    assert.match(await grade.textContent(), /92\.10 \/ 100/);
+    for (const invalid of ['', '-1', '101', '99.999']) {
+      await mark('final').fill(invalid);
+      assert.match(await grade.textContent(), /Enter 11 scores/);
+    }
+    await reset.click();
+    assert.match(await grade.textContent(), /88\.60 \/ 100/);
+    for (const [field, result] of [['q1', '87.00'], ['proposal', '84.10'], ['progress', '83.90']]) {
+      await mark(field).fill('0');
+      assert.ok((await grade.textContent()).includes(result), field);
+      await reset.click();
+    }
+    for (const [value, result] of [['90.10', '88.60'], ['90.30', '88.62']]) {
+      await mark('proposal').fill(value);
+      assert.ok((await grade.textContent()).includes(result), 'Round exact half ties to even.');
+    }
+    await reset.click();
+  }
   if (folder === 'lecture-01') {
     const developmentStart = ids.indexOf('outline-development');
     const currentModelsStart = ids.indexOf('models-2026');

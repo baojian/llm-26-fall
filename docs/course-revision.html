@@ -1,12 +1,12 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Course progress and the final four lectures on LLM agents · Fudan LLMs</title>
+<title>Course progress, LLM agents and final project review · Fudan LLMs</title>
 <link rel="stylesheet" href="../slides/vendor/katex/katex.min.css">
 <link rel="stylesheet" href="../assets/course-language.css">
 <link rel="stylesheet" href="../assets/lecture-notes.css"></head>
 <body><header><a href="../index.html" data-en="Course" data-zh="课程主页">Course</a><a href="course-revision.md" data-en="Markdown source" data-zh="Markdown 源文件">Markdown source</a><button onclick="window.print()" data-en="Print" data-zh="打印">Print</button><div class="lang-toggle" role="group" aria-label="Language / 语言"><button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button><button type="button" data-lang="zh" lang="zh-CN" aria-pressed="false">中文</button></div></header>
-<main><p class="language-availability" data-en="This course progress record and preparation plan are in English. Navigation is available in English and Chinese." data-zh="课程进度与备课计划正文目前为英文；导航支持中英文切换。">This course progress record and preparation plan are in English. Navigation is available in English and Chinese.</p><details class="contents"><summary data-en="Contents" data-zh="目录">Contents</summary><ol><li><a href="#current-progress-november-29-2026">Current progress: November 29, 2026</a></li><li><a href="#design-decisions">Design decisions</a></li><li><a href="#teaching-sequence">Teaching sequence</a></li><li><a href="#lecture-11-diffusion-models-and-diffusion-language-models">Lecture 11: Diffusion models and diffusion language models</a></li><li><a href="#lecture-12-learning-denoisers-in-ddpm-and-d3pm">Lecture 12: Learning denoisers in DDPM and D3PM</a></li><li><a href="#lecture-13-llm-agents-i-foundations-and-tool-use">Lecture 13: LLM agents I — foundations and tool use</a></li><li><a href="#lecture-14-llm-agents-ii-retrieval-memory-and-planning">Lecture 14: LLM agents II — retrieval, memory and planning</a></li><li><a href="#lecture-15-llm-agents-iii-learning-from-feedback">Lecture 15: LLM agents III — learning from feedback</a></li><li><a href="#lecture-16-llm-agents-iv-evaluation-and-applications">Lecture 16: LLM agents IV — evaluation and applications</a></li><li><a href="#preparation-status-and-compute-budgets">Preparation status and compute budgets</a></li><li><a href="#spring-material-to-retain-shorten-and-move">Spring material to retain, shorten, and move</a></li><li><a href="#cs336-incorporation-map">CS336 incorporation map</a></li><li><a href="#individual-projects-and-ai-assistance">Individual projects and AI assistance</a></li><li><a href="#assessment-context-and-workload">Assessment context and workload</a></li><li><a href="#checks-before-each-lecture-release">Checks before each lecture release</a></li></ol></details><article lang="en"><h1>Course progress and the final four lectures on LLM agents</h1>
-<h2 id="current-progress-november-29-2026">Current progress: November 29, 2026</h2>
+<main><p class="language-availability" data-en="This course progress record and preparation plan are in English. Navigation is available in English and Chinese." data-zh="课程进度与备课计划正文目前为英文；导航支持中英文切换。">This course progress record and preparation plan are in English. Navigation is available in English and Chinese.</p><details class="contents"><summary data-en="Contents" data-zh="目录">Contents</summary><ol><li><a href="#current-progress-december-20-2026">Current progress · December 20, 2026</a></li><li><a href="#design-decisions">Design decisions</a></li><li><a href="#teaching-sequence">Teaching sequence</a></li><li><a href="#lecture-11-diffusion-models-and-diffusion-language-models">Lecture 11: Diffusion models and diffusion language models</a></li><li><a href="#lecture-12-learning-denoisers-in-ddpm-and-d3pm">Lecture 12: Learning denoisers in DDPM and D3PM</a></li><li><a href="#lecture-13-llm-agents-i-foundations-and-tool-use">Lecture 13: LLM agents I — foundations and tool use</a></li><li><a href="#lecture-14-llm-agents-ii-retrieval-memory-and-planning">Lecture 14: LLM agents II — retrieval, memory and planning</a></li><li><a href="#lecture-15-llm-agents-iii-learning-from-feedback">Lecture 15: LLM agents III — learning from feedback</a></li><li><a href="#lecture-16-assignments-and-the-final-project">Lecture 16 · Assignments and the final project</a></li><li><a href="#preparation-status-and-compute-budgets">Preparation status and compute budgets</a></li><li><a href="#spring-material-to-retain-shorten-and-move">Spring material to retain, shorten, and move</a></li><li><a href="#cs336-incorporation-map">CS336 incorporation map</a></li><li><a href="#individual-projects-and-ai-assistance">Individual projects and AI assistance</a></li><li><a href="#assessment-context-and-workload">Assessment context and workload</a></li><li><a href="#checks-before-each-lecture-release">Checks before each lecture release</a></li></ol></details><article lang="en"><h1>Course progress, LLM agents and final project review</h1>
+<h2 id="current-progress-december-20-2026">Current progress · December 20, 2026</h2>
 <p>The instructor confirms that Lectures 8–10 have covered InstructGPT, SFT,
 reward models, REINFORCE/PPO, GRPO and DPO. These are prerequisites for the
 remaining course. The GRPO/DPO examples collected in the Lecture 09 supplement
@@ -17,12 +17,12 @@ protocol reference for the experiments below.</p>
 diffusion models and diffusion language models. Lecture 12 focused on
 <strong>learning the denoiser in DDPM and D3PM</strong>, then explained how these ideas
 lead to language models such as <strong>LLaDA and Dream</strong>.
-The instructor confirmed this coverage on November 29 and assigned the
-remaining four meetings, <strong>Lectures 13–16, to LLM agents</strong>. The preparation
-routes below develop tool use, retrieval and memory, learning from feedback,
-and evaluation and applications.
+Lectures 13–15 cover tools, retrieval, memory and learning from feedback.
+The December 20 revision dedicates <a href="../slides/lecture-16/">Lecture 16</a> to
+the three assignments, proposal and progress reports, and final submission.
 The <a href="schedule.md">current schedule</a> and <a href="README.md">notes index</a> carry this
-sequence. Existing assessment dates and weights remain unchanged.</p>
+sequence. The <a href="../index.html#project-grading">December 21 grading update</a> assigns
+5%, 5% and 35% to the three project submissions.</p>
 <p>Lectures 01–10 have slide and notebook packages. Lecture 11 has an available
 <a href="../slides/lecture-11/">69-slide deck</a> with the instructor's original figures
 and demonstrations. Lecture 12 is recorded below as completed teaching;
@@ -45,14 +45,14 @@ dates and class times use <strong>Asia/Shanghai (UTC+08:00)</strong>.</p>
 details needed for the common exercises, and provide a preparation notebook.</li>
 <li>Plan 16 teaching meetings. The Week 5 meeting moves from October 7 to
 Saturday, October 10. Teach Transformers there and advance later topics by
-one meeting. Use the final four meetings for LLM agents, with project
-evidence and revision guidance integrated into the final agent lesson.</li>
+one meeting. Use the last meeting to revisit assignment experiments and
+help students check their individual project submissions.</li>
 <li>Retain NLP foundations and the useful spring notebooks. Add explicit data,
 training, resource-accounting, and evaluation work from CS336.</li>
 <li>Build on the completed post-training sequence. Use brief prerequisite checks
 instead of another SFT, PPO, DPO or GRPO derivation. Connect these methods
 to learning from agent trajectories in Lecture 15.</li>
-<li>Carry one small, versioned task collection through the four agent lectures
+<li>Carry one small, versioned task collection through the three agent lectures
 where suitable. Keep its evaluation questions held out
 of model tuning. Each class changes one declared factor
 and produces an interpretable comparison; students need not change projects.</li>
@@ -176,8 +176,8 @@ mandatory curriculum delivered during every meeting.</p>
 <tr>
 <td style="text-align:right">16</td>
 <td>Dec 23</td>
-<td>LLM agents IV: evaluation and applications</td>
-<td>Evaluate an agent application, diagnose failures and connect claims to reproducible evidence</td>
+<td><a href="../slides/lecture-16/">Assignments and the final project</a></td>
+<td>Explain grading for A1–A3 and the three project submissions, then calculate a course grade</td>
 </tr>
 <tr>
 <td style="text-align:right">17</td>
@@ -190,10 +190,9 @@ mandatory curriculum delivered during every meeting.</p>
 <p>BERT is introduced as a bidirectional architecture/objective contrast in Week 5,
 revisited through classification in Week 10, and provides a contrast for
 masked prediction in the diffusion sequence and representations in retrieval.
-It has no standalone survey week. Weeks 13–16 form one agent sequence;
-the final meeting connects agent evaluation to project claims and evidence.</p>
-<p>All 16 meetings retain instruction and practical work. Project checkpoints
-are written submissions; agent classroom activities add no graded deliverable.</p>
+It has no standalone survey week. The last meeting uses a retrieval example
+to connect the assignments and the individual project. All classroom exercises
+are ungraded. Project checkpoints remain written submissions.</p>
 <p>The instructor moved scaling to Week 7 for Jiaxuan Zou's guest talk,
 <a href="https://jiaxuanzou0714.github.io/blog/2026/how-to-build-scientific-scaling-ladder/">How to Build a Scientific Scaling Ladder</a>,
 in the third period. Data and evaluation are collected in the Week 10 materials;
@@ -391,58 +390,81 @@ Prepare small CPU calculations and authored or reproducibly saved trajectories;
 no large-agent training run is required. If supplied results are synthetic,
 label them as illustrations. Report training and evaluation budgets separately,
 and evaluate actual task outcomes independently of the training reward.</p>
-<h2 id="lecture-16-llm-agents-iv-evaluation-and-applications">Lecture 16: LLM agents IV — evaluation and applications</h2>
-<p><strong>December 23 · 135 minutes · preparation plan.</strong> How do we establish that
-an agent helps on a real task, and identify what still fails?
-Use coding, information-seeking and scientific-tool examples to connect agent
-design choices to reproducible evidence. Students should compare an agent with
-a direct model and a fixed workflow, inspect its traces and qualify its claims.</p>
+<h2 id="lecture-16-assignments-and-the-final-project">Lecture 16 · Assignments and the final project</h2>
+<p><strong>December 23 · 135 minutes.</strong> How is your course grade calculated?
+Use the <a href="../slides/lecture-16/">slides</a>, <a href="../slides/lecture-16/teaching-plan.md">timed teaching plan</a>,
+<a href="../slides/lecture-16/practice.ipynb">offline notebook</a> and
+<a href="lecture-16-final-project.html">final project checklist</a>.</p>
 <table>
 <thead>
 <tr>
 <th>Period</th>
-<th>Teaching route</th>
-<th>Proposed student evidence</th>
+<th>Discussion</th>
+<th>Ungraded practice</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>1, 45 min</td>
-<td>Agent applications and benchmark design; environments, task splits and outcome checks</td>
-<td>E01, 10 min: specify a task, a simpler baseline and an independent success criterion</td>
+<td>13:30–14:15</td>
+<td>Review A1, A2 and A3 in order, including each 100-point breakdown and how to read a score distribution</td>
+<td>E01–E03 compare units, training budgets and paired outcomes</td>
 </tr>
 <tr>
-<td>2, 45 min</td>
-<td>Tool, retrieval, planning and reward failures; repeated runs, resource use and budget exhaustion</td>
-<td>E02, 12 min: classify failed traces and check whether a gain survives a matched-budget comparison</td>
+<td>14:25–14:46</td>
+<td>Grade a one-page proposal against its motivation, prior work, design and feasibility</td>
+<td>E04 turn a topic into a testable question</td>
 </tr>
 <tr>
-<td>3, 45 min</td>
-<td>Agent ablations and reproducible reporting; transfer the evidence audit to individual projects</td>
-<td>E03, 15 min: link one claim to code, configuration and results, then write its limitation and revision step</td>
+<td>14:46–15:10</td>
+<td>Grade a progress report of up to two pages against measured evidence and a next test</td>
+<td>E05 investigate a regression</td>
+</tr>
+<tr>
+<td>15:25–16:10</td>
+<td>Final rubric, report, code, experiment record, disclosure, submission and course grade</td>
+<td>E06 trace a claim to its source. E07 combine all eleven scores</td>
 </tr>
 </tbody>
 </table>
-<p>Read <a href="https://arxiv.org/abs/2310.06770">SWE-bench</a> as an evaluation-design
-case; a full benchmark run is not required. Prepare a small local task suite
-and replayable traces with independently checked outcomes. Report success,
-tool calls, tokens, wall time and failure categories, counting all attempts.
-Distinguish replay validation from live agent evaluation and a classroom
-fixture from a benchmark score. Multi-agent coordination is optional discussion
-with the same requirement to count total cost.</p>
-<p>Use the <a href="project-candidates.html">project guidance</a> and
-<a href="lecture-10-data-evaluation.html#11-a-minimum-useful-experiment-report">Lecture 10 experiment-report template</a>
-for the closing evidence audit. Provide an authored example as a fallback and
-keep student work private. Projects retain their chosen topics; no switch to
-agents or new large experiment is required. The final report still allows six
-pages of main content, excluding references and appendices. Report, code and
-experiment record remain due December 30, 23:59 Asia/Shanghai, with no new
-presentation or oral assessment.</p>
+<p>The <strong>December 22 proposal grades</strong> use five criteria. Question and motivation
+carry 20 points, experimental design 25, feasibility 25, interpretation 20
+and communication 10. Three independent reviewers assessed each criterion.
+A fourth reviewer checked the medians against the original proposal.</p>
+<p>For each checked 0–10 rating, add 5 to half that rating and round to a whole
+number, with halves up. This gives a final rating from 5 to 10. Multiply
+each final rating by its criterion maximum and divide by 10. Keep the item
+points at full precision and round their sum once, again with halves up.
+Class rank plays no role. A missing submission receives zero.</p>
+<p>The five item scores in eLearning already include their weights. For example,
+18 + 25 + 22.5 + 18 + 9 = 92.5 rounds to 93, worth 4.65 course points.
+The final submission has a separate rubric that assesses the evidence and
+reproducibility of completed work.</p>
+<p>For the <strong>progress report</strong>, three independent readers assessed each report.
+A fourth reviewer checked the criterion medians and disagreements against the
+submission. Each of five criteria carries 20 points. We assessed the baseline
+and inspected examples, measurement and controls, the finding and a competing
+explanation, the next experiment, and traceability and verification.
+Double each whole rating from 5 to 10 and add the points. In the fictional
+example, 10, 9, 9, 10 and 9 yield 94/100, worth 4.70 course points. A
+well-explained failure can earn full credit at this stage.</p>
+<p>A fictional library assistant links the three project discussions. Showing three
+passages yields more supported answers and fewer correct abstentions. Students
+can use this example throughout or work privately with their own evidence.
+The examples are synthetic and require no new project experiment.</p>
+<p>We grade each project submission out of 100. The proposal contributes 5%
+of the course grade, progress contributes 5%, and the final report, code
+and experiment record together contribute 35%. Students may change direction.
+Five quizzes at 2% each and three assignments at 15% each supply the remaining
+55%. <a href="../index.html#assessment">Course weights</a> apply to everyone. Submit
+individually through <a href="https://elearning.fudan.edu.cn/">eLearning</a> by
+<strong>December 30, 2026, 23:59 Asia/Shanghai</strong>. Use the ACL template with up
+to six pages of main content. References and appendices have no page limit.
+No presentation, poster or oral defense is required.</p>
 <h2 id="preparation-status-and-compute-budgets">Preparation status and compute budgets</h2>
 <p>Lecture 11's 69-slide package is available, and Lecture 12's taught diffusion
 coverage is recorded above. The shared deck for Lectures 13–15 includes a
-<a href="../slides/lecture-13/practice.ipynb">practice notebook</a>. The exercise IDs
-and timings in the four weekly plans are proposed classroom activities.
+<a href="../slides/lecture-13/practice.ipynb">practice notebook</a>.
+Lecture 16 has seven exercises with <a href="../slides/lecture-16/practice.ipynb">offline checks</a>.
 All classroom activities are ungraded.
 Preserve a CPU route for every lesson. The following
 optional live-demo budgets are <strong>unmeasured planning estimates</strong>, not course-pool
@@ -483,8 +505,8 @@ allocations or claims about an already-tested model.</p>
 </tr>
 <tr>
 <td>16</td>
-<td>CPU task checks, saved agent traces and evidence audit; 0 GPU-hours</td>
-<td>One 16–24 GB GPU; up to 0.25 GPU-hours for bounded evaluation across all runs</td>
+<td>Synthetic assignment examples and project review on CPU, 0 GPU-hours</td>
+<td>None required</td>
 </tr>
 </tbody>
 </table>
@@ -567,7 +589,7 @@ available as references; do not delete their source files.</p>
 </tr>
 <tr>
 <td>Frontier sessions</td>
-<td>Diffusion and denoiser learning in Weeks 11–12; four agent meetings in Weeks 13–16</td>
+<td>Diffusion and denoiser learning in Weeks 11–12; agents in Weeks 13–15 and project review in Week 16</td>
 <td>Standalone inference survey and additional diffusion meeting superseded</td>
 <td>Agent tools, memory, learning, evaluation and applications with explicit budgets</td>
 </tr>
@@ -630,7 +652,7 @@ requirements for this course.</p>
 </tr>
 <tr>
 <td>L10 inference; A2 systems selections</td>
-<td>Supporting material for Weeks 13–16</td>
+<td>Supporting material for Weeks 13–15</td>
 <td>Account for agent latency, tokens and total attempts; caching/batching/quantization, custom kernels and distributed training remain optional depth</td>
 </tr>
 </tbody>

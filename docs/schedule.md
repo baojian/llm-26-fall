@@ -60,7 +60,7 @@ Weeks follow the university academic calendar: they run Sunday through Saturday,
 | 13 | Wed, Dec 2, 2026 | [LLM agents I: foundations and tool use](course-revision.html#lecture-13-llm-agents-i-foundations-and-tool-use) · [Shared slides](../slides/lecture-13/) | A3 due Friday, Dec 4 |
 | 14 | Wed, Dec 9, 2026 | [LLM agents II: retrieval, memory and planning](course-revision.html#lecture-14-llm-agents-ii-retrieval-memory-and-planning) · [Shared slides](../slides/lecture-13/) (continue from slide 35) | Quiz 5 |
 | 15 | Wed, Dec 16, 2026 | [LLM agents III: learning from feedback](course-revision.html#lecture-15-llm-agents-iii-learning-from-feedback) · [Shared slides](../slides/lecture-13/) | — |
-| 16 | Wed, Dec 23, 2026 | [LLM agents IV: evaluation and applications](course-revision.html#lecture-16-llm-agents-iv-evaluation-and-applications) | Last class |
+| 16 | Wed, Dec 23, 2026 | [Assignments and the final project](course-revision.html#lecture-16-assignments-and-the-final-project) · [Slides](../slides/lecture-16/) | Last class · [Submission checklist](lecture-16-final-project.html) |
 
 - October 7 falls on the National Day holiday. Its meeting moves to Saturday,
   October 10; time and room follow the university make-up-day notice.
@@ -85,13 +85,14 @@ Weeks follow the university academic calendar: they run Sunday through Saturday,
 - **November 29 update:** The instructor confirms that both Lectures 11 and 12
   covered diffusion models. Lecture 12 focused on learning the denoiser in
   DDPM and D3PM and why these ideas lead to LLaDA- and Dream-like language
-  models. Lectures 13–16 are now a four-lecture sequence on LLM agents.
-  Their linked preparation plans develop tool use; retrieval, memory and
-  planning; learning from feedback; and evaluation and applications.
+  models. Lectures 13–15 cover LLM agent foundations, tool use, retrieval,
+  memory, planning and learning from feedback.
   This supersedes the earlier retrieval/inference/diffusion/synthesis sequence.
 - Quiz 5 stays on December 9 with its previously published core scope;
   the schedule change does not add agent topics to the quiz.
-- December 23's agent evaluation lesson includes an audit of claims and evidence.
+- December 23 starts with A1, A2 and A3 in order. We then discuss how we grade
+  the proposal, the progress report and the final submission. We finish by
+  calculating one student's course grade from all eleven scores.
 - Submit all three parts of the [individual project](../index.html#project-grading)
   through eLearning. Each submission is graded separately out of 100.
 - Weeks 17–18 (Dec 27, 2026 – Jan 9, 2027) are exam weeks with no classes.

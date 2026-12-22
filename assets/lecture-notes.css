@@ -19,3 +19,12 @@ code { font-size: .9em; overflow-wrap: anywhere; }
 footer { font-size: .85em; color: #566574; border-top: 1px solid #d7dde3; }
 @media (max-width: 600px) { body { font-size: 16px; } header, main, footer { padding: 18px; } h1 { font-size: 1.75em; } }
 @media print { header, .contents, footer { display: none; } body { font-size: 11pt; } main { max-width: none; padding: 0; } h2, h3 { break-after: avoid; } pre, tr, .katex-display { break-inside: avoid; } a { color: inherit; } }
+
+@media print {
+  .project-checklist { line-height: 1.4; }
+  .project-checklist .language-availability { display: none; }
+  .project-checklist h1 { margin: 0 0 12pt; }
+  .project-checklist h2 { margin: 14pt 0 6pt; font-size: 15pt; }
+  .project-checklist p, .project-checklist ol, .project-checklist ul { margin: 6pt 0; }
+  .project-checklist li { margin-bottom: 4pt; }
+}

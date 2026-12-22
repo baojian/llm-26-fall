@@ -199,8 +199,9 @@ A student PR never closes a shared issue: PR bodies say `Related to #N`, not
 Every lecture activity issue carries **one lecture label and one type label**.
 Lecture labels follow the numbered sequence in [schedule.md](schedule.md),
 and zero-padding keeps them sorted. Lecture 05 is the Transformer meeting on
-October 10; Lectures 11–12 cover diffusion models and Lectures 13–16 cover
-LLM agents. The [September 29 proposal](schedule-adjustment-proposal.md) records the migration
+October 10. Lectures 11–12 cover diffusion models and Lectures 13–15 cover
+LLM agents. Lecture 16 reviews the assignments and individual project.
+The [September 29 proposal](schedule-adjustment-proposal.md) records the migration
 from the earlier labels. Keep published task folders and submission paths stable.
 The legacy label names below remain identifiers for existing issues; use the
 current schedule for lecture topics rather than inferring them from these labels.

@@ -204,11 +204,17 @@ try {
   await page.evaluate(() => scrollTo(0, 0));
   await page.screenshot({ path: path.join(output, 'project-catalog-desktop.png') });
   // Lecture notes and the remaining course plan keep English text with bilingual navigation.
-  for (const slug of ['lecture-08-instructgpt', 'lecture-09-policy-optimization', 'lecture-10-data-evaluation', 'course-revision']) {
+  for (const slug of ['lecture-08-instructgpt', 'lecture-09-policy-optimization', 'lecture-10-data-evaluation', 'lecture-16-final-project', 'course-revision']) {
     await page.setViewportSize({ width: 1280, height: 900 });
     await page.goto(`${origin}/docs/${slug}.html?lang=en`, { waitUntil: 'networkidle' });
     assert.equal(await page.locator('article').getAttribute('lang'), 'en');
-    if (slug !== 'course-revision') assert.ok(await page.locator('article .katex').count() > 0);
+    if (slug === 'lecture-16-final-project') {
+      assert.match(await page.locator('article').innerText(), /December 30, 2026, 23:59 Asia\/Shanghai/);
+      assert.equal(await page.locator('#what-to-submit + ol > li').count(), 3);
+      assert.match(await page.locator('article').innerText(), /proposal \(5%\).*progress report \(5%\).*final submission \(35%\)/i);
+    } else if (slug !== 'course-revision') {
+      assert.ok(await page.locator('article .katex').count() > 0);
+    }
     assert.equal(await page.locator('.katex-error').count(), 0);
     const links = await page.locator('a[href]').evaluateAll(items => items.map(item => item.href));
     for (const href of new Set(links)) {
@@ -223,7 +229,7 @@ try {
     if (slug === 'course-revision') {
       await page.locator('#lecture-13-llm-agents-i-foundations-and-tool-use').scrollIntoViewIfNeeded();
       await page.screenshot({ path: path.join(output, `${slug}-lecture-13.png`) });
-    } else {
+    } else if (slug !== 'lecture-16-final-project') {
       await page.locator('.katex-display').nth(1).scrollIntoViewIfNeeded();
       await page.screenshot({ path: path.join(output, `${slug}-equations.png`) });
     }
@@ -303,7 +309,17 @@ try {
         : (language === 'en' ? /preparation plan/ : /备课计划/);
       assert.match(await plan.textContent(), label);
       const title = await row.locator('td').nth(2).locator('strong').textContent();
-      assert.match(title, number === '12' ? /DDPM.*D3PM/ : (language === 'en' ? /LLM agents/ : /大语言模型智能体/));
+      if (number === '16') {
+        assert.match(title, language === 'en' ? /Assignments and the final project/ : /三次作业回顾与期末项目/);
+        assert.match(await row.innerText(), language === 'en' ? /proposal and progress reports/ : /项目提案和进展报告/);
+        assert.match(await row.innerText(), language === 'en' ? /five quizzes, three assignments and three project scores/ : /五次测验、三次作业和三次项目提交/);
+        const slides = row.locator('a[data-local-path="/slides/lecture-16/"]');
+        assert.equal(await slides.getAttribute('href'), `${origin}/slides/lecture-16/`);
+        const checklist = row.locator('a[href="docs/lecture-16-final-project.html"]');
+        assert.match(await checklist.innerText(), language === 'en' ? /Final project checklist/ : /期末项目提交清单/);
+      } else {
+        assert.match(title, number === '12' ? /DDPM.*D3PM/ : (language === 'en' ? /LLM agents/ : /大语言模型智能体/));
+      }
       assert.doesNotMatch(await row.textContent(), /To be updated|待更新/);
       await row.screenshot({ path: path.join(output, `course-week-${number}-${language}.png`) });
       await plan.click();
@@ -314,7 +330,7 @@ try {
   assert.deepEqual(errors, [], 'Browser errors or external runtime dependencies.');
   console.log('Passed bilingual articles, six accessible diagrams, tabs, copying, anchors, mobile layout, print, offline viewing, shared language controls, and project catalog filter/reset/topic navigation.');
   console.log('Review images: slides/.checks/notes/');
-  console.log('Passed Week 8–10 notes, Lecture 11 slide navigation, Lecture 12 coverage, shared Lectures 13–15 slides, agent plans, the bilingual project grading policy, equations, local links, mobile layouts and print.');
+  console.log('Passed Week 8–10 notes, Lecture 11 slide navigation, Lecture 12 coverage, shared Lectures 13–15 slides, Lecture 16 and its checklist, the bilingual project grading policy, equations, local links, mobile layouts and print.');
 } finally {
   await browser?.close();
   await new Promise(resolve => server.close(resolve));

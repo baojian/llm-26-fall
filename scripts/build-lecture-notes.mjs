@@ -12,6 +12,7 @@ const pages = [
   { slug: 'lecture-08-instructgpt', number: '08' },
   { slug: 'lecture-09-policy-optimization', number: '09' },
   { slug: 'lecture-10-data-evaluation', number: '10' },
+  { slug: 'lecture-16-final-project', number: '16' },
   { slug: 'course-revision', number: null },
 ];
 for (const { slug, number } of pages) {
@@ -44,7 +45,7 @@ for (const { slug, number } of pages) {
 <link rel="stylesheet" href="../slides/vendor/katex/katex.min.css">
 <link rel="stylesheet" href="../assets/course-language.css">
 <link rel="stylesheet" href="../assets/lecture-notes.css"></head>
-<body><header><a href="../index.html" data-en="Course" data-zh="课程主页">Course</a>${slidesLink}<a href="${slug}.md" data-en="Markdown source" data-zh="Markdown 源文件">Markdown source</a><button onclick="window.print()" data-en="Print" data-zh="打印">Print</button><div class="lang-toggle" role="group" aria-label="Language / 语言"><button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button><button type="button" data-lang="zh" lang="zh-CN" aria-pressed="false">中文</button></div></header>
+<body${slug === 'lecture-16-final-project' ? ' class="project-checklist"' : ''}><header><a href="../index.html" data-en="Course" data-zh="课程主页">Course</a>${slidesLink}<a href="${slug}.md" data-en="Markdown source" data-zh="Markdown 源文件">Markdown source</a><button onclick="window.print()" data-en="Print" data-zh="打印">Print</button><div class="lang-toggle" role="group" aria-label="Language / 语言"><button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button><button type="button" data-lang="zh" lang="zh-CN" aria-pressed="false">中文</button></div></header>
 <main><p class="language-availability" data-en="${availability}" data-zh="${number ? '讲义' : '课程进度与备课计划'}正文目前为英文；导航支持中英文切换。">${availability}</p><details class="contents"><summary data-en="Contents" data-zh="目录">Contents</summary><ol>${headings.join('')}</ol></details><article lang="en">${html}</article></main>
 <footer>CS40008.01 · Fudan University · Fall 2026</footer><script src="../assets/course-language.js"></script></body></html>\n`);
   console.log(`${slug}.html: ${headings.length} sections, ${math.length} equations`);
